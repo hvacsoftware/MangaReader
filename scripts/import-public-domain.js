@@ -130,7 +130,7 @@ async function buildPepperAndCarrot() {
 
   if (chapters.length === 0) return null;
   const lastCh = chapters[chapters.length - 1];
-  const coverUrl = 'https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E01P00.jpg';
+  const coverUrl = 'https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E01P01.jpg';
 
   return {
     series: {
@@ -204,6 +204,9 @@ async function buildArchiveSeries(spec) {
 
   if (chapters.length === 0) return null;
   const lastCh = chapters[chapters.length - 1];
+  const firstPages = chapters[0]?.pages || [];
+  const preferredIdx = Number.isInteger(spec.coverPageIndex) ? spec.coverPageIndex : 0;
+  const chosenCover = firstPages[preferredIdx] || firstPages[0] || `https://archive.org/services/img/${spec.volumes[0].identifier}`;
   return {
     series: {
       id: spec.id,
@@ -224,7 +227,7 @@ async function buildArchiveSeries(spec) {
       },
       isSimulpub: false,
       isFeatured: Boolean(spec.isFeatured),
-      coverUrl: `https://archive.org/services/img/${spec.volumes[0].identifier}`,
+      coverUrl: chosenCover,
       coverPath: null,
       author: spec.author,
       artist: spec.author,
@@ -258,6 +261,7 @@ const ARCHIVE_SPECS = [
     rating: 4.92,
     eraLabel: 'Edo Period (1814–1878)',
     isFeatured: true,
+    coverPageIndex: 5,
     author: 'Katsushika Hokusai',
     attribution: 'Katsushika Hokusai (1760–1849) — Public Domain scans via Internet Archive & Brigham Young University / Smithsonian collections',
     synopsis: 'Master ukiyo-e artist Katsushika Hokusai’s landmark sequential illustration volumes depicting everyday Edo life, martial poses, folklore, nature, and expressive caricatures — widely celebrated as a foundational ancestor of modern manga.',
@@ -281,6 +285,7 @@ const ARCHIVE_SPECS = [
     genres: ['Historical', 'Drama', 'Supernatural'],
     rating: 4.78,
     eraLabel: 'Edo Period (1814–1858)',
+    coverPageIndex: 4,
     author: 'Katsushika Hokusai',
     attribution: 'Katsushika Hokusai (1760–1849) — Public Domain woodblock albums via Internet Archive institutional libraries',
     synopsis: 'Three rare Edo-era illustrated brush albums by Katsushika Hokusai—Hokusai Gashiki (1819), Hokusai Ekagami (1858), and Hokusai Shashin Gafu (1814)—preserved in institutional rare-book archives.',
@@ -300,6 +305,7 @@ const ARCHIVE_SPECS = [
     genres: ['Fantasy', 'Adventure', 'Comedy'],
     rating: 4.86,
     eraLabel: '1905–1914 Public Domain',
+    coverPageIndex: 2,
     author: 'Winsor McCay',
     attribution: 'Winsor McCay (1905–1914) — Pre-1929 Public Domain edition via Internet Archive',
     synopsis: 'Winsor McCay’s surreal full-color Sunday comic masterpiece following young Nemo’s nightly voyages into the dream kingdom of Slumberland—always ending abruptly when he falls out of bed.',

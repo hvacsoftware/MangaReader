@@ -884,8 +884,8 @@ main#mainContent {
 
 .manga-score-badge {
   position: absolute;
-  top: 8px;
-  right: 8px;
+  bottom: 8px;
+  left: 8px;
   background: var(--bg-surface-1);
   border: 1px solid var(--border-subtle);
   color: var(--text-primary);
@@ -2402,8 +2402,10 @@ body {
 
 .catalog-score-badge {
   position: absolute;
-  top: 8px;
-  right: 8px;
+  bottom: 8px;
+  left: 8px;
+  top: auto;
+  right: auto;
   background: #ffffff;
   color: #111827;
   border: 1px solid var(--border-subtle);

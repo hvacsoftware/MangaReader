@@ -16,7 +16,7 @@
       "has": [
         {
           "type": "host",
-          "value": "manga-reader-tau-six.vercel.app"
+          "value": "^manga-reader.*\\.vercel\\.app$"
         }
       ],
       "destination": "https://www.managaa.website/:path*",

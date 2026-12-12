@@ -30,7 +30,7 @@ const MANGA_DATABASE = [
     },
     "isSimulpub": false,
     "isFeatured": false,
-    "coverUrl": "https://archive.org/services/img/LittleNemo1905-1914ByWinsorMccay",
+    "coverUrl": "https://iiif.archive.org/image/iiif/3/LittleNemo1905-1914ByWinsorMccay%2Flittle-nemo_jp2.zip%2Flittle-nemo_jp2%2Flittle-nemo_0002.jp2/full/1000,/0/default.jpg",
     "coverPath": null,
     "author": "Winsor McCay",
     "artist": "Winsor McCay",
@@ -41,7 +41,7 @@ const MANGA_DATABASE = [
       "sourceName": "Internet Archive Open Collection",
       "sourceUrl": "https://archive.org/details/LittleNemo1905-1914ByWinsorMccay"
     },
-    "syncedAt": "2026-12-12T14:44:20.430Z"
+    "syncedAt": "2026-12-12T16:09:39.810Z"
   },
   {
     "id": "oa-hokusai-albums",
@@ -66,7 +66,7 @@ const MANGA_DATABASE = [
     },
     "isSimulpub": false,
     "isFeatured": false,
-    "coverUrl": "https://archive.org/services/img/hokusaigashiki00kats",
+    "coverUrl": "https://iiif.archive.org/image/iiif/3/hokusaigashiki00kats%2Fhokusaigashiki00kats_jp2.zip%2Fhokusaigashiki00kats_jp2%2Fhokusaigashiki00kats_0005.jp2/full/1000,/0/default.jpg",
     "coverPath": null,
     "author": "Katsushika Hokusai",
     "artist": "Katsushika Hokusai",
@@ -77,7 +77,7 @@ const MANGA_DATABASE = [
       "sourceName": "Internet Archive Open Collection",
       "sourceUrl": "https://archive.org/details/hokusaigashiki00kats"
     },
-    "syncedAt": "2026-12-12T14:44:19.855Z"
+    "syncedAt": "2026-12-12T16:09:38.714Z"
   },
   {
     "id": "oa-hokusai-manga",
@@ -103,7 +103,7 @@ const MANGA_DATABASE = [
     },
     "isSimulpub": false,
     "isFeatured": true,
-    "coverUrl": "https://archive.org/services/img/hokusaimangathes01kats",
+    "coverUrl": "https://iiif.archive.org/image/iiif/3/hokusaimangathes01kats%2Fhokusaimangathes01kats_jp2.zip%2Fhokusaimangathes01kats_jp2%2Fhokusaimangathes01kats_0006.jp2/full/1000,/0/default.jpg",
     "coverPath": null,
     "author": "Katsushika Hokusai",
     "artist": "Katsushika Hokusai",
@@ -114,7 +114,7 @@ const MANGA_DATABASE = [
       "sourceName": "Internet Archive Open Collection",
       "sourceUrl": "https://archive.org/details/hokusaimangathes01kats"
     },
-    "syncedAt": "2026-12-12T14:44:18.987Z"
+    "syncedAt": "2026-12-12T16:09:37.824Z"
   },
   {
     "id": "oa-pepper-and-carrot",
@@ -140,7 +140,7 @@ const MANGA_DATABASE = [
     },
     "isSimulpub": false,
     "isFeatured": true,
-    "coverUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E01P00.jpg",
+    "coverUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E01P01.jpg",
     "coverPath": null,
     "author": "David Revoy",
     "artist": "David Revoy",
@@ -151,7 +151,7 @@ const MANGA_DATABASE = [
       "sourceName": "Pepper&Carrot Official",
       "sourceUrl": "https://www.peppercarrot.com/"
     },
-    "syncedAt": "2026-12-12T14:44:06.219Z"
+    "syncedAt": "2026-12-12T16:09:33.831Z"
   },
   {
     "id": "mv-al-30002",
