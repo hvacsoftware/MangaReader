@@ -55,7 +55,7 @@ MangaVerse is engineered as a client-side edge application with sub-50ms Time-to
 ### Setup and Local Server
 ```bash
 # Clone the repository
-git clone https://github.com/avash81/MangaReader.git
+git clone https://github.com/hvacsoftware/MangaReader.git
 cd MangaReader
 
 # Start the local development server
