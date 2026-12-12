@@ -252,6 +252,26 @@
          SECTION 1: MANGA DIRECTORY & SEARCH (At Top Below Header)
          ====================================================================== -->
     <section id="directorySection" class="section-block" aria-label="Manga Directory" style="display:none;">
+      <!-- Featured Hero Spotlight Carousel (Managaa Editorial Showcase) -->
+      <div id="homeHeroSpotlight" class="home-hero-spotlight" aria-label="Featured Series Spotlight"></div>
+
+      <!-- Compact Share Strip -->
+      <div id="homeShareStrip" class="home-share-strip">
+        <div class="share-strip-left">
+          <span class="share-strip-badge">MANAGAA</span>
+          <span>Love Managaa? Share our fast, ad-safe 1,062-title manga directory with friends!</span>
+        </div>
+        <div class="share-strip-actions">
+          <button type="button" class="share-mini-btn copy" onclick="copySiteShareLink()">🔗 Copy Link</button>
+          <a class="share-mini-btn x" href="https://twitter.com/intent/tweet?text=Read%20and%20track%201%2C060%2B%20manga%20%26%20manhwa%20free%20on%20Managaa&url=https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on X">𝕏 Share</a>
+          <a class="share-mini-btn reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.managaa.website%2F&title=Managaa%20-%20Open-Access%20%26%20Official%20Manga%20Directory" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit">Reddit</a>
+          <a class="share-mini-btn wa" href="https://api.whatsapp.com/send?text=Check%20out%20Managaa%20https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- 2-Column Main Editorial Layout (Catalog Left + Trending/Schedule Right) -->
+      <div class="home-two-col-layout">
+        <div class="home-main-col">
       <div class="section-header-row">
         <div class="section-title-wrap">
           <div class="section-title-line">
@@ -375,15 +395,60 @@
         <div id="catalogPager"></div>
       </div>
 
+      <!-- 3-Column Discovery Strips (Open-Access & New | Ongoing Drops | Completed Classics) -->
+      <section id="discoveryTriSection" class="discovery-tri-section" aria-label="Curated Discovery Lists">
+        <div id="discoveryTriGrid" class="discovery-tri-grid">
+          <!-- Rendered via JS -->
+        </div>
+      </section>
+        </div><!-- /.home-main-col -->
+
+        <!-- Right Sidebar: Top Trending + Estimated Weekly Schedule -->
+        <aside class="home-sidebar-col" aria-label="Trending and Schedule Sidebar">
+          <div id="sidebarTrendingCard" class="sidebar-panel-card">
+            <div class="sidebar-panel-head">
+              <h2 class="sidebar-panel-title">Top Trending</h2>
+              <div class="sidebar-tabs" id="trendingFormatTabs" role="tablist" aria-label="Filter Trending Format">
+                <button type="button" class="sidebar-tab active" onclick="setSidebarTrendingTab('all', this)">All</button>
+                <button type="button" class="sidebar-tab" onclick="setSidebarTrendingTab('Manga', this)">Manga</button>
+                <button type="button" class="sidebar-tab" onclick="setSidebarTrendingTab('Manhwa', this)">Manhwa</button>
+              </div>
+            </div>
+            <div id="sidebarTrendingList" class="sidebar-trending-list">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+
+          <div id="sidebarScheduleCard" class="sidebar-panel-card">
+            <div class="sidebar-panel-head">
+              <h2 class="sidebar-panel-title">Weekly Schedule</h2>
+              <span class="sidebar-sub-pill" id="scheduleDayIndicator">JST</span>
+            </div>
+            <div id="sidebarScheduleDays" class="sidebar-schedule-days" role="tablist" aria-label="Weekly Release Days">
+              <!-- Rendered via JS -->
+            </div>
+            <div id="sidebarScheduleList" class="sidebar-schedule-list">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+        </aside>
+      </div><!-- /.home-two-col-layout -->
+
+      <!-- A-Z Quick Jump Directory Strip -->
+      <section id="azQuickStrip" class="az-quick-strip" aria-label="A to Z Manga Directory">
+        <!-- Rendered via JS -->
+      </section>
+
       <!-- Editorial SEO Content Guide (Intro, H2/H3 Body, Lists, External Citations, Conclusion & CTA) -->
       <article id="seoContentGuide" class="series-seo-guide home-seo-guide" aria-label="About Managaa">
         <h2>Why Read Manga Online Free on Managaa?</h2>
         <p>
-          Managaa is built for fans who want to <strong>read manga online free</strong> without slow page loads, cluttered pop-ups, or broken chapter links. With <strong>1,061 curated manga, manhwa, and webtoon series</strong>, our directory pairs instant client-side search with Tokyo-synchronized simulpub schedules and offline browser storage.
+          Managaa is built for fans who want to <strong>read open-access manga and track official series</strong> without slow page loads, cluttered pop-ups, or broken chapter links. With <strong>1,062 curated manga, manhwa, and webtoon series</strong>, our directory pairs instant client-side search with Tokyo-synchronized simulpub schedules and offline browser storage.
         </p>
 
         <h3>Popular Series Directory</h3>
         <p class="popular-links-row" style="line-height:1.8;">
+          <a href="/manga/peppercarrot">Pepper&amp;Carrot (Open-Access)</a> •
           <a href="/manga/berserk">Berserk</a> •
           <a href="/manga/one-piece">One Piece</a> •
           <a href="/manga/solo-leveling">Solo Leveling</a> •
@@ -397,22 +462,22 @@
           <a href="/manga/kingdom">Kingdom</a> •
           <a href="/manga/frieren-beyond-journeys-end">Frieren</a> •
           <a href="/manga/jojos-bizarre-adventure-part-7steel-ball-run">Steel Ball Run</a> •
-          <a href="/directory"><strong>All 1,061 Series (A–Z Directory) →</strong></a>
+          <a href="/directory"><strong>All 1,062 Series (A–Z Directory) →</strong></a>
         </p>
 
         <h3>Key Features for Manga, Manhwa &amp; Webtoon Readers</h3>
         <ul>
           <li><strong>4-Mode Adaptive Reader:</strong> Switch seamlessly between Vertical Webtoon Scroll, Right-to-Left (RTL) Japanese Manga, Double-Page Spread, and Single-Page Fit.</li>
-          <li><strong>Zero-Latency Offline Reading:</strong> Save chapters straight to your device via IndexedDB so favorite series load in 0 ms even without Wi-Fi.</li>
+          <li><strong>Zero-Latency Offline Reading:</strong> Save open-access chapters straight to your device via IndexedDB so favorite series load in 0 ms even without Wi-Fi.</li>
           <li><strong>40+ Power Tag Filters:</strong> Combine genre, demographic (Shōnen, Seinen, Shōjo, Josei), and release day filters to find your next binge in seconds.</li>
-          <li><strong>Verified Metadata &amp; Feeds:</strong> Series details, synopses, and chapter feeds are cross-referenced with official indexes including <a href="https://anilist.co" target="_blank" rel="noopener noreferrer nofollow">AniList</a> and <a href="https://mangadex.org" target="_blank" rel="noopener noreferrer nofollow">MangaDex</a>.</li>
+          <li><strong>Verified Metadata &amp; Official Publishers:</strong> Series details and release metadata are synchronized from <a href="https://anilist.co" target="_blank" rel="noopener noreferrer nofollow">AniList</a> alongside direct official links to MangaPlus, VIZ Media, Kodansha, and Open-Access archives.</li>
         </ul>
 
         <h3>How to Start Reading in 3 Quick Steps</h3>
         <ol>
-          <li>Use the search bar or genre tags above to pick from 1,000+ manga, manhwa, and webtoon titles.</li>
+          <li>Use the search bar or genre tags above to pick from 1,062 manga, manhwa, and webtoon titles.</li>
           <li>Open any series page to inspect chapter counts, synopsis, official trailers, and similar recommendations.</li>
-          <li>Click <strong>Start Chapter 1</strong> and bookmark the series to track your reading progress automatically.</li>
+          <li>Click <strong>Start Chapter 1</strong> to read open-access pages on site or track chapters with official publisher links.</li>
         </ol>
 
         <h3>Start Exploring the Catalog</h3>
@@ -420,7 +485,7 @@
           Whether you are catching up on weekly simulpub drops or discovering completed classics, Managaa keeps every chapter organized, accessible, and fast across desktop and mobile.
         </p>
         <div class="series-cta-row" style="margin-top:12px;">
-          <button type="button" class="btn-primary-glow" onclick="window.scrollTo({top:0,behavior:'smooth'})">Browse All 1,061 Titles</button>
+          <button type="button" class="btn-primary-glow" onclick="window.scrollTo({top:0,behavior:'smooth'})">Browse All 1,062 Titles</button>
           <button type="button" class="btn-shelf-trigger" onclick="openLibraryModal()">Open My Library</button>
           <a href="/contact" class="btn-shelf-trigger" style="text-decoration:none;">Request a Manga</a>
         </div>
@@ -428,9 +493,9 @@
         <h3>Frequently Asked Questions</h3>
         <dl class="faq-list">
           <dt><strong>What is Managaa and how many manga titles are available?</strong></dt>
-          <dd>Managaa indexes 1,061 curated manga, manhwa, and webtoon series across Shōnen, Seinen, Shōjo, and Josei demographics with full chapter metadata.</dd>
+          <dd>Managaa indexes 1,062 curated manga, manhwa, and webtoon series across Shōnen, Seinen, Shōjo, and Josei demographics with full chapter metadata.</dd>
           <dt><strong>Can I read manga offline on Managaa?</strong></dt>
-          <dd>Yes. Chapters can be cached locally via IndexedDB for instant offline reading across desktop and mobile.</dd>
+          <dd>Yes. Open-access and public-domain chapters can be cached locally via IndexedDB for instant offline reading across desktop and mobile.</dd>
           <dt><strong>How does Managaa support official manga publishers?</strong></dt>
           <dd>Licensed series from MangaPlus, VIZ Media, Kodansha K-Manga, Dark Horse, Yen Press, Comikey, and WEBTOON link directly to their official platforms.</dd>
         </dl>
@@ -510,14 +575,21 @@
       </nav>
 
       <!-- Right Action Controls -->
-      <div style="display:flex; align-items:center; gap:10px;">
+      <div class="reader-top-right-controls" style="display:flex; align-items:center; gap:8px;">
+        <select id="readerThemeSelect" class="reader-theme-select" onchange="setReaderTheme(this.value)" title="Reader Theme" aria-label="Reader Theme">
+          <option value="white">Light</option>
+          <option value="sepia">Sepia</option>
+          <option value="charcoal">Charcoal</option>
+          <option value="oled">OLED</option>
+        </select>
+
         <!-- Discussions Button -->
         <button class="action-pill-btn" onclick="toggleDiscussionsDrawer()" title="Chapter Comments">
-          💬 Comments (<span id="readerCommentsPillCount">0</span>)
+          💬 <span class="hide-mobile">Comments</span> (<span id="readerCommentsPillCount">0</span>)
         </button>
 
         <!-- Exit Reader Button -->
-        <button class="modal-close-icon" onclick="closeReader()" title="Close Reader (Esc)">
+        <button class="modal-close-icon" onclick="closeReader()" title="Close Reader (Esc)" aria-label="Close Reader">
           ✕
         </button>
       </div>
@@ -532,7 +604,7 @@
     </div>
 
     <!-- Bottom Scrubber & Progress Strip -->
-    <div class="reader-bottom-strip">
+    <div id="readerBottomStrip" class="reader-bottom-strip">
       <div class="scrubber-container reader-floating-scrubber">
         <button class="action-pill-btn scrubber-btn" onclick="prevReaderPage()">‹ Prev</button>
         <input type="range" id="pageScrubber" class="page-scrubber-slider" min="1" max="8" value="1" oninput="jumpToPage(this.value)" title="Page Scrubber"/>

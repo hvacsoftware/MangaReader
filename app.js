@@ -35435,7 +35435,8 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
   const themeSelect = document.getElementById("readerThemeSelect");
   if (themeSelect) themeSelect.value = AppState.activeReader.theme || "white";
 
-  document.getElementById("readerMangaTitle").textContent = manga.title;
+  const titleEl = document.getElementById("readerMangaTitle");
+  if (titleEl) titleEl.textContent = manga.title;
 
   // Build chapter selector cleanly from verified catalog counts
   const select = document.getElementById("readerChapterSelect");
@@ -35703,12 +35704,17 @@ function renderReaderViewport() {
 
   const hasLivePages = (manga.customPages && manga.customPages.length > 0) || (AppState.activeReader._offlinePages && AppState.activeReader._offlinePages.length > 0);
 
+  const bottomStrip = document.getElementById("readerBottomStrip");
+  if (bottomStrip) {
+    bottomStrip.style.display = (hasLivePages && mode !== "vertical") ? "flex" : "none";
+  }
+
   const pageLabel = document.getElementById("readerPageNumLabel");
   if (pageLabel) pageLabel.textContent = hasLivePages ? `Page ${currentPage} / ${totalPages}` : `Chapter ${chapterNumber}`;
 
   const breadcrumbPage = document.getElementById("readerBreadcrumbPageBadge");
   if (breadcrumbPage) {
-    breadcrumbPage.textContent = !hasLivePages ? `Chapter ${chapterNumber} Tracker` : (mode === "vertical" ? "All Pages" : `Page ${currentPage} / ${totalPages}`);
+    breadcrumbPage.textContent = !hasLivePages ? `Chapter ${chapterNumber}` : (mode === "vertical" ? `${totalPages} Pages` : `Page ${currentPage} / ${totalPages}`);
   }
 
   const subbarTitle = document.getElementById("readerSubbarTitle");
@@ -35729,18 +35735,9 @@ function renderReaderViewport() {
   }
 
   // Smart previous / next chapter calculation
-  let prevCh = null;
-  let nextCh = null;
-  if (AppState.activeSeriesChapters && AppState.activeSeriesChapters.length > 0) {
-    const sortedNums = AppState.activeSeriesChapters
-      .map(c => c.number)
-      .sort((a, b) => parseFloat(a) - parseFloat(b));
-    const curIdx = sortedNums.indexOf(String(chapterNumber));
-    if (curIdx > 0) prevCh = sortedNums[curIdx - 1];
-    if (curIdx !== -1 && curIdx < sortedNums.length - 1) nextCh = sortedNums[curIdx + 1];
-  }
-  if (!prevCh && Number(chapterNumber) > 1) prevCh = String(Number(chapterNumber) - 1);
-  if (!nextCh && Number(chapterNumber) < manga.totalChapters) nextCh = String(Number(chapterNumber) + 1);
+  const allChapters = _getReaderChapterEntries(manga);
+  let prevCh = _resolveAdjacentChapter(manga, chapterNumber, -1);
+  let nextCh = _resolveAdjacentChapter(manga, chapterNumber, 1);
 
   const prevAttr = prevCh ? `onclick="openReader('${manga.id}', '${prevCh}')"` : "disabled";
   const nextAttr = nextCh ? `onclick="openReader('${manga.id}', '${nextCh}')"` : "disabled";
@@ -35762,22 +35759,26 @@ function renderReaderViewport() {
     ? `<a class="btn-bridge-secondary" href="${anilistUrl}" target="_blank" rel="noopener noreferrer">View Metadata on AniList ↗</a>`
     : `<button type="button" class="btn-bridge-secondary" onclick="toggleCardFavorite(event, '${manga.id}')">Save Series to Library</button>`;
 
+  const coverUrl = typeof generateCoverSVG === "function" ? generateCoverSVG(manga) : (manga.cover || "");
   const officialBridgeHtml = !hasLivePages ? `
-    <div class="reader-official-bridge-card">
-      <div class="bridge-card-icon">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-      </div>
-      <span class="bridge-tag">OFFICIAL LICENSED RELEASE</span>
-      <h2 class="bridge-title">${escapeHtml(manga.title)} — Chapter ${chapterNumber}</h2>
-      <p class="bridge-desc">Managaa respects creator and publisher rights by directing readers to authorized licensed platforms. Read Chapter ${chapterNumber} officially on ${publisherName} and track your progress here.</p>
-      <div class="bridge-actions">
-        <a class="btn-bridge-read" href="${publisherUrl}" target="_blank" rel="noopener noreferrer">
-          Read on ${publisherName} →
-        </a>
-        ${secondaryActionHtml}
-      </div>
-      <div class="bridge-meta-note">
-        <span>Official Publisher Hub • Progress Saved in Local Tracker</span>
+    <div class="reader-official-stage">
+      ${coverUrl ? `<div class="reader-official-stage-backdrop" style="background-image:url('${coverUrl}')"></div>` : ""}
+      <div class="reader-official-bridge-card">
+        <div class="bridge-card-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <span class="bridge-tag">OFFICIAL LICENSED RELEASE</span>
+        <h2 class="bridge-title">${escapeHtml(manga.title)} — Chapter ${chapterNumber}</h2>
+        <p class="bridge-desc">Managaa respects creator and publisher rights by directing readers to authorized licensed platforms. Read Chapter ${chapterNumber} officially on ${publisherName} and track your progress here.</p>
+        <div class="bridge-actions">
+          <a class="btn-bridge-read" href="${publisherUrl}" target="_blank" rel="noopener noreferrer">
+            Read on ${publisherName} →
+          </a>
+          ${secondaryActionHtml}
+        </div>
+        <div class="bridge-meta-note">
+          <span>Official Publisher Hub • Progress Saved in Local Tracker</span>
+        </div>
       </div>
     </div>
   ` : "";
@@ -35802,44 +35803,110 @@ function renderReaderViewport() {
       }).join("")
     : "";
 
+  const milestoneHtml = `
+    <div class="reader-climax-card reader-milestone-card">
+      <div class="milestone-badge-circle">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <span class="climax-badge milestone-label">MILESTONE COMPLETED</span>
+      <h3 class="climax-title milestone-title">End of Chapter ${chapterNumber}</h3>
+      <p class="climax-desc milestone-desc">${nextCh ? `Enjoyed Chapter ${chapterNumber}? Chapter ${nextCh} continues the journey. Save this title to your library to track new chapter drops automatically!` : `You have completed Chapter ${chapterNumber}. All caught up with the latest releases!`}</p>
+      <div class="climax-actions milestone-actions">
+        <button class="climax-next-btn milestone-next-btn" ${nextAttr}>Next Chapter →</button>
+        <button class="climax-fav-btn milestone-fav-btn" onclick="toggleCardFavorite(event, '${manga.id}')" title="Save to Favorites" aria-label="Favorite">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+      </div>
+      <div class="milestone-status-line">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        <span>Saved to Reading History • 100% Chapter Progress</span>
+      </div>
+    </div>
+  `;
+
+  let stageBodyHtml = "";
   if (mode === "vertical" || !hasLivePages) {
-    viewport.innerHTML = `
+    stageBodyHtml = `
       <div class="reader-viewport-vertical">
-        ${quickNavHtml}
+        ${hasLivePages ? quickNavHtml : ""}
         ${officialBridgeHtml}
         ${livePagesHtml}
+        ${milestoneHtml}
+      </div>
+    `;
+  } else if (mode === "double-spread") {
+    const page1 = currentPage;
+    const page2 = Math.min(totalPages, currentPage + 1);
+    const src1 = getReaderPageSrc(manga, chapterNumber, page1, totalPages);
+    const src2 = getReaderPageSrc(manga, chapterNumber, page2, totalPages);
+    stageBodyHtml = `
+      ${quickNavHtml}
+      ${openAccessAttributionHtml}
+      <div class="reader-viewport-spread" style="position:relative;">
+        <div class="tap-zone-left" onclick="prevReaderPage()" title="Previous Page"></div>
+        <div class="tap-zone-right" onclick="nextReaderPage()" title="Next Page"></div>
+        <img class="spread-page-img" src="${src1}" alt="Page ${page1}" referrerpolicy="no-referrer"/>
+        ${page2 !== page1 ? `<img class="spread-page-img" src="${src2}" alt="Page ${page2}" referrerpolicy="no-referrer"/>` : ""}
+      </div>
+    `;
+  } else {
+    const src = getReaderPageSrc(manga, chapterNumber, currentPage, totalPages);
+    stageBodyHtml = `
+      ${quickNavHtml}
+      ${openAccessAttributionHtml}
+      <div class="reader-viewport-single" style="position:relative;">
+        <div class="tap-zone-left" onclick="${mode === 'single-rtl' ? 'nextReaderPage()' : 'prevReaderPage()'}" title="Flip"></div>
+        <div class="tap-zone-right" onclick="${mode === 'single-rtl' ? 'prevReaderPage()' : 'nextReaderPage()'}" title="Flip"></div>
+        <img class="paginated-img" src="${src}" alt="Page ${currentPage}" referrerpolicy="no-referrer"/>
+      </div>
+    `;
+  }
 
-        <!-- Screen 4 Chapter Climax / Milestone Completed Card (Stitch design system) -->
-        <div class="reader-climax-card reader-milestone-card">
-          <div class="milestone-badge-circle">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
-          </div>
-          <span class="climax-badge milestone-label">MILESTONE COMPLETED</span>
-          <h3 class="climax-title milestone-title">End of Chapter ${chapterNumber}</h3>
-          <p class="climax-desc milestone-desc">${nextCh ? `Enjoyed Chapter ${chapterNumber}? Chapter ${nextCh} continues the journey. Save this title to your library to track new chapter drops automatically!` : `You have completed Chapter ${chapterNumber}. All caught up with the latest official releases!`}</p>
-          <div class="climax-actions milestone-actions">
-            <button class="climax-next-btn milestone-next-btn" ${nextAttr}>Next Chapter →</button>
-            <button class="climax-fav-btn milestone-fav-btn" onclick="toggleCardFavorite(event, '${manga.id}')" title="Save to Favorites" aria-label="Favorite">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-            </button>
-          </div>
-          <div class="milestone-status-line">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            <span>Saved to Reading History • 100% Chapter Progress</span>
-          </div>
+  const modeSwitcherHtml = hasLivePages ? `
+    <button type="button" class="docked-ctrl-btn ${mode === 'vertical' ? 'active' : ''}" onclick="setReaderMode('vertical')">Scroll</button>
+    <button type="button" class="docked-ctrl-btn ${mode === 'single-rtl' ? 'active' : ''}" onclick="setReaderMode('single-rtl')">RTL Page</button>
+    <button type="button" class="docked-ctrl-btn ${mode === 'double-spread' ? 'active' : ''}" onclick="setReaderMode('double-spread')">Spread</button>
+    <button type="button" class="docked-ctrl-btn" onclick="downloadCurrentChapterOffline()">Save Offline</button>
+  ` : `
+    <button type="button" class="docked-ctrl-btn" onclick="markCurrentChapterTracked()">✓ Mark Complete</button>
+    <a class="docked-ctrl-btn active" href="${publisherUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Official ↗</a>
+  `;
+
+  const dockedControlsHtml = `
+    <div class="reader-docked-controls">
+      <div class="docked-status-wrap">
+        <span class="docked-status-title">Reading Chapter ${chapterNumber}${allChapters.length ? ` of ${allChapters.length}` : ""}</span>
+        <span class="docked-status-sub">${hasLivePages ? `${totalPages} pages • ${manga.openAccess?.license || "Open Reader"}` : `Licensed • ${publisherName}`}</span>
+      </div>
+      <div class="docked-actions-group">
+        <button type="button" class="docked-ctrl-btn" ${prevAttr}>‹ Prev Ch</button>
+        ${modeSwitcherHtml}
+        <button type="button" class="docked-ctrl-btn" ${nextAttr}>Next Ch ›</button>
+      </div>
+    </div>
+  `;
+
+  const sidebarHtml = _buildReaderChaptersSidebarHtml(manga, chapterNumber, allChapters);
+  const seriesInfoCardHtml = _buildReaderSeriesInfoHtml(manga, publisherName, coverUrl);
+  const similarGridHtml = _buildReaderSimilarHtml(manga);
+
+  viewport.innerHTML = `
+    <div class="reader-workspace">
+      <div class="reader-main-stage-col">
+        <div class="reader-stage-surface">
+          ${stageBodyHtml}
         </div>
-
-        <!-- Chapter Discussion Section (Webtoons / MangaPlus style) -->
+        ${dockedControlsHtml}
+        ${seriesInfoCardHtml}
+        ${similarGridHtml}
         <section id="chapterDiscussionSection" class="reader-comments-section">
           <div class="comments-section-header">
             <div class="comments-section-title">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-              <span>Chapter Discussion (<span id="chapterCommentCount">2</span>)</span>
+              <span>Chapter Discussion (<span id="chapterCommentCount">0</span>)</span>
             </div>
             <span class="comments-guidelines-hint">Keep it respectful • Tag spoilers</span>
           </div>
-
-          <!-- Comment Input Box -->
           <div class="comment-input-box">
             <textarea id="chapterCommentInput" class="comment-textarea" placeholder="Share your thoughts or theories on Chapter ${chapterNumber}..." rows="3" maxlength="800"></textarea>
             <div class="comment-input-footer">
@@ -35850,59 +35917,32 @@ function renderReaderViewport() {
               <button class="btn-primary-glow comment-post-btn" onclick="postInlineChapterComment()">Post Comment</button>
             </div>
           </div>
-
-          <!-- Comments List -->
           <div id="chapterCommentsList" class="chapter-comments-list"></div>
         </section>
-
-        <!-- Floating Scroll to Top button (Webtoons style) -->
-        <button id="readerScrollTopBtn" class="reader-scroll-top-btn" onclick="scrollReaderToTop()" title="Back to Top" aria-label="Back to Top">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
-        </button>
       </div>
-    `;
+      <aside class="reader-chapters-sidebar" aria-label="Chapter List Sidebar">
+        ${sidebarHtml}
+      </aside>
+    </div>
+    <button id="readerScrollTopBtn" class="reader-scroll-top-btn" onclick="scrollReaderToTop()" title="Back to Top" aria-label="Back to Top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+  `;
 
-    if (AppState.activeReader.currentPage === 1) {
-      viewport.scrollTop = 0;
-    }
-
-    viewport.onscroll = () => {
-      const scrollPercent = viewport.scrollTop / (viewport.scrollHeight - viewport.clientHeight);
-      if (fill) fill.style.width = `${Math.min(100, Math.round(scrollPercent * 100))}%`;
-      const topBtn = document.getElementById("readerScrollTopBtn");
-      if (topBtn) {
-        topBtn.classList.toggle("visible", viewport.scrollTop > 350);
-      }
-    };
-    loadAndRenderChapterComments();
-  } else if (mode === "double-spread") {
-    // Mode 2: Double-Page Spread
-    const page1 = currentPage;
-    const page2 = Math.min(totalPages, currentPage + 1);
-    const src1 = getReaderPageSrc(manga, chapterNumber, page1, totalPages);
-    const src2 = getReaderPageSrc(manga, chapterNumber, page2, totalPages);
-
-    viewport.innerHTML = `
-      ${quickNavHtml}
-      <div class="tap-zone-left" onclick="prevReaderPage()" title="Previous Page"></div>
-      <div class="tap-zone-right" onclick="nextReaderPage()" title="Next Page"></div>
-      <div class="reader-viewport-spread">
-        <img class="spread-page-img" src="${src1}" alt="Page ${page1}" referrerpolicy="no-referrer"/>
-        ${page2 !== page1 ? `<img class="spread-page-img" src="${src2}" alt="Page ${page2}" referrerpolicy="no-referrer"/>` : ""}
-      </div>
-    `;
-  } else {
-    // Mode 3: Single Page (RTL or LTR)
-    const src = getReaderPageSrc(manga, chapterNumber, currentPage, totalPages);
-    viewport.innerHTML = `
-      ${quickNavHtml}
-      <div class="tap-zone-left" onclick="${mode === 'single-rtl' ? 'nextReaderPage()' : 'prevReaderPage()'}" title="Flip"></div>
-      <div class="tap-zone-right" onclick="${mode === 'single-rtl' ? 'prevReaderPage()' : 'nextReaderPage()'}" title="Flip"></div>
-      <div class="reader-viewport-single">
-        <img class="paginated-img" src="${src}" alt="Page ${currentPage}" referrerpolicy="no-referrer"/>
-      </div>
-    `;
+  if (AppState.activeReader.currentPage === 1) {
+    viewport.scrollTop = 0;
   }
+
+  viewport.onscroll = () => {
+    const denom = Math.max(1, viewport.scrollHeight - viewport.clientHeight);
+    const scrollPercent = viewport.scrollTop / denom;
+    if (fill) fill.style.width = `${Math.min(100, Math.round(scrollPercent * 100))}%`;
+    const topBtn = document.getElementById("readerScrollTopBtn");
+    if (topBtn) {
+      topBtn.classList.toggle("visible", viewport.scrollTop > 350);
+    }
+  };
+  loadAndRenderChapterComments();
 }
 
 function _resolveAdjacentChapter(manga, chapterNumber, direction) {
@@ -38321,5 +38361,434 @@ function copySeriesShareLink(slug, mangaId) {
 if (typeof document !== "undefined" && typeof document.addEventListener === "function") {
   document.addEventListener("DOMContentLoaded", () => {
     showCookieConsentBanner(false);
+    initHomeEditorialWidgets();
   });
+}
+
+// ==========================================================================
+// MANAGAA EDITORIAL HOMEPAGE + 2-COLUMN READER WORKSPACE HELPERS
+// ==========================================================================
+
+function _getReaderChapterEntries(manga) {
+  if (AppState.activeSeriesChapters && AppState.activeSeriesManga && AppState.activeSeriesManga.id === manga.id && AppState.activeSeriesChapters.length > 0) {
+    return AppState.activeSeriesChapters
+      .map(c => ({ number: String(c.number), title: c.title || `Chapter ${c.number}` }))
+      .sort((a, b) => parseFloat(a.number) - parseFloat(b.number));
+  }
+  if (Array.isArray(manga.chapters) && manga.chapters.length > 0) {
+    return manga.chapters.map(c => ({ number: String(c.number), title: c.title || `Chapter ${c.number}` }));
+  }
+  const total = Math.max(1, Number(manga.totalChapters) || 1);
+  return Array.from({ length: total }, (_, i) => ({ number: String(i + 1), title: `Chapter ${i + 1}` }));
+}
+
+function setReaderMode(mode) {
+  if (!AppState.activeReader) return;
+  AppState.activeReader.mode = mode;
+  renderReaderViewport();
+}
+
+function markCurrentChapterTracked() {
+  const { manga, chapterNumber, totalPages } = AppState.activeReader || {};
+  if (!manga) return;
+  MangaDB.saveProgress(manga.id, chapterNumber, totalPages || 1, totalPages || 1);
+  try {
+    const key = `mv_read_chs_${manga.id}`;
+    const arr = JSON.parse(localStorage.getItem(key) || "[]");
+    if (!arr.includes(String(chapterNumber))) {
+      arr.push(String(chapterNumber));
+      localStorage.setItem(key, JSON.stringify(arr.slice(-500)));
+    }
+  } catch (e) {}
+  if (typeof showToast === "function") {
+    showToast(`Chapter ${chapterNumber} marked as completed!`, "success");
+  }
+  const tile = document.querySelector(`.reader-ch-tile[data-ch="${CSS?.escape ? CSS.escape(String(chapterNumber)) : String(chapterNumber)}"]`);
+  if (tile) tile.classList.add("read");
+}
+
+function _buildReaderChaptersSidebarHtml(manga, currentChapterNum, allChapters) {
+  const chunkSize = 100;
+  const total = allChapters.length;
+  const curIdx = Math.max(0, allChapters.findIndex(c => String(c.number) === String(currentChapterNum)));
+  const activeChunk = Math.floor(curIdx / chunkSize);
+  const totalChunks = Math.max(1, Math.ceil(total / chunkSize));
+
+  let readSet = new Set();
+  try {
+    readSet = new Set(JSON.parse(localStorage.getItem(`mv_read_chs_${manga.id}`) || "[]").map(String));
+  } catch (e) {}
+
+  AppState._readerSidebarState = { mangaId: manga.id, currentChapterNum: String(currentChapterNum), allChapters, activeChunk, totalChunks, chunkSize, readSet };
+
+  const chunkOptionsHtml = Array.from({ length: totalChunks }, (_, idx) => {
+    const startNum = allChapters[idx * chunkSize]?.number || idx * chunkSize + 1;
+    const endNum = allChapters[Math.min(total - 1, (idx + 1) * chunkSize - 1)]?.number || (idx + 1) * chunkSize;
+    return `<option value="${idx}" ${idx === activeChunk ? "selected" : ""}>Ch. ${String(startNum).padStart(3, "0")} - ${String(endNum).padStart(3, "0")}</option>`;
+  }).join("");
+
+  const tilesHtml = _renderSidebarChunkTiles(allChapters.slice(activeChunk * chunkSize, (activeChunk + 1) * chunkSize), manga.id, currentChapterNum, readSet);
+
+  return `
+    <div class="reader-chapters-panel">
+      <div class="chapters-panel-top">
+        <h3 class="chapters-panel-heading">Chapters</h3>
+        <input type="text" id="readerChapterFilterInput" class="chapters-filter-input" placeholder="Find ch..." oninput="filterReaderSidebarChapters(this.value)" aria-label="Filter chapters"/>
+      </div>
+      ${totalChunks > 1 ? `
+        <div class="chapters-range-row">
+          <button type="button" class="chapters-range-btn" onclick="stepReaderChapterChunk(-1)" aria-label="Previous chapter range">‹</button>
+          <select id="readerChapterChunkSelect" class="chapters-range-select" onchange="changeReaderChapterChunk(parseInt(this.value, 10))" aria-label="Chapter Range">
+            ${chunkOptionsHtml}
+          </select>
+          <button type="button" class="chapters-range-btn" onclick="stepReaderChapterChunk(1)" aria-label="Next chapter range">›</button>
+        </div>
+      ` : ""}
+      <div id="readerSidebarChGrid" class="reader-ch-grid">
+        ${tilesHtml}
+      </div>
+      <div class="chapters-panel-footer">
+        <span>${total} ${total === 1 ? "chapter" : "chapters"} in catalog</span>
+        <span>Current: Ch. ${escapeHtml(String(currentChapterNum))}</span>
+      </div>
+    </div>
+  `;
+}
+
+function _renderSidebarChunkTiles(chaptersSlice, mangaId, currentChapterNum, readSet) {
+  return chaptersSlice.map(ch => {
+    const numStr = String(ch.number);
+    const isActive = numStr === String(currentChapterNum);
+    const isRead = readSet && readSet.has(numStr);
+    return `<button type="button" class="reader-ch-tile ${isActive ? "active" : ""} ${isRead ? "read" : ""}" data-ch="${escapeHtml(numStr)}" onclick="openReader('${mangaId}', '${escapeHtml(numStr)}')" title="${escapeHtml(ch.title)}">${escapeHtml(numStr)}</button>`;
+  }).join("");
+}
+
+function filterReaderSidebarChapters(query) {
+  const st = AppState._readerSidebarState;
+  const grid = document.getElementById("readerSidebarChGrid");
+  if (!st || !grid) return;
+  const q = String(query || "").trim().toLowerCase();
+  const slice = q
+    ? st.allChapters.filter(c => String(c.number).toLowerCase().includes(q) || String(c.title).toLowerCase().includes(q)).slice(0, 120)
+    : st.allChapters.slice(st.activeChunk * st.chunkSize, (st.activeChunk + 1) * st.chunkSize);
+  grid.innerHTML = slice.length > 0
+    ? _renderSidebarChunkTiles(slice, st.mangaId, st.currentChapterNum, st.readSet)
+    : `<div style="grid-column:1/-1;text-align:center;font-size:0.78rem;opacity:0.7;padding:14px 0;">No chapter match</div>`;
+}
+
+function changeReaderChapterChunk(chunkIdx) {
+  const st = AppState._readerSidebarState;
+  const grid = document.getElementById("readerSidebarChGrid");
+  if (!st || !grid) return;
+  st.activeChunk = Math.max(0, Math.min(st.totalChunks - 1, Number(chunkIdx) || 0));
+  const sel = document.getElementById("readerChapterChunkSelect");
+  if (sel) sel.value = String(st.activeChunk);
+  const input = document.getElementById("readerChapterFilterInput");
+  if (input) input.value = "";
+  grid.innerHTML = _renderSidebarChunkTiles(
+    st.allChapters.slice(st.activeChunk * st.chunkSize, (st.activeChunk + 1) * st.chunkSize),
+    st.mangaId,
+    st.currentChapterNum,
+    st.readSet
+  );
+}
+
+function stepReaderChapterChunk(delta) {
+  const st = AppState._readerSidebarState;
+  if (!st) return;
+  changeReaderChapterChunk(st.activeChunk + delta);
+}
+
+function _buildReaderSeriesInfoHtml(manga, publisherName, coverUrl) {
+  const genres = Array.isArray(manga.genres) ? manga.genres.slice(0, 4).join(", ") : "Manga";
+  const statusStr = manga.releaseDay && manga.releaseDay !== "Archive" ? `Ongoing • ${manga.releaseDay}` : "Completed Archive";
+  const slug = encodeURIComponent(manga.slug || manga.id);
+  const shareUrl = encodeURIComponent(`https://www.managaa.website/manga/${slug}`);
+  const shareTitle = encodeURIComponent(`Read ${manga.title} on Managaa`);
+  return `
+    <div class="reader-series-info-card">
+      <img class="reader-info-poster" src="${coverUrl}" alt="${escapeHtml(manga.title)} cover" referrerpolicy="no-referrer"/>
+      <div>
+        <h2 class="reader-info-title">${escapeHtml(manga.title)}</h2>
+        <div class="reader-info-badges">
+          <span class="reader-info-badge">${escapeHtml(manga.type || "Manga")}</span>
+          <span class="reader-info-badge">${escapeHtml(manga.demographic || "General")}</span>
+          <span class="reader-info-badge">${manga.openAccess ? escapeHtml(manga.openAccess.license || "Open-Access") : "Official Hub"}</span>
+        </div>
+        <p class="reader-info-synopsis">${escapeHtml(manga.synopsis || manga.description || `${manga.title} directory entry on Managaa.`)}</p>
+        <div class="reader-info-meta-grid">
+          <div><b>Genres:</b> ${escapeHtml(genres)}</div>
+          <div><b>Status:</b> ${escapeHtml(statusStr)}</div>
+          <div><b>Author:</b> ${escapeHtml(manga.author || "Staff Archive")}</div>
+          <div><b>Source:</b> ${escapeHtml(publisherName)}</div>
+          <div><b>Chapters:</b> ${manga.totalChapters || 1}</div>
+          <div><button type="button" onclick="exitReaderToSeries()" style="background:none;border:none;color:var(--accent-terracotta);font-weight:700;cursor:pointer;padding:0;font-size:inherit;">Full Series Details →</button></div>
+        </div>
+      </div>
+      <div class="reader-info-rating-col">
+        <div>
+          <div style="font-size:0.72rem;opacity:0.75;">Community Rating</div>
+          <div class="reader-info-score-big">★ ${manga.rating || "4.7"}<span style="font-size:0.8rem;opacity:0.6;"> / 5</span></div>
+        </div>
+        <button type="button" class="docked-ctrl-btn" onclick="toggleCardFavorite(event, '${manga.id}')" style="width:100%;justify-content:center;">♡ Save to Library</button>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;">
+          <button type="button" class="share-mini-btn copy" onclick="copySeriesShareLink('${escapeHtml(manga.slug || manga.id)}', '${manga.id}')">🔗</button>
+          <a class="share-mini-btn x" href="https://twitter.com/intent/tweet?text=${shareTitle}&url=${shareUrl}" target="_blank" rel="noopener noreferrer">𝕏</a>
+          <a class="share-mini-btn reddit" href="https://www.reddit.com/submit?url=${shareUrl}&title=${shareTitle}" target="_blank" rel="noopener noreferrer">R</a>
+          <a class="share-mini-btn wa" href="https://api.whatsapp.com/send?text=${shareTitle}%20${shareUrl}" target="_blank" rel="noopener noreferrer">W</a>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function _buildReaderSimilarHtml(manga) {
+  if (typeof MANGA_DATABASE === "undefined" || !Array.isArray(MANGA_DATABASE)) return "";
+  const baseGenres = new Set(manga.genres || []);
+  const picks = MANGA_DATABASE
+    .filter(m => m.id !== manga.id)
+    .map(m => {
+      const overlap = (m.genres || []).filter(g => baseGenres.has(g)).length;
+      const demoBonus = m.demographic === manga.demographic ? 0.5 : 0;
+      const score = overlap * 2 + demoBonus + (parseFloat(m.rating) || 0) * 0.1;
+      return { m, score };
+    })
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 6)
+    .map(x => x.m);
+
+  if (picks.length === 0) return "";
+  return `
+    <div class="reader-similar-section">
+      <h3 class="reader-similar-title">You May Also Like</h3>
+      <div class="reader-similar-grid">
+        ${picks.map(s => `
+          <div class="reader-similar-card" onclick="openReader('${s.id}', 1)">
+            <img src="${typeof generateCoverSVG === "function" ? generateCoverSVG(s) : (s.cover || "")}" alt="${escapeHtml(s.title)}" loading="lazy" referrerpolicy="no-referrer"/>
+            <div class="reader-similar-card-title">${escapeHtml(s.title)}</div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `;
+}
+
+function copySiteShareLink() {
+  const url = "https://www.managaa.website/";
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).catch(() => {});
+  }
+  if (typeof showToast === "function") {
+    showToast("Managaa URL copied to clipboard!", "success");
+  }
+}
+
+let _activeHeroSlideIdx = 0;
+function _getHeroSpotlightItems() {
+  if (typeof MANGA_DATABASE === "undefined" || !Array.isArray(MANGA_DATABASE)) return [];
+  const preferredIds = ["peppercarrot", "hokusai-manga", "little-nemo-in-slumberland", "one-piece", "berserk"];
+  const picked = [];
+  for (const id of preferredIds) {
+    const found = MANGA_DATABASE.find(m => m.id === id || m.slug === id);
+    if (found) picked.push(found);
+  }
+  if (picked.length < 5) {
+    const rest = MANGA_DATABASE.filter(m => !picked.includes(m)).sort((a, b) => parseFloat(b.rating || 0) - parseFloat(a.rating || 0)).slice(0, 5 - picked.length);
+    picked.push(...rest);
+  }
+  return picked;
+}
+
+function renderHomeSpotlight(idx = 0) {
+  const host = document.getElementById("homeHeroSpotlight");
+  if (!host) return;
+  const items = _getHeroSpotlightItems();
+  if (items.length === 0) return;
+  _activeHeroSlideIdx = ((idx % items.length) + items.length) % items.length;
+  const manga = items[_activeHeroSlideIdx];
+  const coverUrl = typeof generateCoverSVG === "function" ? generateCoverSVG(manga) : (manga.cover || "");
+  const genres = (manga.genres || []).slice(0, 3).join(", ");
+  const isOngoing = manga.releaseDay && manga.releaseDay !== "Archive";
+
+  host.innerHTML = `
+    <div class="hero-slide-inner">
+      ${coverUrl ? `<div class="hero-backdrop-blur" style="background-image:url('${coverUrl}')"></div>` : ""}
+      <div class="hero-content-left">
+        <div class="hero-kicker-row">
+          <span class="hero-pill-format">${escapeHtml(manga.type || "Manga")}</span>
+          ${manga.openAccess ? `<span class="hero-pill-open">FREE FULL CHAPTERS • ${escapeHtml(manga.openAccess.license || "Open-Access")}</span>` : `<span class="hero-pill-meta">Official Hub • ${escapeHtml(manga.demographic || "Catalog")}</span>`}
+          ${genres ? `<span class="hero-pill-meta">${escapeHtml(genres)}</span>` : ""}
+        </div>
+        <h2 class="hero-spotlight-title">${escapeHtml(manga.title)}</h2>
+        <p class="hero-spotlight-synopsis">${escapeHtml(manga.synopsis || `Explore ${manga.title} chapters, synopsis, and metadata on Managaa.`)}</p>
+        <div class="hero-stats-box">
+          <div class="hero-stat-cell">
+            <span class="hero-stat-label">Score</span>
+            <span class="hero-stat-val">★ ${manga.rating || "4.8"}</span>
+          </div>
+          <div class="hero-stat-cell">
+            <span class="hero-stat-label">Chapters</span>
+            <span class="hero-stat-val">${manga.totalChapters || 1}</span>
+          </div>
+          <div class="hero-stat-cell">
+            <span class="hero-stat-label">Schedule</span>
+            <span class="hero-stat-val">${isOngoing ? escapeHtml(manga.releaseDay) : "Completed"}</span>
+          </div>
+        </div>
+        <div class="hero-cta-row">
+          <button type="button" class="hero-primary-btn" onclick="openReader('${manga.id}', 1)">
+            ${manga.openAccess ? "Read Full Series Free →" : "Open Ch. 1 Tracker →"}
+          </button>
+          <button type="button" class="hero-secondary-btn" onclick="openMangaDetails('${manga.id}')">Series Details</button>
+        </div>
+      </div>
+      <div class="hero-art-right">
+        <div class="hero-cover-frame" onclick="openMangaDetails('${manga.id}')" style="cursor:pointer;">
+          <img src="${coverUrl}" alt="${escapeHtml(manga.title)} cover" referrerpolicy="no-referrer"/>
+        </div>
+      </div>
+    </div>
+    <div class="hero-nav-pager">
+      <button type="button" class="hero-nav-btn" onclick="cycleHeroSpotlight(-1)" aria-label="Previous spotlight">‹</button>
+      <span class="hero-nav-count">${_activeHeroSlideIdx + 1} / ${items.length}</span>
+      <button type="button" class="hero-nav-btn" onclick="cycleHeroSpotlight(1)" aria-label="Next spotlight">›</button>
+    </div>
+  `;
+}
+
+function cycleHeroSpotlight(delta) {
+  renderHomeSpotlight(_activeHeroSlideIdx + delta);
+}
+
+function renderDiscoveryTriGrid() {
+  const host = document.getElementById("discoveryTriGrid");
+  if (!host || typeof MANGA_DATABASE === "undefined") return;
+  const openAccessList = MANGA_DATABASE.filter(m => m.openAccess).slice(0, 6);
+  const ongoingList = MANGA_DATABASE.filter(m => m.releaseDay && m.releaseDay !== "Archive").sort((a, b) => parseFloat(b.rating || 0) - parseFloat(a.rating || 0)).slice(0, 6);
+  const completedList = MANGA_DATABASE.filter(m => !m.releaseDay || m.releaseDay === "Archive").sort((a, b) => parseFloat(b.rating || 0) - parseFloat(a.rating || 0)).slice(0, 6);
+
+  const renderCol = (title, list, subLabel) => `
+    <div class="discovery-col-card">
+      <div class="discovery-col-head">
+        <h3 class="discovery-col-title">${title}</h3>
+        <button type="button" class="discovery-col-more" onclick="document.getElementById('catalogGrid')?.scrollIntoView({behavior:'smooth'})">View All ›</button>
+      </div>
+      <div class="discovery-mini-list">
+        ${list.map(m => `
+          <div class="discovery-mini-row" onclick="openMangaDetails('${m.id}')">
+            <img class="discovery-mini-thumb" src="${typeof generateCoverSVG === "function" ? generateCoverSVG(m) : (m.cover || "")}" alt="${escapeHtml(m.title)}" loading="lazy" referrerpolicy="no-referrer"/>
+            <div style="min-width:0;">
+              <div class="discovery-mini-title">${escapeHtml(m.title)}</div>
+              <div class="discovery-mini-sub">Ch. ${m.totalChapters || 1} • ${escapeHtml(m.type || "Manga")} • ★ ${m.rating || "4.7"}${subLabel ? ` • ${subLabel}` : ""}</div>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `;
+
+  host.innerHTML =
+    renderCol("Open-Access Full Reads", openAccessList.length ? openAccessList : ongoingList.slice(0, 4), "Free") +
+    renderCol("Ongoing Drops", ongoingList, "") +
+    renderCol("Completed Classics", completedList, "");
+}
+
+function renderSidebarTrending(formatFilter = "all") {
+  const listEl = document.getElementById("sidebarTrendingList");
+  if (!listEl || typeof MANGA_DATABASE === "undefined") return;
+  const pool = formatFilter === "all"
+    ? MANGA_DATABASE
+    : MANGA_DATABASE.filter(m => String(m.type || "").toLowerCase() === formatFilter.toLowerCase());
+  const top10 = [...pool].sort((a, b) => parseFloat(b.rating || 0) - parseFloat(a.rating || 0)).slice(0, 10);
+
+  listEl.innerHTML = top10.map((m, idx) => `
+    <div class="sidebar-trending-row" onclick="openMangaDetails('${m.id}')">
+      <div class="trending-rank-num ${idx < 3 ? "top-3" : ""}">${idx + 1}</div>
+      <img class="sidebar-thumb" src="${typeof generateCoverSVG === "function" ? generateCoverSVG(m) : (m.cover || "")}" alt="${escapeHtml(m.title)}" loading="lazy" referrerpolicy="no-referrer"/>
+      <div class="sidebar-row-info">
+        <div class="sidebar-row-title" title="${escapeHtml(m.title)}">${escapeHtml(m.title)}</div>
+        <div class="sidebar-row-meta">
+          <span>Ch. ${m.totalChapters || 1}</span>
+          <span>•</span>
+          <span>★ ${m.rating || "4.8"}</span>
+        </div>
+      </div>
+    </div>
+  `).join("");
+}
+
+function setSidebarTrendingTab(fmt, btnEl) {
+  const container = document.getElementById("trendingFormatTabs");
+  if (container) {
+    container.querySelectorAll(".sidebar-tab").forEach(b => b.classList.remove("active"));
+  }
+  if (btnEl) btnEl.classList.add("active");
+  renderSidebarTrending(fmt);
+}
+
+const _SCHED_DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+function renderSidebarSchedule(dayKey) {
+  const daysHost = document.getElementById("sidebarScheduleDays");
+  const listHost = document.getElementById("sidebarScheduleList");
+  if (!daysHost || !listHost || typeof MANGA_DATABASE === "undefined") return;
+
+  const activeDay = _SCHED_DAYS.includes(dayKey) ? dayKey : _SCHED_DAYS[(new Date().getDay() + 6) % 7] || "Mon";
+  daysHost.innerHTML = _SCHED_DAYS.map(d => `
+    <button type="button" class="schedule-day-pill ${d === activeDay ? "active" : ""}" onclick="renderSidebarSchedule('${d}')">${d}</button>
+  `).join("");
+
+  const matches = MANGA_DATABASE.filter(m => String(m.releaseDay || "").toLowerCase().startsWith(activeDay.toLowerCase())).slice(0, 8);
+  const rows = matches.length > 0 ? matches : MANGA_DATABASE.filter(m => m.releaseDay && m.releaseDay !== "Archive").slice(0, 6);
+
+  listHost.innerHTML = rows.map(m => `
+    <div class="sidebar-schedule-row" onclick="openMangaDetails('${m.id}')">
+      <span class="sched-title" title="${escapeHtml(m.title)}">${escapeHtml(m.title)}</span>
+      <span class="sched-ch-pill">Ch. ${m.totalChapters || 1}</span>
+    </div>
+  `).join("");
+}
+
+function renderAzQuickStrip() {
+  const host = document.getElementById("azQuickStrip");
+  if (!host) return;
+  const letters = ["All", "0-9", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("")];
+  host.innerHTML = `
+    <div class="az-strip-header">
+      <h2 class="az-strip-title">A–Z List</h2>
+      <span class="az-strip-sub">Filter all 1,062 manga ordered by alphabet name A to Z, or open the <a href="/directory" style="color:var(--accent-terracotta);font-weight:700;">Full A–Z Directory →</a></span>
+    </div>
+    <div class="az-pills-wrap">
+      ${letters.map(l => `<button type="button" class="az-letter-btn ${l === 'All' ? 'active' : ''}" onclick="filterCatalogByInitial('${l}', this)">${l}</button>`).join("")}
+    </div>
+  `;
+}
+
+function filterCatalogByInitial(letter, btnEl) {
+  const host = document.getElementById("azQuickStrip");
+  if (host) {
+    host.querySelectorAll(".az-letter-btn").forEach(b => b.classList.remove("active"));
+  }
+  if (btnEl) btnEl.classList.add("active");
+
+  if (letter === "All") {
+    if (typeof resetAllFilters === "function") resetAllFilters();
+  } else if (typeof MANGA_DATABASE !== "undefined") {
+    AppState.filteredManga = MANGA_DATABASE.filter(m => {
+      const ch = String(m.title || "").trim().charAt(0).toUpperCase();
+      return letter === "0-9" ? !/[A-Z]/.test(ch) : ch === letter;
+    });
+    AppState.catalogPage = 1;
+    if (typeof renderCatalog === "function") renderCatalog();
+    if (typeof updateCatalogResultsCount === "function") updateCatalogResultsCount();
+  }
+  document.getElementById("catalogMainH1")?.scrollIntoView({ behavior: "smooth" });
+}
+
+function initHomeEditorialWidgets() {
+  renderHomeSpotlight(0);
+  renderDiscoveryTriGrid();
+  renderSidebarTrending("all");
+  renderSidebarSchedule();
+  renderAzQuickStrip();
 }
