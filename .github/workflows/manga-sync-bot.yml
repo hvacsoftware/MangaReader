@@ -51,8 +51,10 @@ jobs:
           fi
 
       - name: Trigger Vercel Deploy Hook (optional secret)
-        if: ${{ secrets.VERCEL_DEPLOY_HOOK_URL != '' }}
-        run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}"
+        env:
+          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        if: env.VERCEL_DEPLOY_HOOK_URL != ''
+        run: curl -fsS -X POST "$VERCEL_DEPLOY_HOOK_URL"
 
       - name: Ping IndexNow for changed URLs
         run: node scripts/submit-indexnow.js --changed-from=sync-log.json

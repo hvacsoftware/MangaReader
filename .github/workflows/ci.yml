@@ -8,7 +8,7 @@ on:
 
 jobs:
   verify:
-    name: IEEE 1012 V&V Master Test Pyramid (78 Tests)
+    name: IEEE 1012 V&V Master Test Pyramid (83 Tests)
     runs-on: ubuntu-latest
 
     steps:
@@ -19,7 +19,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: 'npm'
 
       - name: 🔍 Static Code Syntax Analysis
         run: |
@@ -28,7 +27,7 @@ jobs:
           node --check search-worker.js
           node --check sw.js
 
-      - name: 🧪 Execute Master Verification Suite (78 Tests)
+      - name: 🧪 Execute Master Verification Suite (83 Tests)
         run: node test-all.js
 
       - name: 📊 Audit Codebase Footprint, Semantic HTML & Accessibility
