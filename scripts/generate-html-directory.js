@@ -1,138 +1,77 @@
-#!/usr/bin/env node
-/**
- * generate-html-directory.js
- * Generates E:\Manga\directory.html (https://www.managaa.website/directory)
- * so search crawlers (Googlebot, Bingbot, Bravebot, AI bots) and visitors
- * have direct crawlable <a href="/manga/<slug>"> links to all 1,061 series
- * without relying solely on XML sitemap processing.
- */
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 
-const rootDir = path.join(__dirname, '..');
-const appJsCode = fs.readFileSync(path.join(rootDir, 'app.js'), 'utf8');
+const ROOT = path.resolve(__dirname, '..');
+const APP_JS = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
 
-const domMock = {
-  document: {
-    title: '',
-    getElementById: () => null,
-    querySelector: () => null,
-    querySelectorAll: () => [],
-    addEventListener: () => {},
-    createElement: () => ({ style: {}, classList: { add() {}, remove() {} } }),
-    head: { appendChild() {} },
-    body: { appendChild() {} }
-  },
-  navigator: { userAgent: 'NodeDirGen', serviceWorker: { register: () => Promise.resolve() } },
-  location: { hash: '', search: '', pathname: '/', hostname: 'localhost' },
-  localStorage: { getItem: () => null, setItem: () => {}, removeItem: () => {} },
-  setTimeout, clearTimeout,
-  setInterval: () => {}, clearInterval: () => {},
-  addEventListener: () => {}, removeEventListener: () => {},
-  console
-};
-domMock.globalThis = domMock;
-domMock.window = domMock;
-const sandbox = vm.createContext(domMock);
-new vm.Script(appJsCode + '\n;globalThis.MANGA_DATABASE = MANGA_DATABASE;').runInContext(sandbox);
-const db = sandbox.MANGA_DATABASE || [];
+function slugify(text) {
+  return String(text || '')
+    .toLowerCase()
+    .trim()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^\w\s-]/g, '')
+    .replace(/[\s_-]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
 
-function esc(s) {
-  return String(s || '')
+function escapeHtml(str) {
+  return String(str || '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 }
 
-// Group by format (Manga, Manhwa, Manhua, Light Novel, etc.) sorted alphabetically
-const byType = new Map();
-for (const m of db) {
-  const type = (m.type || 'Manga').trim();
-  if (!byType.has(type)) byType.set(type, []);
-  byType.get(type).push(m);
-}
-const typeOrder = ['Manga', 'Manhwa', 'Manhua', 'Light Novel', 'One-Shot'];
-const sortedTypes = [...byType.keys()].sort((a, b) => {
-  const ia = typeOrder.indexOf(a);
-  const ib = typeOrder.indexOf(b);
-  if (ia !== -1 && ib !== -1) return ia - ib;
-  if (ia !== -1) return -1;
-  if (ib !== -1) return 1;
-  return a.localeCompare(b);
-});
-
-const sectionsHtml = sortedTypes.map(type => {
-  const list = [...byType.get(type)].sort((a, b) => (a.title || '').localeCompare(b.title || ''));
-  const secId = type.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-  const itemsHtml = list.map(m => {
-    const slug = encodeURIComponent(m.slug || m.id);
-    const ch = m.totalChapters || (typeof m.chapters === 'number' ? m.chapters : (Array.isArray(m.chapters) ? m.chapters.length : 0));
-    return `<li><a href="/manga/${slug}">${esc(m.title)}</a> <span style="opacity:.7;font-size:.85em;">(${esc(m.demographic || 'General')}${ch > 0 ? ` • ${ch} ch` : ''})</span></li>`;
-  }).join('\n          ');
-  return `      <section id="sec-${secId}" style="margin-top:24px;">
-        <h2>${esc(type)} Series (${list.length})</h2>
-        <ul style="columns: 2 280px; column-gap: 24px; line-height: 1.7; padding-left: 20px;">
-          ${itemsHtml}
-        </ul>
-      </section>`;
-}).join('\n');
-
-const jumpLinksHtml = sortedTypes.map(t => {
-  const secId = t.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-  return `<a href="#sec-${secId}" style="margin-right:12px;">${esc(t)} (${byType.get(t).length})</a>`;
-}).join(' • ');
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'CollectionPage',
-      '@id': 'https://www.managaa.website/directory#page',
-      name: `Complete A–Z Manga, Manhwa & Webtoon Directory (${db.length} Series) | Managaa`,
-      url: 'https://www.managaa.website/directory',
-      inLanguage: 'en',
-      description: `Browse the complete A-Z catalog of all ${db.length} manga, manhwa, manhua, and light novel series indexed on Managaa.`
-    },
-    {
-      '@type': 'BreadcrumbList',
-      '@id': 'https://www.managaa.website/directory#breadcrumbs',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Managaa', item: 'https://www.managaa.website/' },
-        { '@type': 'ListItem', position: 2, name: 'All Manga Directory', item: 'https://www.managaa.website/directory' }
-      ]
+function loadDatabase() {
+  const match = APP_JS.match(/const MANGA_DATABASE = (\[[\s\S]*?\n\]);/);
+  if (!match) throw new Error('Could not find MANGA_DATABASE in app.js');
+  const raw = vm.runInNewContext(match[1]);
+  const seen = new Set();
+  return raw.map((m) => {
+    let s = m.slug || slugify(m.title) || String(m.id || '').toLowerCase();
+    if (seen.has(s)) {
+      const suffix = String(m.id || '').replace(/^mv-(?:al-)?/, '');
+      s = suffix ? `${s}-${suffix}` : `${s}-${seen.size + 1}`;
     }
-  ]
-};
+    seen.add(s);
+    return { ...m, slug: s };
+  });
+}
 
-const html = `<!DOCTYPE html>
+function renderList(items) {
+  return items
+    .slice()
+    .sort((a, b) => String(a.title).localeCompare(String(b.title)))
+    .map((m) => {
+      const ch = m.totalChapters ? ` • ${m.totalChapters} ch` : '';
+      return `          <li><a href="/manga/${encodeURIComponent(m.slug)}">${escapeHtml(m.title)}</a> <span style="opacity:.7;font-size:.85em;">(${escapeHtml(m.demographic || 'Unknown')}${ch})</span></li>`;
+    })
+    .join('\n');
+}
+
+function main() {
+  const db = loadDatabase();
+  const total = db.length;
+  const mangaList = db.filter((m) => (m.type || 'Manga') === 'Manga');
+  const manhwaList = db.filter((m) => m.type === 'Manhwa');
+  const manhuaList = db.filter((m) => m.type === 'Manhua');
+
+  const html = `<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Manga &amp; Webtoon Directory A–Z (${db.length} Series) | Managaa</title>
-  <meta name="description" content="Complete A-Z HTML directory of all ${db.length} curated manga, manhwa, manhua, and webtoon series available to explore and read free on Managaa.">
+  <title>Manga &amp; Webtoon Directory A–Z (${total} Series) | Managaa</title>
+  <meta name="description" content="Complete A-Z HTML directory of all ${total} curated manga, manhwa, manhua, and webtoon series available to explore and read free on Managaa.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://www.managaa.website/directory">
   <link rel="alternate" hreflang="en" href="https://www.managaa.website/directory">
   <link rel="alternate" hreflang="x-default" href="https://www.managaa.website/directory">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.managaa.website/sitemap.xml">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Managaa">
-  <meta property="og:title" content="Manga &amp; Webtoon Directory A–Z (${db.length} Series) | Managaa">
-  <meta property="og:description" content="Complete A-Z HTML directory of all ${db.length} curated manga, manhwa, manhua, and webtoon series available to explore and read free on Managaa.">
-  <meta property="og:url" content="https://www.managaa.website/directory">
-  <meta property="og:image" content="https://www.managaa.website/og-managaa.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Manga &amp; Webtoon Directory A–Z (${db.length} Series) | Managaa">
-  <meta name="twitter:description" content="Complete A-Z HTML directory of all ${db.length} curated manga, manhwa, manhua, and webtoon series available to explore and read free on Managaa.">
-  <meta name="twitter:image" content="https://www.managaa.website/og-managaa.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="stylesheet" href="/styles.css">
-  <script type="application/ld+json">
-${JSON.stringify(jsonLd, null, 2)}
-  </script>
 </head>
 <body>
   <header class="header-glass">
@@ -151,32 +90,38 @@ ${JSON.stringify(jsonLd, null, 2)}
   </header>
   <main class="container" style="padding: 32px 16px; max-width: 1080px;">
     <nav class="global-breadcrumb" aria-label="Breadcrumb" style="margin-bottom: 16px;">
-      <a href="/">Managaa</a> / <span>All ${db.length} Series Directory</span>
+      <a href="/">Managaa</a> / <span>All ${total} Series Directory</span>
     </nav>
     <article class="series-seo-guide">
-      <h1>Complete A–Z Manga, Manhwa &amp; Webtoon Directory (${db.length} Titles)</h1>
-      <p>Direct crawlable index of all <strong>${db.length}</strong> curated series on Managaa. Jump by format: ${jumpLinksHtml}</p>
-${sectionsHtml}
+      <h1>Complete A–Z Manga, Manhwa &amp; Webtoon Directory (${total} Titles)</h1>
+      <p>Direct crawlable index of all <strong>${total}</strong> curated series on Managaa. Jump by format: <a href="#sec-manga" style="margin-right:12px;">Manga (${mangaList.length})</a> • <a href="#sec-manhwa" style="margin-right:12px;">Manhwa (${manhwaList.length})</a> • <a href="#sec-manhua" style="margin-right:12px;">Manhua (${manhuaList.length})</a></p>
+      <section id="sec-manga" style="margin-top:24px;">
+        <h2>Manga Series (${mangaList.length})</h2>
+        <ul style="columns: 2 280px; column-gap: 24px; line-height: 1.7; padding-left: 20px;">
+${renderList(mangaList)}
+        </ul>
+      </section>
+      <section id="sec-manhwa" style="margin-top:32px;">
+        <h2>Manhwa &amp; Webtoon Series (${manhwaList.length})</h2>
+        <ul style="columns: 2 280px; column-gap: 24px; line-height: 1.7; padding-left: 20px;">
+${renderList(manhwaList)}
+        </ul>
+      </section>
+      <section id="sec-manhua" style="margin-top:32px;">
+        <h2>Manhua Series (${manhuaList.length})</h2>
+        <ul style="columns: 2 280px; column-gap: 24px; line-height: 1.7; padding-left: 20px;">
+${renderList(manhuaList)}
+        </ul>
+      </section>
     </article>
   </main>
-  <footer class="site-footer">
-    <div class="container footer-content">
-      <div><b>Managaa</b> • Online Manga &amp; Webtoon Reader</div>
-      <div class="footer-legal-links">
-        <a href="/">Home</a> <span>•</span>
-        <a href="/directory">All Manga A–Z</a> <span>•</span>
-        <a href="/about">About</a> <span>•</span>
-        <a href="/contact">Contact</a> <span>•</span>
-        <a href="/privacy">Privacy Policy</a> <span>•</span>
-        <a href="/terms">Terms of Service</a> <span>•</span>
-        <a href="/dmca">DMCA</a> <span>•</span>
-        <a href="/sitemap.xml">Sitemap</a>
-      </div>
-    </div>
-  </footer>
 </body>
 </html>
 `;
+  fs.writeFileSync(path.join(ROOT, 'directory.html'), html, 'utf8');
+  console.log(`[Generator] Generated directory.html with ${total} series.`);
+}
 
-fs.writeFileSync(path.join(rootDir, 'directory.html'), html, 'utf8');
-console.log(`Generated directory.html with ${db.length} series across ${sortedTypes.length} format sections.`);
+if (require.main === module) {
+  main();
+}

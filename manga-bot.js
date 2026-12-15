@@ -25,14 +25,36 @@ query ($ids: [Int]) {
       chapters
       meanScore
       updatedAt
+      description(asHtml: false)
+      genres
       coverImage {
         extraLarge
         large
+      }
+      staff(perPage: 5, sort: RELEVANCE) {
+        edges {
+          role
+          node {
+            name {
+              full
+            }
+          }
+        }
       }
     }
   }
 }
 `;
+
+function cleanSynopsis(text) {
+  if (!text || typeof text !== 'string') return '';
+  return text
+    .replace(/<br\s*\/?>/gi, ' ')
+    .replace(/<[^>]+>/g, '')
+    .replace(/\((?:Source|Written by):[^)]+\)/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -182,6 +204,37 @@ async function runMangaSyncBot(options = {}) {
           entryChanged = true;
         }
 
+        const cleanedSyn = cleanSynopsis(media.description);
+        if (cleanedSyn && (!entry.synopsis || entry.synopsis.length < 40 || entry.synopsis.endsWith('...'))) {
+          entry.synopsis = cleanedSyn;
+          metadataUpdated++;
+          entryChanged = true;
+        }
+
+        if (Array.isArray(media.genres) && media.genres.length > 0 && (!Array.isArray(entry.genres) || entry.genres.length === 0)) {
+          entry.genres = media.genres;
+          metadataUpdated++;
+          entryChanged = true;
+        }
+
+        const edges = media.staff?.edges || [];
+        if (edges.length > 0) {
+          const storyEdge = edges.find((e) => /story|original|author|writer/i.test(e.role || '')) || edges[0];
+          const artEdge = edges.find((e) => /art|illustrator/i.test(e.role || '')) || storyEdge;
+          const storyName = storyEdge?.node?.name?.full;
+          const artName = artEdge?.node?.name?.full;
+          if (storyName && (!entry.author || entry.author === 'Unknown')) {
+            entry.author = storyName;
+            metadataUpdated++;
+            entryChanged = true;
+          }
+          if (artName && (!entry.artist || entry.artist === 'Unknown')) {
+            entry.artist = artName;
+            metadataUpdated++;
+            entryChanged = true;
+          }
+        }
+
         if (entryChanged) {
           changedSlugs.add(toSlug(entry));
         }
@@ -196,7 +249,7 @@ async function runMangaSyncBot(options = {}) {
   const changedList = Array.from(changedSlugs);
   if (!dryRun && changedList.length > 0) {
     const newDbString = 'const MANGA_DATABASE = ' + JSON.stringify(db, null, 2) + ';';
-    appJs = appJs.replace(/const MANGA_DATABASE = \[[\s\S]*?\n\];/, newDbString);
+    appJs = appJs.replace(/const MANGA_DATABASE = \[[\s\S]*?\n\];/, () => newDbString);
     fs.writeFileSync(APP_JS_PATH, appJs, 'utf8');
     console.log(`[Sync] Updated app.js (${chaptersUpdated} chapter updates, ${metadataUpdated} metadata updates across ${changedList.length} series).`);
   } else {

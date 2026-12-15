@@ -1,71 +1,57 @@
-/**
- * Managaa Service Worker - High-Performance Edge Offline & Cache Engine
- * Enables sub-100ms load times and offline reading for millions of concurrent users.
- */
-
-const CACHE_NAME = 'managaa-v2.8';
-const CORE_ASSETS = [
-  './',
-  './index.html',
-  './offline',
-  './styles.css',
-  './app.js',
-  './db.js',
-  './search-worker.js',
-  './manifest.json',
-  './robots.txt',
-  './.well-known/assetlinks.json',
-  './.well-known/apple-app-site-association'
-];
+const CACHE_NAME = 'managaa-shell-v2';
+const NETWORK_FIRST_PATHS = ['/', '/index.html', '/app.js', '/styles.css', '/additions.css', '/db.js'];
 
 self.addEventListener('install', (event) => {
+  self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(CORE_ASSETS).catch((err) => {
-        console.warn('[ServiceWorker] Pre-cache partial skip:', err);
-      });
-    }).then(() => self.skipWaiting())
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(['/', '/styles.css', '/db.js']).catch(() => {}))
   );
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => {
-      return Promise.all(
-        keys.map((key) => {
-          if (key !== CACHE_NAME) {
-            return caches.delete(key);
-          }
-        })
-      );
-    }).then(() => self.clients.claim())
+    caches.keys().then((keys) =>
+      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+    ).then(() => self.clients.claim())
   );
 });
 
 self.addEventListener('fetch', (event) => {
-  const url = new URL(event.request.url);
+  const req = event.request;
+  if (req.method !== 'GET') return;
 
-  // Ignore cross-origin non-GET requests
-  if (event.request.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin || url.pathname.startsWith('/api/')) {
+    return;
+  }
 
-  // Network-First for app core assets so deployments appear immediately
+  if (NETWORK_FIRST_PATHS.includes(url.pathname)) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
+
   event.respondWith(
-    fetch(event.request).then((networkResponse) => {
-      if (networkResponse && networkResponse.status === 200) {
-        const responseToCache = networkResponse.clone();
-        caches.open(CACHE_NAME).then((cache) => {
-          cache.put(event.request, responseToCache);
-        });
-      }
-      return networkResponse;
-    }).catch(() => {
-      return caches.match(event.request).then((cached) => {
-        if (cached) return cached;
-        if (event.request.mode === 'navigate') {
-          return caches.match('./offline');
-        }
-        return undefined;
-      });
+    caches.match(req).then((cached) => {
+      const networkFetch = fetch(req)
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+          }
+          return res;
+        })
+        .catch(() => cached);
+      return cached || networkFetch;
     })
   );
 });

@@ -182,7 +182,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30002-Cul4OeN7bYtn.jpg",
     "author": "Studio Gaga",
     "artist": "Studio Gaga",
-    "synopsis": "His name is Guts, the Black Swordsman, a feared warrior spoken of only in whispers. Bearer of a gigantic sword, an iron hand, and the scars of countless battles and tortures, his flesh is also indelibly marked with The Brand, an unholy symbol that draws the forces of darkness to him and...",
+    "synopsis": "His name is Guts, the Black Swordsman, a feared warrior spoken of only in whispers. Bearer of a gigantic sword, an iron hand, and the scars of countless battles and tortures, his flesh is also indelibly marked with The Brand, an unholy symbol that draws the forces of darkness to him and dooms him as their sacrifice. But Guts won't take his fate lying down; he'll cut a crimson swath of carnage through the ranks of the damned—and anyone else foolish enough to oppose him! Accompanied by Puck the Elf, more an annoyance than a companion, Guts relentlessly follows a dark, bloodstained path that leads only to death...or vengeance. Notes: - Volumes 1-5 contain the 16 prequel chapters 0A - 0P. - Chapter 83 was omitted from Volume 13 due to the author’s request. - Volume 14 includes “Berserk: The Prototype”. - Due to the author's passing, starting from Chapter 365, the manga is illustrated by Studio Gaga (Miura's assistants) and supervised by Kouji Mori (a close friend of Miura's).",
     "trailerUrl": "GFm7jH8HjSE"
   },
   {
@@ -214,7 +214,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31706-lRncu9VbcBB7.png",
     "author": "Hirohiko Araki",
     "artist": "Hirohiko Araki",
-    "synopsis": "Riders from around the world gather in the Wild West for the race of the century! Johnny Joestar, a former jockey paralyzed from the waist down, comes to spectate, and momentarily regains the ability to walk while watching a duel fought by Gyro Zeppeli. Desperate to learn more about thi...",
+    "synopsis": "Riders from around the world gather in the Wild West for the race of the century! Johnny Joestar, a former jockey paralyzed from the waist down, comes to spectate, and momentarily regains the ability to walk while watching a duel fought by Gyro Zeppeli. Desperate to learn more about this power, Johnny joins the race alongside Gyro and embarks on the most epic and bizarre race to ever cross the American frontier!",
     "trailerUrl": "yMl1fZZ7p2U"
   },
   {
@@ -244,7 +244,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30656-9mW113O7rDnA.png",
     "author": "Eiji Yoshikawa",
     "artist": "Takehiko Inoue",
-    "synopsis": "At seventeen years of age, Miyamoto Musashi--still known by his childhood name, Shinmen Takezo--was a wild young brute just setting out along the way of the sword.    In the aftermath of the epic Battle of Sekigahara, Takezo finds himself a fugitive survivor on the losing side of the wa...",
+    "synopsis": "At seventeen years of age, Miyamoto Musashi--still known by his childhood name, Shinmen Takezo--was a wild young brute just setting out along the way of the sword. In the aftermath of the epic Battle of Sekigahara, Takezo finds himself a fugitive survivor on the losing side of the war. Takezo's vicious nature has made him an outcast even in his own village, and he is hunted down like an animal. At this crucial crossroads in Takezo's life, an eccentric monk and a childhood friend are the only ones who can help him find his way.",
     "trailerUrl": "o7BrkSGJGEA"
   },
   {
@@ -275,7 +275,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30013-BeslEMqiPhlk.jpg",
     "author": "Eiichirou Oda",
     "artist": "Eiichirou Oda",
-    "synopsis": "As a child, Monkey D. Luffy was inspired to become a pirate by listening to the tales of the buccaneer \"Red-Haired\" Shanks. But his life changed when Luffy accidentally ate the Gum-Gum Devil Fruit and gained the power to stretch like rubber...at the cost of never being able to swim agai...",
+    "synopsis": "As a child, Monkey D. Luffy was inspired to become a pirate by listening to the tales of the buccaneer \"Red-Haired\" Shanks. But his life changed when Luffy accidentally ate the Gum-Gum Devil Fruit and gained the power to stretch like rubber...at the cost of never being able to swim again! Years later, still vowing to become the king of the pirates, Luffy sets out on his adventure...one guy alone in a rowboat, in search of the legendary \"One Piece,\" said to be the greatest treasure in the world...",
     "trailerUrl": "S8_YwFLCh4U"
   },
   {
@@ -306,7 +306,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx64053-tHJHWLRrWbeA.png",
     "author": "Ryukishi07",
     "artist": "Kei Natsumi",
-    "synopsis": "It's time once again for the annual family gathering on Rokkenjima! Ange Ushiromiya is just getting over a cold, but that won't dampen her excitement at seeing her cousins again! Granddad couldn't be more thrilled to see his beloved grandchildren and throws a special Halloween party whe..."
+    "synopsis": "It's time once again for the annual family gathering on Rokkenjima! Ange Ushiromiya is just getting over a cold, but that won't dampen her excitement at seeing her cousins again! Granddad couldn't be more thrilled to see his beloved grandchildren and throws a special Halloween party where everyone gets lots of treats! By lunchtime on the first day, the aunts and uncles are chatting up a storm, and the cousins are eagerly planning the afternoon's fun. It's the very picture of a happy family-one that in no way resembles the bickering, bitter Ushiromiya clan! What is going on?! Note: Includes 4 extra chapters."
   },
   {
     "id": "mv-al-30001",
@@ -336,7 +336,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30001-Knby7l1jevE7.jpg",
     "author": "Naoki Urasawa",
     "artist": "Naoki Urasawa",
-    "synopsis": "Everyone faces uncertainty at some point in their lives. Even a brilliant surgeon like Kenzo Tenma is no exception. But there’s no way he could have known that his decision to stop chasing professional success and instead concentrate on his oath to save peoples’ lives would result in th..."
+    "synopsis": "Everyone faces uncertainty at some point in their lives. Even a brilliant surgeon like Kenzo Tenma is no exception. But there’s no way he could have known that his decision to stop chasing professional success and instead concentrate on his oath to save peoples’ lives would result in the birth of an abomination. The questions of good and evil now take on a terrifyingly real dimension. Years later, in Germany during the tumultuous post-reunification period, middle-aged childless couples are being killed one after another. The serial killer’s identity is known. The reasons why he kills are not. Dr. Tenma sets out on a journey to find the killer’s twin sister, who may hold some clues to solving the enigma of the “Monster.”"
   },
   {
     "id": "mv-al-140407",
@@ -365,7 +365,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx140407-fJQr0fmqq1IO.png",
     "author": "Baek-Gyeong Mun",
     "artist": "Hyeon-Su Kim",
-    "synopsis": "When civil engineering student Su-Ho Kim falls asleep reading a fantasy novel, he wakes up as a character in the book! Su-Ho is now in the body of Lloyd Frontera, a lazy noble who loves to drink, and whose family is in a mountain of debt. Using his engineering knowledge, Su-Ho designs i...",
+    "synopsis": "When civil engineering student Su-Ho Kim falls asleep reading a fantasy novel, he wakes up as a character in the book! Su-Ho is now in the body of Lloyd Frontera, a lazy noble who loves to drink, and whose family is in a mountain of debt. Using his engineering knowledge, Su-Ho designs inventions to avert the terrible future that lies in wait for him. With the help of a giant hamster, a knight, and the world’s magic, can Su-Ho dig his new family out of debt and build a better future? Note: Includes 12 extra chapters.",
     "trailerUrl": "ODhmGJ42c_w",
     "syncedAt": "2026-12-12T13:39:38.387Z"
   },
@@ -396,7 +396,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30642-0mjRDkf4THpo.jpg",
     "author": "Makoto Yukimura",
     "artist": "Makoto Yukimura",
-    "synopsis": "As a child, Thorfinn sat at the feet of the great Leif Ericson and thrilled to wild tales of a land far to the west. But his youthful fantasies were shattered by a mercenary raid. Raised by the Vikings who murdered his father, Thorfinn became a terrifying warrior, forever seeking to kil...",
+    "synopsis": "As a child, Thorfinn sat at the feet of the great Leif Ericson and thrilled to wild tales of a land far to the west. But his youthful fantasies were shattered by a mercenary raid. Raised by the Vikings who murdered his father, Thorfinn became a terrifying warrior, forever seeking to kill the band's leader, Askeladd, and avenge his father. Sustaining Thorfinn through his ordeal are his pride in his family and his dreams of a fertile westward land, a land without war or slavery … the land Leif called Vinland. Notes: - Includes the one-shot \"Sayonara ga Chikai no de\" (For Our Farewell Is Near) - Includes the one-shot \"Assassin's Creed: Valhalla x Vinland Saga\" - Includes two extra chapters. - Won the Grand Prize at the Japan Media Arts Festival in 2009. - Winner of the 36th Kodansha Manga Award in the General category in 2012.",
     "trailerUrl": "o6JNeqjJQKs",
     "syncedAt": "2026-12-12T13:39:38.387Z"
   },
@@ -427,7 +427,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30051-5KJyPlO7z5F4.png",
     "author": "Takehiko Inoue",
     "artist": "Takehiko Inoue",
-    "synopsis": "Hanamichi Sakuragi's got no game with girls--none at all! It doesn't help that he's known for throwing down at a moment's notice and always coming out on top. A hopeless bruiser, he's been rejected by 50 girls in a row! All that changes when he meets the girl of his dreams, Haruko, and ...",
+    "synopsis": "Hanamichi Sakuragi's got no game with girls--none at all! It doesn't help that he's known for throwing down at a moment's notice and always coming out on top. A hopeless bruiser, he's been rejected by 50 girls in a row! All that changes when he meets the girl of his dreams, Haruko, and she's actually not afraid of him! When she introduces him to the game of basketball, his life is changed forever...",
     "trailerUrl": "0GGMhcs2v8Q"
   },
   {
@@ -459,7 +459,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx74489-5HtDCFfut8Be.jpg",
     "author": "Haruko Ichikawa",
     "artist": "Haruko Ichikawa",
-    "synopsis": "In a world inhabited by crystalline lifeforms called The Lustrous, every unique gem must fight for their way of life against the threat of lunarians who would turn them into decorations. Phosphophyllite, the most fragile and brittle of gems, longs to join the battle. When Phos is instea...",
+    "synopsis": "In a world inhabited by crystalline lifeforms called The Lustrous, every unique gem must fight for their way of life against the threat of lunarians who would turn them into decorations. Phosphophyllite, the most fragile and brittle of gems, longs to join the battle. When Phos is instead assigned to complete a natural history of their world, it sounds like a dull and pointless task. But this new job brings Phos into contact with Cinnabar, a gem forced to live in isolation. Can Phos’s seemingly mundane assignment lead both Phos and Cinnabar to the fulfillment they desire? Notes: - Includes 12 extra chapters. - Nominated for the 8th Manga Taisho in 2015.",
     "trailerUrl": "pwFpAyEuph8",
     "syncedAt": "2026-12-12T13:39:38.387Z"
   },
@@ -490,7 +490,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30657-AzyyUOWMJ6fd.png",
     "author": "Takehiko Inoue",
     "artist": "Takehiko Inoue",
-    "synopsis": "A motorcycle accident, bone cancer, a speeding truck crashing into a boy on a stolen bicycle--tragic life-changing events turn the worlds of three young men upside down. These three very different personalities have only one thing in common--their passion for basketball.    (Source: VIZ...",
+    "synopsis": "A motorcycle accident, bone cancer, a speeding truck crashing into a boy on a stolen bicycle--tragic life-changing events turn the worlds of three young men upside down. These three very different personalities have only one thing in common--their passion for basketball. Note: Won an Excellence Prize for manga at the 2001 Japan Media Arts Festival.",
     "trailerUrl": "_D_iow5i2bk"
   },
   {
@@ -519,7 +519,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx119247-8ylxneez5fa8.jpg",
     "author": "Taiyou Kuzumi",
     "artist": "Taiyou Kuzumi",
-    "synopsis": "Uma Musume Cinderella Gray is a spin-off title of the Uma Musume project by Cygames. It follows Oguri Cap through her time at Kasamatsu Training Center Academy and on her journey of becoming a legendary horse girl.    Note: Includes the one-shot \"Uma Musume: Cinderella Gray Gaiden - The...",
+    "synopsis": "Uma Musume Cinderella Gray is a spin-off title of the Uma Musume project by Cygames. It follows Oguri Cap through her time at Kasamatsu Training Center Academy and on her journey of becoming a legendary horse girl. Note: Includes the one-shot \"Uma Musume: Cinderella Gray Gaiden - The mermaid left behind\".",
     "trailerUrl": "nkG2-RH582o"
   },
   {
@@ -551,7 +551,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30025-mpPVpCKFTowt.png",
     "author": "Hiromu Arakawa",
     "artist": "Hiromu Arakawa",
-    "synopsis": "Alchemy tore the Elric brothers’ bodies apart. Can their bond make them whole again?  In this world, alchemists are those who study and perform the art of alchemical transmutation—the science of manipulating and transforming matter. They are bounded by the Law of Equivalent Exchange: in...",
+    "synopsis": "Alchemy tore the Elric brothers’ bodies apart. Can their bond make them whole again? In this world, alchemists are those who study and perform the art of alchemical transmutation—the science of manipulating and transforming matter. They are bounded by the Law of Equivalent Exchange: in order to gain something, one must sacrifice something of equal value. In an alchemical ritual gone wrong, Edward Elric lost his arm and his leg, and his brother Alphonse became nothing but a soul in a suit of armor. Equipped with mechanical “auto-mail” limbs, Edward becomes a state alchemist, seeking the one thing that can restore his and his brother’s bodies...the legendary Philosopher’s Stone. Note: Includes eight extra chapters.",
     "trailerUrl": "WQiE9taZEAw",
     "syncedAt": "2026-12-12T13:39:38.387Z"
   },
@@ -582,7 +582,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31303-l21HJn9AXl7w.jpg",
     "author": "Tetsuya Chiba",
     "artist": "Tetsuya Chiba",
-    "synopsis": "A young drifter named Joe Yabuki wanders through the slums of Tokyo, but when the local ruffians try to give him a hard time he teaches them a rough lesson with his fists. The spectacle sparks a gleam in the eye of an old drunk who happens to be watching—Danpei Tange, a failed boxer and...",
+    "synopsis": "A young drifter named Joe Yabuki wanders through the slums of Tokyo, but when the local ruffians try to give him a hard time he teaches them a rough lesson with his fists. The spectacle sparks a gleam in the eye of an old drunk who happens to be watching—Danpei Tange, a failed boxer and former coach who sees something special in the boy. He pleads with Joe to train with him off, but the cocky young fighter brushes him. Later, though, when Joe is arrested and put in a juvenile detention facility, he realizes that he’s going to need to hone his raw fighting skills if he wants to survive. Thus is born a partnership that might just take Joe all the way to the top…",
     "trailerUrl": "BIXHPgNtAZg"
   },
   {
@@ -611,7 +611,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx46765-KPXir4sRqJBW.png",
     "author": "Yasuhisa Hara",
     "artist": "Yasuhisa Hara",
-    "synopsis": "Xin is a war orphan in a poor village in the kingdom of Qin. He has big dreams of becoming a great general, and when his best friend’s life is cut short by political machinations, Xin sets off to find a deposed ruler and help restore his place on the throne, while working his way up thr...",
+    "synopsis": "Xin is a war orphan in a poor village in the kingdom of Qin. He has big dreams of becoming a great general, and when his best friend’s life is cut short by political machinations, Xin sets off to find a deposed ruler and help restore his place on the throne, while working his way up through the ranks of the Qin kingdom’s army to do what no one has ever done before—unify China.",
     "trailerUrl": "ZmDorgdAG4g"
   },
   {
@@ -642,7 +642,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx87395-axsA49kSZp72.jpg",
     "author": "Kenji Inoue",
     "artist": "Kimitake Yoshioka",
-    "synopsis": "After moving out on his own to a seaside town, Iori Kitahara makes a college debut he never anticipated. A new chapter of his life unfolds, full of diving with beautiful girls and shenanigans with a gaggle of lovable bastards! Idiot-expert Kenji Inoue and au naturel authority Kimitake Y...",
+    "synopsis": "After moving out on his own to a seaside town, Iori Kitahara makes a college debut he never anticipated. A new chapter of his life unfolds, full of diving with beautiful girls and shenanigans with a gaggle of lovable bastards! Idiot-expert Kenji Inoue and au naturel authority Kimitake Yoshioka bring you a glorious college tale filled with booze-fueled antics!",
     "trailerUrl": "kOcjINpcY5s"
   },
   {
@@ -671,7 +671,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30104-sUVzNlTWZ5cu.jpg",
     "author": "Kiyohiko Azuma",
     "artist": "Kiyohiko Azuma",
-    "synopsis": "Hello! This is Koiwai Yotsuba, Yotsuba Koiwai...um, YOTSUBA! Yotsuba moved with Daddy to a new house from our old house waaaaaaay over there! And moving's fun 'cos people wave! (Ohhhh!!) And Yotsuba met these nice people next door and made friends to play with (one of 'em acted like one..."
+    "synopsis": "Hello! This is Koiwai Yotsuba, Yotsuba Koiwai...um, YOTSUBA! Yotsuba moved with Daddy to a new house from our old house waaaaaaay over there! And moving's fun 'cos people wave! (Ohhhh!!) And Yotsuba met these nice people next door and made friends to play with (one of 'em acted like one of those bad strangers Daddy told Yotsuba not to go with, but it was okay in the end). I hope we get to play a lot. And eat ice cream! And-and-and...oh yeah! You should come play with Yotsuba too! Notes: - Includes an interlude. - Won the Excellence Award for Manga at the Japan Media Arts Festival in 2006 and the Grand Prize of the 20th Osamu Tezuka Cultural Prize in 2016. - Was nominated for the Manga Taishō award in 2008 and for the 12th and 20th Osamu Tezuka Cultural Prize in 2008 and 2016. - Was nominated for the Eisner Award in the \"Best Publication for Kids\" category."
   },
   {
     "id": "mv-al-65243",
@@ -700,7 +700,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx65243-mR4MnJFmfaOF.png",
     "author": "Haruichi Furudate",
     "artist": "Haruichi Furudate",
-    "synopsis": "Shouyou Hinata is out to prove that in volleyball you don’t need to be tall to fly!    After losing his first and last volleyball match against Tobio Kageyama, “the King of the Court,” Shouyou Hinata swears to become his rival after graduating middle school. But what happens when the gu...",
+    "synopsis": "Shouyou Hinata is out to prove that in volleyball you don’t need to be tall to fly! After losing his first and last volleyball match against Tobio Kageyama, “the King of the Court,” Shouyou Hinata swears to become his rival after graduating middle school. But what happens when the guy he wants to defeat ends up being his teammate?! Notes: - Winner of the 61st Shogakukan Manga Award in the Shounen Category in 2017. - Includes two extra chapters.",
     "trailerUrl": "OmRfbjwOtbI"
   },
   {
@@ -729,7 +729,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx187189-B5zA4zPh3UJA.jpg",
     "author": "Gomyang",
     "artist": "Gomyang",
-    "synopsis": "One day, after being discovered in an abandoned house by a rescue team, Mori suddenly finds himself in a children's protection center. Here, he begins to learn a new way of life – one that includes grand care packages sent by a mysterious patron. But when his closest friend is reunited ..."
+    "synopsis": "One day, after being discovered in an abandoned house by a rescue team, Mori suddenly finds himself in a children's protection center. Here, he begins to learn a new way of life – one that includes grand care packages sent by a mysterious patron. But when his closest friend is reunited with her mother and leaves the center, Mori learns for the first time the existence of a mother for every child, and decides to embark on a journey to find his own. But what sort of obstacles wait along the way? Note: Includes 22 extra chapters."
   },
   {
     "id": "mv-al-135129",
@@ -758,7 +758,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b135129-rbQyUsPfUZTj.jpg",
     "author": "Takehiko Inoue",
     "artist": "Takehiko Inoue",
-    "synopsis": "Telling the later life of Vagabond's Musashi Miyamoto, it was depicted through 140 hand-drawn drawings with ink and brush. It was released at the Ueno Royal Museum in Tokyo in May 2008, and since then it has been displayed at three other venues, Kumamoto City Museum, Suntory Museum in O...",
+    "synopsis": "Telling the later life of Vagabond's Musashi Miyamoto, it was depicted through 140 hand-drawn drawings with ink and brush. It was released at the Ueno Royal Museum in Tokyo in May 2008, and since then it has been displayed at three other venues, Kumamoto City Museum, Suntory Museum in Osaka, and Sendai Mediatheque, with new paintings and productions. Note: The comic was compiled in two books: \"Inoueno: Mikazuki-hen\" (いのうえの 三日月篇) and \"Inoueno: Mangetsu-hen\" (いのうえの 満月篇).",
     "trailerUrl": "o7BrkSGJGEA"
   },
   {
@@ -789,7 +789,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30028-VJqBC1ar6AxE.png",
     "author": "Ai Yazawa",
     "artist": "Sabrina Heep",
-    "synopsis": "Nana Komatsu is a young woman who's endured an unending string of boyfriend problems. Moving to Tokyo, she's hoping to take control of her life and put all those messy misadventures behind her. She's looking for love and she's hoping to find it in the big city.   Nana Osaki, on the othe...",
+    "synopsis": "Nana Komatsu is a young woman who's endured an unending string of boyfriend problems. Moving to Tokyo, she's hoping to take control of her life and put all those messy misadventures behind her. She's looking for love and she's hoping to find it in the big city. Nana Osaki, on the other hand, is cool, confident and focused. She swaggers into town and proceeds to kick down the doors to Tokyo's underground punk scene. She's got a dream and won't give up until she becomes Japan's No. 1 rock'n'roll superstar. This is the story of two 20-year-old women who share the same name. Even though they come from completely different backgrounds, they somehow meet and become best friends. The world of Nana is a world exploding with sex, music, fashion, gossip and all-night parties. Note: Winner of the 48th Shogakukan Manga Award in the Shoujo Category in 2002.",
     "trailerUrl": "z6Ox5-IjAFA"
   },
   {
@@ -820,7 +820,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30026-uCvXMudMzmwI.jpg",
     "author": "Yoshihiro Togashi",
     "artist": "Yoshihiro Togashi",
-    "synopsis": "Gon might be a country boy, but he has high aspirations. Despite his Aunt Mito's protests, Gon decides to follow in his father's footsteps and become a legendary Hunter. The Hunter hopefuls begin their journey by storm-tossed ship, where Gon meets Leorio and Kurapika, the only other app...",
+    "synopsis": "Gon might be a country boy, but he has high aspirations. Despite his Aunt Mito's protests, Gon decides to follow in his father's footsteps and become a legendary Hunter. The Hunter hopefuls begin their journey by storm-tossed ship, where Gon meets Leorio and Kurapika, the only other applicants who aren't devastated by bouts of seasickness. Having survived the terrors of the high seas, Gon and his companions now have to prove their worth in a variety of tests in order to find the elusive Exam Hall. And once they get there, will they ever leave alive...?",
     "trailerUrl": "D9ttIf_DROI"
   },
   {
@@ -850,7 +850,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx75143-qPFON51fyZpt.png",
     "author": "Amyuu Sakura",
     "artist": "Amyuu Sakura",
-    "synopsis": "Since the graduation of the senior members of the club, Takezou ends up being the sole member of the \"Koto\" (traditional Japanese string instrument) club. Now that the new school year has begun, Takezou will have to seek out new members into the club, or the club will become terminated....",
+    "synopsis": "Since the graduation of the senior members of the club, Takezou ends up being the sole member of the \"Koto\" (traditional Japanese string instrument) club. Now that the new school year has begun, Takezou will have to seek out new members into the club, or the club will become terminated. Out of nowhere, a new member barges into the near-abandoned club room, demanding to join the club. How will Takezou be able to keep his club alive and deal with this rascal of a new member?",
     "trailerUrl": "13w5m6wTJ-g"
   },
   {
@@ -881,7 +881,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86082-MXizJxzbijdd.jpg",
     "author": "Ryouko Kui",
     "artist": "Ryouko Kui",
-    "synopsis": "When young adventurer Laios and his company are attacked and soundly thrashed by a dragon deep in a dungeon, the party loses all its money and provisions...and a member! They're eager to go back and save her, but there is just one problem: If they set out with no food or coin to speak o...",
+    "synopsis": "When young adventurer Laios and his company are attacked and soundly thrashed by a dragon deep in a dungeon, the party loses all its money and provisions...and a member! They're eager to go back and save her, but there is just one problem: If they set out with no food or coin to speak of, they're sure to starve on the way! But Laios comes up with a brilliant idea: \"Let's eat the monsters!\" Slimes, basilisks, and even dragons...none are safe from the appetites of these dungeon-crawling gourmands! Notes: - Nominated in the 9th, 10th, 11th, and 12th Manga Taishou Award in 2016-2019. - Ranked first in the 2016 Kono Manga ga Sugoi! (Male Readers Division). - Includes 14 extra chapters.",
     "trailerUrl": "mLfJ7B20A2Q"
   },
   {
@@ -913,7 +913,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30003-E84fwIh22LAQ.jpg",
     "author": "Naoki Urasawa",
     "artist": "Naoki Urasawa",
-    "synopsis": "Humanity, having faced extinction at the end of the 20th century, would not have entered the new millennium if it weren't for them. In 1969, during their youth, they created a symbol. In 1997, as the coming disaster slowly starts to unfold, that symbol returns. This is the story of a gr..."
+    "synopsis": "Humanity, having faced extinction at the end of the 20th century, would not have entered the new millennium if it weren't for them. In 1969, during their youth, they created a symbol. In 1997, as the coming disaster slowly starts to unfold, that symbol returns. This is the story of a group of boys who try to save the world. For Kenji, a simple convenience store manager who once dreamed of becoming a rock 'n' roll musician, a host of memories from his past come rushing back when one of his childhood friends mysteriously commits suicide. Could this new death be related to the rise of a bizarre new cult that's been implicated in several other murders and disappearances? Determined to dig deeper, Kenji reunites with some of his old buddies in the hope of learning the truth behind it all."
   },
   {
     "id": "mv-al-34632",
@@ -971,7 +971,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118371-3xk9VUbWnnRR.jpg",
     "author": "Ikada Tsuruma",
     "artist": "Ikada Tsuruma",
-    "synopsis": "Inori is a little girl who dreams of becoming a figure skater. Yet, the obstacles to this dream feel insurmountable: Inori’s already “too old” (she’s 11); she’s always had trouble at school; and, worst of all, her older sister’s skating dreams ended in failure, so her mother is dead set...",
+    "synopsis": "Inori is a little girl who dreams of becoming a figure skater. Yet, the obstacles to this dream feel insurmountable: Inori’s already “too old” (she’s 11); she’s always had trouble at school; and, worst of all, her older sister’s skating dreams ended in failure, so her mother is dead set against putting her other daughter through a similar experience. Still, the rink is the only place Inori can be herself, and she’s out on the ice when a fateful meeting takes place. Tsukasa, a frustrated coach on the edge of giving up competitive skating himself, will join Inori to form an unstoppable duo powered by hard work, transcendent joy, and an unshakeable belief that they can prove everyone wrong. Notes: - Winner of the 8th Next Manga Award in the Print Manga Category in 2022. - Winner of the 68th Shogakukan Manga Award in the General Category in 2022.",
     "trailerUrl": "8EZA-1Y9J44"
   },
   {
@@ -1002,7 +1002,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx126986-hIK16AdoJhNo.jpg",
     "author": "Wanan",
     "artist": "Wanan",
-    "synopsis": "Hae-Jun Go, who ran from home, and Eun-Yeong Baek, the problem child who lives in a tent. These two, who met under terrible circumstances, are forced to live together in an abandoned dormitory. This is a story of difficult growth between two people who hate both the dorm and each other....",
+    "synopsis": "Hae-Jun Go, who ran from home, and Eun-Yeong Baek, the problem child who lives in a tent. These two, who met under terrible circumstances, are forced to live together in an abandoned dormitory. This is a story of difficult growth between two people who hate both the dorm and each other.",
     "trailerUrl": "fj-fho49sfE"
   },
   {
@@ -1033,7 +1033,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx30007-jVUNk721L0Uz.jpg",
     "author": "George Morikawa",
     "artist": "George Morikawa",
-    "synopsis": "Makunouchi Ippo has been bullied his entire life. Constantly running errands and being beaten up by his classmates, Ippo has always dreamed of changing himself, but never has the passion to act upon it. One day, in the midst of yet another bullying, Ippo is saved by Takamura Mamoru, who..."
+    "synopsis": "Makunouchi Ippo has been bullied his entire life. Constantly running errands and being beaten up by his classmates, Ippo has always dreamed of changing himself, but never has the passion to act upon it. One day, in the midst of yet another bullying, Ippo is saved by Takamura Mamoru, who happens to be a boxer. Ippo faints from his injuries and is brought to Takamura boxing gym to recover. As he regains consciousness, he is awed and amazed at his new surroundings in the gym, though lacks confidence to attempt anything. Takamura places a photo of Ippo&rsquo;s classmate on a punching bag and forces him to punch it. It is only then that Ippo feels something stir inside him and eventually asks Takamura to train him in boxing. Thinking that Ippo does not have what it takes, Takamura gives him a task deemed impossible and gives him a one week time limit. With a sudden desire to get stronger, for himself and his hard working mother, Ippo trains relentlessly to accomplish the task within the time limit. Thus Ippo&rsquo;s journey to the top of the boxing world begins."
   },
   {
     "id": "mv-al-31224",
@@ -1061,7 +1061,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31224-dxugU08jahRT.jpg",
     "author": "Chica Umino",
     "artist": "Chica Umino",
-    "synopsis": "Rei Kiriyama is a child prodigy. Rei Kiriyama is also an orphan who lives alone in an empty apartment. Rei Kiriyama is a teen working in an adult's world. Life is complicated for Rei. He's an up-and-coming shogi player on the verge of turning pro, but he has no homelife, or much of a li...",
+    "synopsis": "Rei Kiriyama is a child prodigy. Rei Kiriyama is also an orphan who lives alone in an empty apartment. Rei Kiriyama is a teen working in an adult's world. Life is complicated for Rei. He's an up-and-coming shogi player on the verge of turning pro, but he has no homelife, or much of a life period, outside his board game, but thankfully with the help of some life-long friends he has an opportunity start all over again. Notes: - Winner of the Grand Prize at the 4th Manga Taishou Award in 2011. - Winner of the 35th Kodansha Manga Award in 2011. - Winner of the Grand Prize at the Tezuka Osamu Cultural Prize in 2014. - Winner of the Grand Prize at the Japan Media Arts Festival in 2021.",
     "trailerUrl": "9jVl6PuiVS8"
   },
   {
@@ -1090,7 +1090,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx106331-2AfUs43WcoCA.jpg",
     "author": "Tomoko Yamashita",
     "artist": "Éric Montésinos",
-    "synopsis": "Reclusive novelist Makio Koudai has built a life entirely on her own terms—she's sharp-tongued, set in her ways, and far more at ease with the people she invents than the family she keeps at a distance.    But everything changes when her older sister dies unexpectedly, leaving behind a ...",
+    "synopsis": "Reclusive novelist Makio Koudai has built a life entirely on her own terms—she's sharp-tongued, set in her ways, and far more at ease with the people she invents than the family she keeps at a distance. But everything changes when her older sister dies unexpectedly, leaving behind a now-orphaned daughter, fifteen-year-old Asa. Every door in the family quietly closes but one… Makio's. There starts the unsure journey of a prickly aunt and a grieving niece, figuring each other out one awkward day at a time. Can two people who never expected to need each other make room for a life neither of them planned? Note: Includes five extra chapters.",
     "trailerUrl": "0Wk7AyGSAwE"
   },
   {
@@ -1121,7 +1121,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86635-EdaLQmsn86Fy.png",
     "author": "Aka Akasaka",
     "artist": "Aka Akasaka",
-    "synopsis": "As leaders of their prestigious academy’s student council, Kaguya and Miyuki are the elite of the elite! But it’s lonely at the top… Luckily for them, they’ve fallen in love! There’s just one problem—they both have too much pride to admit it. And so begins the daily scheming to get the ...",
+    "synopsis": "As leaders of their prestigious academy’s student council, Kaguya and Miyuki are the elite of the elite! But it’s lonely at the top… Luckily for them, they’ve fallen in love! There’s just one problem—they both have too much pride to admit it. And so begins the daily scheming to get the object of their affection to confess their romantic feelings first… Love is a war you win by losing. Notes: - The first 10 chapters were published in Monthly Miracle Jump. It switched to Weekly Young Jump starting with Ch. 11, with the chapter count being reset. This entry still includes the first 10 chapters from Miracle Jump. - Winner of the 65th Shogakukan Manga Award for \"Best General Manga\" category in 2019.",
     "trailerUrl": "IRBB7wU0wm0"
   },
   {
@@ -1152,7 +1152,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx37375-wkgev4kXhamw.png",
     "author": "Jirou Nitta",
     "artist": "Shinichi Sakamoto",
-    "synopsis": "Transfer student Buntaro Mori starts his first day at his new school already on the administration’s radar. He’s withdrawn and sullen, and the teachers are just waiting for him to explode. When his annoying classmate Miyamoto promises to leave him alone forever if he climbs to the top o...",
+    "synopsis": "Transfer student Buntaro Mori starts his first day at his new school already on the administration’s radar. He’s withdrawn and sullen, and the teachers are just waiting for him to explode. When his annoying classmate Miyamoto promises to leave him alone forever if he climbs to the top of the school, Mori eagerly takes up the challenge and shocks everyone when he makes it all the way to the roof. Flushed with the victory of his first successful climb, Mori can’t resist the lure of the local peak, despite warnings from more experienced climbers about the risks of climbing alone. But Mori doesn’t care. A little danger is nothing in the face of his new obsession.",
     "trailerUrl": "gu97AQtbZk0"
   },
   {
@@ -1184,7 +1184,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx51525-wZ1AjkbXrKns.png",
     "author": "Mizuho Kusanagi",
     "artist": "Lys Blakeslee",
-    "synopsis": "A red-haired princess loses her family and her kingdom—now she must rise and fight for her throne!    Princess Yona lives an ideal life as the only princess of her kingdom. Doted on by her father, the king, and protected by her faithful guard Hak, she cherishes the time spent with the m...",
+    "synopsis": "A red-haired princess loses her family and her kingdom—now she must rise and fight for her throne! Princess Yona lives an ideal life as the only princess of her kingdom. Doted on by her father, the king, and protected by her faithful guard Hak, she cherishes the time spent with the man she loves, Su-won. But everything changes on her 16th birthday when tragedy strikes her family! Yona reels from the shock of witnessing a loved one's murder and having to fight for her life. With Hak's help, she flees the palace and struggles to survive while evading her enemy's forces. But where will this displaced princess go when all the paths before her are uncertain? Note: Includes 19 extra chapters.",
     "trailerUrl": "_qaJpECrEYI"
   },
   {
@@ -1214,7 +1214,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx98263-kIeaTXrAbGkj.jpg",
     "author": "Kamome Shirahama",
     "artist": "Kamome Shirahama",
-    "synopsis": "In a world where everyone takes wonders like magic spells and dragons for granted, Coco is a girl with a simple dream: she wants to be a witch. But everybody knows magicians are born, not made, and Coco was not born with a gift for magic. Resigned to her un-magical life, Coco is about t...",
+    "synopsis": "In a world where everyone takes wonders like magic spells and dragons for granted, Coco is a girl with a simple dream: she wants to be a witch. But everybody knows magicians are born, not made, and Coco was not born with a gift for magic. Resigned to her un-magical life, Coco is about to give up on her dream to become a witch … until the day she meets Qifrey, a mysterious, traveling magician. After secretly seeing Qifrey perform magic in a way she’s never seen before, Coco soon learns what everybody “knows” might not be the truth, and discovers that her magical dream may not be as far away as it may seem... Notes: - Nominated for the 11th Manga Taishou Award in 2018. - Won the Daruma d'Or at Japan Expo in 2019. - Won Best U.S. Edition of International Material - Asia at the Eisner Awards in 2020. - Won the Best Manga Award at the Harvey Awards in 2020.",
     "trailerUrl": "XM95k31NUts"
   },
   {
@@ -1246,7 +1246,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx53900-aDalkx2qmugI.png",
     "author": "Ryukishi07",
     "artist": "Eita Mizuno",
-    "synopsis": "The time for logical debate and magical feints has come to an end; the revelation of the truth about Beatrice the Golden Witch is at hand. To facilitate this, game master Bernkastel has chosen Will Wright the Mage-Hunter to step onto her board and answer a single question: Who killed Be..."
+    "synopsis": "The time for logical debate and magical feints has come to an end; the revelation of the truth about Beatrice the Golden Witch is at hand. To facilitate this, game master Bernkastel has chosen Will Wright the Mage-Hunter to step onto her board and answer a single question: Who killed Beatrice? Joining him in the game is Lion Ushiromiya, Krauss's firstborn and heir, whose role is a mystery in its own right. Will's line of questioning draws together the stray strands from all the previous games, twisting them into a thread of truth, revisiting Kinzou's first encounter with the young Beatrice and working through the legends that have since sprung up around her..."
   },
   {
     "id": "mv-al-112275",
@@ -1276,7 +1276,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx112275-fh0u5cH2qB5b.jpg",
     "author": "Mo Xiang Tong Xiu",
     "artist": "Bai Meng She",
-    "synopsis": "800 years ago, Xie Lian was a pure-blooded and noble Crown Prince, a well-regarded child of Heaven with unlimited potential. But who knew that, after he ascended and became a god with tens of thousands of worshippers, his fate would take such a sharp downhill turn? He was demoted again ..."
+    "synopsis": "800 years ago, Xie Lian was a pure-blooded and noble Crown Prince, a well-regarded child of Heaven with unlimited potential. But who knew that, after he ascended and became a god with tens of thousands of worshippers, his fate would take such a sharp downhill turn? He was demoted again and again, and fell to rock bottom. 800 years later, Xie Lian ascended again, but this time, without worshippers or and without incense. One day, after returning from collecting scraps, he took a mysterious young man home. And this young man was the Ghost King that made others pale in fear whenever discussed—Hua Cheng."
   },
   {
     "id": "mv-al-85135",
@@ -1305,7 +1305,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85135-11OOnyaqV71k.png",
     "author": "Yoshitoki Ooima",
     "artist": "Yoshitoki Ooima",
-    "synopsis": "Based on a one-shot that won the 80th Weekly Shounen Magazine Newbie Best Mangaka Award.   Shouya is a bully. When Shouko, a girl who can't hear, enters his elementary school class, she becomes their favorite target, and Shouya and his friends goad each other into devising new tortures ...",
+    "synopsis": "Based on a one-shot that won the 80th Weekly Shounen Magazine Newbie Best Mangaka Award. Shouya is a bully. When Shouko, a girl who can't hear, enters his elementary school class, she becomes their favorite target, and Shouya and his friends goad each other into devising new tortures for her. But the children's cruelty goes too far. Shouko is forced to leave the school, and Shouya ends up shouldering all the blame. Six years later, the two meet again. Can Shouya make up for his past mistakes, or is it too late? Note: Includes two extra chapters.",
     "trailerUrl": "mS_om5EK8YI"
   },
   {
@@ -1334,7 +1334,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx116170-Q9f5Wk6cod5E.jpg",
     "author": "Ikumi Fukuda",
     "artist": "Ikumi Fukuda",
-    "synopsis": "A chance encounter. A handsome soldier. A beautiful woman. A tentative love affair smolders on the snowy cobblestone streets, out of sight of those that might keep them apart.    Veil is a beautifully illustrated full-color romance manga, told in stylish short vignettes, beautiful illus..."
+    "synopsis": "A chance encounter. A handsome soldier. A beautiful woman. A tentative love affair smolders on the snowy cobblestone streets, out of sight of those that might keep them apart. Veil is a beautifully illustrated full-color romance manga, told in stylish short vignettes, beautiful illustrations, and secret moments."
   },
   {
     "id": "mv-al-118586",
@@ -1363,7 +1363,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118586-CXKgWikBFQgS.jpg",
     "author": "Kanehito Yamada",
     "artist": "Tsukasa Abe",
-    "synopsis": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about.    Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. With the great struggle over, they all go their separate ways to...",
+    "synopsis": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. With the great struggle over, they all go their separate ways to live a quiet life. But as an elf, Frieren, nearly immortal, will long outlive the rest of her former party. How will she come to terms with the mortality of her friends? How can she find fulfillment in her own life, and can she learn to understand what life means to the humans around her? Frieren begins a new journey to find the answer. Notes: - Winner of the Grand Prize at the 14th Manga Taisho Awards. - Nominated for the 25th Annual Tezuka Osamu Cultural Prize. - Placed 3rd at the 7th Annual Next Manga Award.",
     "trailerUrl": "Rp1g7FVBX2Y"
   },
   {
@@ -1391,7 +1391,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx107279-R2vxyPQRqV0X.jpg",
     "author": "Yuugo Kobayashi",
     "artist": "Yuugo Kobayashi",
-    "synopsis": "Ashito Aoi, a third year middle school student from Ehime, meets Fukuda Tatsuya, a J Youth League coach. Even though he's still rough around the edges, Ashito has such amazing potential that he gets invited by coach Fukuda to participate in his team's try-outs in Tokyo. The story of a b...",
+    "synopsis": "Ashito Aoi, a third year middle school student from Ehime, meets Fukuda Tatsuya, a J Youth League coach. Even though he's still rough around the edges, Ashito has such amazing potential that he gets invited by coach Fukuda to participate in his team's try-outs in Tokyo. The story of a boy who will revolutionize Japanese football begins to unfold. Notes: - Nominated for the 2017 Manga Taishou Award. - Winner of the 65th Shogakukan Manga Award for \"Best General Manga\" category in 2019.",
     "trailerUrl": "Y1oSlcXzy20"
   },
   {
@@ -1421,7 +1421,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx39982-68LS2Z9075Kw.jpg",
     "author": "Toshio Sako",
     "artist": "Toshio Sako",
-    "synopsis": "Driven by his desire for quick money, young Kaji gets involved with a loan shark and soon finds himself hounded by debt collectors. One day, a mysterious man named Baku Madarame appears before him. Calling himself a gambler, Baku boldly declares that he’ll help Kaji repay his debt—and d...",
+    "synopsis": "Driven by his desire for quick money, young Kaji gets involved with a loan shark and soon finds himself hounded by debt collectors. One day, a mysterious man named Baku Madarame appears before him. Calling himself a gambler, Baku boldly declares that he’ll help Kaji repay his debt—and descends into the world of underground casinos…",
     "trailerUrl": "zkfTL997dXM"
   },
   {
@@ -1451,7 +1451,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117620-cyvy8nO9GLm8.jpg",
     "author": "Yuama",
     "artist": "Yuama",
-    "synopsis": "Shizuku is a shy girl who hardly talks to other people. Instead, she loses herself in creative writing, crafting a novel that she never plans to show anyone. But when Kaori–Shizuku’s cute, popular classmate–gets her hands on Shizuku’s manuscript, everything changes. Kaori is a huge fan,...",
+    "synopsis": "Shizuku is a shy girl who hardly talks to other people. Instead, she loses herself in creative writing, crafting a novel that she never plans to show anyone. But when Kaori–Shizuku’s cute, popular classmate–gets her hands on Shizuku’s manuscript, everything changes. Kaori is a huge fan, and suggests that Shizuku can get inspiration for her writing if the two of them start dating! Can these very different young ladies create their own love story together?",
     "trailerUrl": "RXzwDXCr9LE"
   },
   {
@@ -1481,7 +1481,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx43245-Ied8R99LH3u6.jpg",
     "author": "Yuki Suetsugu",
     "artist": "Yuki Suetsugu",
-    "synopsis": "Chihaya is a girl in the sixth grade, still not old enough to even know the meaning of the word zeal. But one day, she meets Arata, a transfer student from rural Fukui prefecture. Though docile and quiet, he has an unexpected skill: his ability to play competitive karuta, a traditional ...",
+    "synopsis": "Chihaya is a girl in the sixth grade, still not old enough to even know the meaning of the word zeal. But one day, she meets Arata, a transfer student from rural Fukui prefecture. Though docile and quiet, he has an unexpected skill: his ability to play competitive karuta, a traditional Japanese card game. Chihaya is struck by his obsession with the game, along with his ability to pick out the right card and swipe it away before any of his opponents. However, Arata is transfixed by her as well, all because of her unbelievable natural talent for the game. Don't miss this story of adolescent lives and emotions playing out in the most dramatic of ways! Notes: - It won the 2nd Manga Taisho Award and the 35th annual Kodansha Manga Award for Best Shoujo. - It was nominated for the 20th Tezuka Osamu Cultural Prize in 2016.",
     "trailerUrl": "QjEPiK2D5eI",
     "syncedAt": "2026-12-12T13:39:38.387Z"
   },
@@ -1542,7 +1542,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30044-vPmoz3vTPvZs.jpg",
     "author": "Hideaki Sorachi",
     "artist": "Hideaki Sorachi",
-    "synopsis": "The samurai didn't stand a chance. First, the aliens invaded Japan. Next, they took all the jobs. And then they confiscated everyone's swords. So what does a hotheaded former samurai like Sakata \"Gin\" Gintoki do to make ends meet? Take any odd job that comes his way, even if it means lo...",
+    "synopsis": "The samurai didn't stand a chance. First, the aliens invaded Japan. Next, they took all the jobs. And then they confiscated everyone's swords. So what does a hotheaded former samurai like Sakata \"Gin\" Gintoki do to make ends meet? Take any odd job that comes his way, even if it means losing his dignity. Included Bonus Chapters: Volume 1: Dandelion (One-shot). Volume 2: Shirokuro (One-shot). Volume 24: 13 (One-shot). Volume 38: Bankara-san Ga Tooru (One-shot). Volume 41: Special Lesson.",
     "trailerUrl": "Z7bw5wBafu8"
   },
   {
@@ -1573,7 +1573,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30336-KWTPMwsNTeSa.png",
     "author": "Tooru Fujisawa",
     "artist": "Tooru Fujisawa",
-    "synopsis": "Former juvenile delinquent Onizuka finds himself thrust into to role of high school teacher, facing students who behave just as he used to and an administration that doesn't trust him. Using the brash an unorthodox methods he picked up in his youth, Onizuka manages to reach through to h..."
+    "synopsis": "Former juvenile delinquent Onizuka finds himself thrust into to role of high school teacher, facing students who behave just as he used to and an administration that doesn't trust him. Using the brash an unorthodox methods he picked up in his youth, Onizuka manages to reach through to his kids and help them with their problems. Notes: - Won the 22nd Kodansha Manga Award for Best Shounen Manga. - The chapter count includes the 7 chapters extra GTO: Great Toroko Oppai♡ (Tomoko's Big Adventures) published in volumes 11 and 12, and one extra published in volume 25."
   },
   {
     "id": "mv-al-140475",
@@ -1602,7 +1602,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx140475-QEGtrmdvbpOv.jpg",
     "author": "Saka Mikami",
     "artist": "Saka Mikami",
-    "synopsis": "This story takes place in a particular town with two infamous schools in constant dispute: Chidori High, a boys' school predominantly attended by low-class students with damning grades, and its neighbor Kikyo Girls' High, with most of its female students coming from wealthy and prestigi...",
+    "synopsis": "This story takes place in a particular town with two infamous schools in constant dispute: Chidori High, a boys' school predominantly attended by low-class students with damning grades, and its neighbor Kikyo Girls' High, with most of its female students coming from wealthy and prestigious families. One day, high school second-year Rintaro Tsumugi, a fierce-looking but gentle-minded student at Chidori, is helping at his family's patisserie when he encounters a female customer by the name of Kaoruko Waguri. Rintaro enjoys his time with Kaoruko, as she doesn't judge him for his appearance, but this blissful peace is quickly disturbed when Rintaro makes the discovery that Kaoruko is actually a student at Kikyo. This revelation marks the beginning of the two's strenuous tale, as they fight against the limitations placed upon them by their schools and surroundings in an attempt to find their own path!",
     "trailerUrl": "rYHdW6aIl7I"
   },
   {
@@ -1634,7 +1634,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30081-oCRaPkTGq4vP.jpg",
     "author": "Kozue Amano",
     "artist": "Kozue Amano",
-    "synopsis": "On the planet Aqua, a world once known as Mars, Akari Mizunashi has just made her home in the town of Neo-Venezia, a futuristic imitation of the ancient city of Venice. In pursuit of her dream to become an Undine — a gondolier who leads high-end tours around the city — Akari joins as a ...",
+    "synopsis": "On the planet Aqua, a world once known as Mars, Akari Mizunashi has just made her home in the town of Neo-Venezia, a futuristic imitation of the ancient city of Venice. In pursuit of her dream to become an Undine — a gondolier who leads high-end tours around the city — Akari joins as a trainee with the Aria Company, one of the three most prestigious water-guide companies in Neo-Venezia. There, she explores the beauty of the city and the world along with other trainees from Aria and rival companies, working hard for her dreams and making new friends along the way. Note: Includes seven extra chapters.",
     "trailerUrl": "tH4RPUZHHMc"
   },
   {
@@ -1664,7 +1664,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85412-wzZ2QFwbZJED.jpg",
     "author": "Tsukumizu",
     "artist": "Tsukumizu",
-    "synopsis": "Civilization is dead, but Chito and Yuuri are still alive. So they hop aboard their beloved Kettenkrad motorbike and aimlessly wander the ruins of the world they once knew. Day after hopeless day, they look for their next meal and fuel for their ride. But as long as the two are together...",
+    "synopsis": "Civilization is dead, but Chito and Yuuri are still alive. So they hop aboard their beloved Kettenkrad motorbike and aimlessly wander the ruins of the world they once knew. Day after hopeless day, they look for their next meal and fuel for their ride. But as long as the two are together, even an existence as bleak as theirs has a ray or two of sunshine in it, whether they're sucking down their fill of soup or hunting for machine parts to tinker with. For two girls in a world full of nothing, the experiences and feelings the two share give them something to live for… Note: Winner of the Best Comic Award at the Seiun Awards in 2019.",
     "trailerUrl": "SuVVs4giZrI"
   },
   {
@@ -1696,7 +1696,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31133-Jx6map3Oidz1.png",
     "author": "Q Hayashida",
     "artist": "Q Hayashida",
-    "synopsis": "In a city so dismal it's known only as \"the Hole,\" a clan of Sorcerers have been plucking people off the streets to use as guinea pigs for atrocious \"experiments\" in the black arts. In a dark alley, Nikaido found Caiman, a man with a reptile head and a bad case of amnesia. To undo the s...",
+    "synopsis": "In a city so dismal it's known only as \"the Hole,\" a clan of Sorcerers have been plucking people off the streets to use as guinea pigs for atrocious \"experiments\" in the black arts. In a dark alley, Nikaido found Caiman, a man with a reptile head and a bad case of amnesia. To undo the spell, they're hunting and killing the Sorcerers in the Hole, hoping that eventually they'll kill the right one. But when En, the head Sorcerer, gets word of a lizard-man slaughtering his people, he sends a crew of \"cleaners\" into the Hole, igniting a war between two worlds. Note: Includes 23 side stories titled \"Extra Evil\" and the side story \"The Lizard Head and the Magic Whistle.\"",
     "trailerUrl": "8yrNYhhZKqQ"
   },
   {
@@ -1727,7 +1727,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86559-Y4xDmoz4ud43.jpg",
     "author": "Satoru Noda",
     "artist": "Satoru Noda",
-    "synopsis": "In the early twentieth century, Russo-Japanese War veteran Saichi “Immortal” Sugimoto scratches out a meager existence during the postwar gold rush in the wilderness of Hokkaido. When he stumbles across a map to a fortune in hidden Ainu gold, he sets off on a treacherous quest to find i...",
+    "synopsis": "In the early twentieth century, Russo-Japanese War veteran Saichi “Immortal” Sugimoto scratches out a meager existence during the postwar gold rush in the wilderness of Hokkaido. When he stumbles across a map to a fortune in hidden Ainu gold, he sets off on a treacherous quest to find it. But Sugimoto is not the only interested party, and everyone who knows about the gold will kill to possess it! Faced with the harsh conditions of the northern wilderness, ruthless criminals and rogue Japanese soldiers, Sugimoto will need all his skills and luck—and the help of an Ainu girl named Asirpa—to survive. Note: Won the 9th Manga Taisho Award in 2016 and the 22nd Tezuka Osamu Cultural Prize in 2018. Nominated for the 20th and 21st Tezuka Osamu Cultural Prize and the 40th Kodansha Manga Awards in 2016.",
     "trailerUrl": "SpLbiNEy2ww"
   },
   {
@@ -1757,7 +1757,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx119257-Pi21aq3ey9GG.jpg",
     "author": "Geomnem",
     "artist": "Sleepy-C",
-    "synopsis": "Back then, Dok-Ja had no idea. He had no idea his favorite web novel 'Three Ways to Survive the Apocalypse' was going to come to life, and that he would become the only person to know how the world was going to end. He also had no idea he would end up becoming the protagonist of this no...",
+    "synopsis": "Back then, Dok-Ja had no idea. He had no idea his favorite web novel 'Three Ways to Survive the Apocalypse' was going to come to life, and that he would become the only person to know how the world was going to end. He also had no idea he would end up becoming the protagonist of this novel-turned-reality. Now, Dok-Ja will go on a journey to change the course of the story and save humankind once and for all.",
     "trailerUrl": "8OHzcTtoLo4"
   },
   {
@@ -1787,7 +1787,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136109-h4mux2toQJkD.jpg",
     "author": "Kuzushiro",
     "artist": "Kuzushiro",
-    "synopsis": "One day, while rushing to a piano lesson, a girl named Saki collides with someone on the street. As Saki collects herself, the stranger picks up the sheet music Saki dropped, hands it to Saki together with a band-aid, and continues on her way—all without saying a word. Saki is left wond...",
+    "synopsis": "One day, while rushing to a piano lesson, a girl named Saki collides with someone on the street. As Saki collects herself, the stranger picks up the sheet music Saki dropped, hands it to Saki together with a band-aid, and continues on her way—all without saying a word. Saki is left wondering about the identity of the tall, lovely stranger, only to discover the next day that she is one of her classmates at her new high school. The girl’s name is Kanon, and though she is hearing impaired, she refuses any kind of support or “special treatment” from her teachers or classmates. Over the course of the year, Saki slowly grows closer to Kanon and begins to chip away at her cold exterior.",
     "trailerUrl": "Q-W1E8Y9Jv0"
   },
   {
@@ -1848,7 +1848,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30145-ipNuwNgD5AJS.png",
     "author": "Harold Sakuishi",
     "artist": "Harold Sakuishi",
-    "synopsis": "For the first 14 years of his life, Yukio Tanaka has been one heck of a boring guy. He has no hobbies, a weak taste in music, and only a small vestige of a personality. He yearns for an exciting life, but his shy, and somewhat neurotic personality make him his own worst enemy. Little do...",
+    "synopsis": "For the first 14 years of his life, Yukio Tanaka has been one heck of a boring guy. He has no hobbies, a weak taste in music, and only a small vestige of a personality. He yearns for an exciting life, but his shy, and somewhat neurotic personality make him his own worst enemy. Little does he know that his life will be forever changed when he meets Ryusuke Minami, a wild and unpredictable 16 year-old fresh from America, who happens to be in a rock-and-roll band named after his Frankenstein-like patched dog&mdash;Beck. Note: Includes a one-shot \"\"THE LAST DAY OF EDDIE LEE\".",
     "trailerUrl": "GNgReTHy1EA"
   },
   {
@@ -1877,7 +1877,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86569-KC2nXAGtv0Cx.jpg",
     "author": "Yuuji Terajima",
     "artist": "Yuuji Terajima",
-    "synopsis": "I want to pitch to that mitt, just one more time…    When Eijun Sawamura was just fifteen, he met someone who changed the course of his life forever—the catcher Kazuya Miyuki. Now, he's said goodbye to family and friends to travel to Seido High, where he can test his baseball skills alo...",
+    "synopsis": "I want to pitch to that mitt, just one more time… When Eijun Sawamura was just fifteen, he met someone who changed the course of his life forever—the catcher Kazuya Miyuki. Now, he's said goodbye to family and friends to travel to Seido High, where he can test his baseball skills alongside some of the best in the nation!",
     "trailerUrl": "rXeRBV9vNnE"
   },
   {
@@ -1907,7 +1907,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx109285-HmBZpzsO2zxd.jpg",
     "author": "Misaki Takamatsu",
     "artist": "Misaki Takamatsu",
-    "synopsis": "Excellent student Iwakura Mitsumi has always dreamt about leaving her small town, going to a prestigious university, and making positive change in the world. But she’s so focused on reaching her goals that she’s not prepared for the very different (and overwhelming) city life that await...",
+    "synopsis": "Excellent student Iwakura Mitsumi has always dreamt about leaving her small town, going to a prestigious university, and making positive change in the world. But she’s so focused on reaching her goals that she’s not prepared for the very different (and overwhelming) city life that awaits her in a Tokyo high school. Luckily, she makes fast friends with Shima Sousuke, a handsome classmate who’s as laid-back as she is over-prepared. Can this naive country girl make it big in Tokyo with Sousuke by her side? Notes: - Nominated for the 2020 Manga Taisho Award. - Winner of the Best General Manga category at the 47th Kodansha Manga Award in 2023.",
     "trailerUrl": "Tzs6zBB4E-Q"
   },
   {
@@ -1938,7 +1938,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx97553-vqJj5DFS8v2p.jpg",
     "author": "Sugaru Miaki",
     "artist": "Shouichi Taguchi",
-    "synopsis": "Kusunoki used to believe he was destined for great things. But now, approaching the age of twenty, he’s a completely mediocre college student with no motivation, no dreams, and no money. After learning he can sell his remaining years, he chooses to divest himself of all but his last thr..."
+    "synopsis": "Kusunoki used to believe he was destined for great things. But now, approaching the age of twenty, he’s a completely mediocre college student with no motivation, no dreams, and no money. After learning he can sell his remaining years, he chooses to divest himself of all but his last three months. Spending this remaining time with his monitor, Miyagi, has Kusunoki truly destroyed his final chance to find happiness…or has he somehow found it? Note: Includes two extra chapters."
   },
   {
     "id": "mv-al-187944",
@@ -1966,7 +1966,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx187944-gzNbL7zeY7Ma.jpg",
     "author": "JIXKSEE",
     "artist": "JIXKSEE",
-    "synopsis": "Every night, Yeo-Un takes the last train home—same route, same time, same routine. But one thing keeps catching his eye: a girl with a guitar and a presence that lingers in his mind. When a shared love for the indie band Long Afternoon sparks a conversation, their late-night encounters ..."
+    "synopsis": "Every night, Yeo-Un takes the last train home—same route, same time, same routine. But one thing keeps catching his eye: a girl with a guitar and a presence that lingers in his mind. When a shared love for the indie band Long Afternoon sparks a conversation, their late-night encounters begin to turn into something more. But Hae-In isn’t just another fan—she’s the voice behind the band, a secret she can’t afford to reveal. As music draws them closer, the truth may threaten to pull them apart. When the final note plays, will their story end in harmony… or heartbreak?"
   },
   {
     "id": "mv-al-44483",
@@ -1994,7 +1994,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx44483-j8urUUmaCOaD.jpg",
     "author": "Chuuya Koyama",
     "artist": "Chuuya Koyama",
-    "synopsis": "Two brothers looked to the starry skies as children and made a promise ... Now, in the year 2025, the younger brother, Hibito, is carrying his out. He is an astronaut who has been selected as a crew member for mankind’s first long-term base on the moon. Meanwhile, the older brother, Mut...",
+    "synopsis": "Two brothers looked to the starry skies as children and made a promise ... Now, in the year 2025, the younger brother, Hibito, is carrying his out. He is an astronaut who has been selected as a crew member for mankind’s first long-term base on the moon. Meanwhile, the older brother, Mutta, has just been fired from his job and is unemployed, but decides to trust himself just one last time. A text message from Hibito sends him applying to be an astronaut too and shooting for the stars … Notes: - Nominated for the 2nd and 3rd Manga Taisho Award - Won the 56th Shogakukan Manga Award - Won the 35th Kodansha Manga Award in the General Category.",
     "trailerUrl": "HMm725pwSp8"
   },
   {
@@ -2024,7 +2024,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86218-sIl9tnqHZQyh.jpg",
     "author": "Nio Nakatani",
     "artist": "Nio Nakatani",
-    "synopsis": "Yuu has always loved shoujo manga and awaits the day she gets a love confession that sends her heart aflutter with bubbles and hearts, and yet when a junior high classmate confesses his feelings to her…she feels nothing. Disappointed and confused, Yuu enters high school still unsure how...",
+    "synopsis": "Yuu has always loved shoujo manga and awaits the day she gets a love confession that sends her heart aflutter with bubbles and hearts, and yet when a junior high classmate confesses his feelings to her…she feels nothing. Disappointed and confused, Yuu enters high school still unsure how to respond. That’s when Yuu sees the beautiful student council president Nanami turn down a suitor with such maturity that she’s inspired to ask her for help. But when the next person to confess to Yuu is Nanami herself, has her shoujo romance finally begun? Note: Includes eight extra chapters.",
     "trailerUrl": "lfdnNJk0hHo"
   },
   {
@@ -2055,7 +2055,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx166742-io6yR2XeJiEh.jpg",
     "author": "Koucha Agasawa",
     "artist": "Koucha Agasawa",
-    "synopsis": "Koyuki Hikawa isn't great with people and always puts up a wall between others. She had been spending her high school days alone, but one day meets the overly friendly Minato Amamiya. The loner, Koyuki, the popular girl, Miki, the guy with no personal space, Minato, and the laid back me...",
+    "synopsis": "Koyuki Hikawa isn't great with people and always puts up a wall between others. She had been spending her high school days alone, but one day meets the overly friendly Minato Amamiya. The loner, Koyuki, the popular girl, Miki, the guy with no personal space, Minato, and the laid back member of the basketball team, Yota... The story of these four somewhat awkward students in their bloom of youth begins!",
     "trailerUrl": "0Ta_vFkaxRU"
   },
   {
@@ -2112,7 +2112,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b30004-k0YUnO94IB4x.jpg",
     "author": "Hitoshi Ashinano",
     "artist": "Hitoshi Ashinano",
-    "synopsis": "Set hundreds of years in the future after an environmental catastrophe, Yokohama Kaidashi Kikou (also known as Yokohama Shopping Log) centers on the simple life of Alpha, an android who runs a small coffee shop in coastal Japan. Alpha stands witness to chronicle the end of humanity’s da..."
+    "synopsis": "Set hundreds of years in the future after an environmental catastrophe, Yokohama Kaidashi Kikou (also known as Yokohama Shopping Log) centers on the simple life of Alpha, an android who runs a small coffee shop in coastal Japan. Alpha stands witness to chronicle the end of humanity’s days with coffee, a slice of watermelon, and the sound of her moon guitar backed by distant seagulls. Quiet and bittersweet, this tale is about the melancholy beauty that can be found even as the end approaches. Note: Includes four extra chapters."
   },
   {
     "id": "mv-al-41054",
@@ -2142,7 +2142,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx41054-zXqZzpwjJCCR.png",
     "author": "Takashi Nagasaki",
     "artist": "Naoki Urasawa",
-    "synopsis": "It’s 1949 Los Angeles, and Kevin Yamagata, a Japanese American comic book author, is drawing his bestselling character, Billy Bat: a quick-witted detective who is, unsurprisingly, a cartoon bat. Everything is going well for Kevin until he discovers an unfortunate truth: He may have unin..."
+    "synopsis": "It’s 1949 Los Angeles, and Kevin Yamagata, a Japanese American comic book author, is drawing his bestselling character, Billy Bat: a quick-witted detective who is, unsurprisingly, a cartoon bat. Everything is going well for Kevin until he discovers an unfortunate truth: He may have unintentionally plagiarized his beloved character from a drawing he once saw in Japan. Devastated by the news, Kevin returns to war-torn Japan to find the drawing’s original artist . . . but the character’s origins turn out to be far older and more perplexing than he had ever imagined. Note: Won the Max und Moritz Prize for \"Best international Comic\" in 2014."
   },
   {
     "id": "mv-al-99022",
@@ -2170,7 +2170,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx99022-Hh2WdyNgR8HM.jpg",
     "author": "Itsuki Nanao",
     "artist": "Erika Ikeda",
-    "synopsis": "Maomao, a young woman trained in the art of herbal medicine, is forced to work as a lowly servant in the inner palace. Though she yearns for life outside its perfumed halls, she isn’t long for a life of drudgery! Using her wits to break a “curse” afflicting the imperial heirs, Maomao at...",
+    "synopsis": "Maomao, a young woman trained in the art of herbal medicine, is forced to work as a lowly servant in the inner palace. Though she yearns for life outside its perfumed halls, she isn’t long for a life of drudgery! Using her wits to break a “curse” afflicting the imperial heirs, Maomao attracts the attentions of the handsome eunuch Jinshi and is promoted to attendant food taster. But Jinshi has other plans for the erstwhile apothecary, and soon Maomao is back to brewing potions and…solving mysteries?! Note: Won the Grand Prize in the Printed Manga category at the Tsugi ni Kuru Manga Award 2019.",
     "trailerUrl": "kdjQ_dkXr4s"
   },
   {
@@ -2199,7 +2199,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx107237-tyQXghsKmE0t.jpg",
     "author": "Tsubasa Yamaguchi",
     "artist": "Tsubasa Yamaguchi",
-    "synopsis": "The studious Yatora leaves a dry life of study and good manners behind for a new passion: painting. But untethering yourself from all your past expectations is dangerous as well as thrilling…    (Source: Kodansha USA)    Note: Nominated for Manga Taisho Awards in 2019, Kodansha Manga Aw...",
+    "synopsis": "The studious Yatora leaves a dry life of study and good manners behind for a new passion: painting. But untethering yourself from all your past expectations is dangerous as well as thrilling… Note: Nominated for Manga Taisho Awards in 2019, Kodansha Manga Awards in 2019 and the 24th Tezuka Osamu Cultural Prize in 2020. Winner of the 13th Manga Taisho Awards. Winner of the General Manga category of the 44th annual Kodansha Manga Awards.",
     "trailerUrl": "DFSEivlCRTo"
   },
   {
@@ -2229,7 +2229,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx119521-qYqxFvn0NnXo.png",
     "author": "Hae-Min",
     "artist": "Hae-Min",
-    "synopsis": "For decades, the brave warriors of the Northern Heavenly Sect fought to keep the world safe from the evil Silent Night. But when the fourth generation leader is accused of colluding with the enemy, he is forced to disband the sect and commit suicide to protect his son, Moo-Won. With no ...",
+    "synopsis": "For decades, the brave warriors of the Northern Heavenly Sect fought to keep the world safe from the evil Silent Night. But when the fourth generation leader is accused of colluding with the enemy, he is forced to disband the sect and commit suicide to protect his son, Moo-Won. With no family and allies left, Moo-Won leads a dreary life under close surveillance... until a surprise attack from the Silent Night gives him a chance to escape to the mountains. There, the young warrior trains to master the fighting techniques of his predecessors, before the mysterious disappearance of a loved one brings him back to the mainland. Follow Moo-Won as he embarks on a journey to avenge his father’s death and take down the villains who threaten to plunge the world into darkness!",
     "trailerUrl": "A1DyXT9AZt8"
   },
   {
@@ -2259,7 +2259,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b168843-k8r2I9zLc9ks.jpg",
     "author": "Yi'er Jin",
     "artist": "Maomao Tou",
-    "synopsis": "Decades have passed since the Earth's magnetic poles disappeared, changing the balance forever. As the last remnants of humanity huddle in their bases, the remaining lifeforms have mutated into so-called xenogens and taken over the outside world.   In the midst of this war for life or d..."
+    "synopsis": "Decades have passed since the Earth's magnetic poles disappeared, changing the balance forever. As the last remnants of humanity huddle in their bases, the remaining lifeforms have mutated into so-called xenogens and taken over the outside world. In the midst of this war for life or death, a sentient mushroom lived his little life in the forest. That is, until humans came and took something precious from him — his spore. With his life's purpose gone, the young xenogen is ready to risk his life to reclaim it. So, donning a dead boy's face and calling himself An Zhe, the little mushroom makes an attempt to infiltrate a human base. To get inside, he must first get past the Supreme Judge Lu Feng, whose job it is to detect and kill any mutants who try to sneak through the gate. It is said that nothing can escape his cold sight, which is now locked on An Zhe... Note: Silver Award winner at the 12th Chinese Nebula Awards for Chinese Science Fiction."
   },
   {
     "id": "mv-al-177706",
@@ -2287,7 +2287,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx177706-3r8dnAr8Prjq.jpg",
     "author": "Ga Nara",
     "artist": "An Lee",
-    "synopsis": "Is dying repeatedly a blessing? Enkrid's life-long dream of becoming a knight looked to be forever out of reach, until one day he died... and woke up at the beginning of that same day! Now that he has unlimited chances to train and engage in mortal combat, just how far can he go?  (Sour...",
+    "synopsis": "Is dying repeatedly a blessing? Enkrid's life-long dream of becoming a knight looked to be forever out of reach, until one day he died... and woke up at the beginning of that same day! Now that he has unlimited chances to train and engage in mortal combat, just how far can he go?",
     "trailerUrl": "sO1v04_KfOo"
   },
   {
@@ -2317,7 +2317,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx100805-3DCHMdZ5blWl.jpg",
     "author": "DJUN",
     "artist": "DJUN",
-    "synopsis": "Sophomore Yu Yang is a real treasure. He has a cheerful, easy-going, and emphatic personality. Seniors look up to him, and he knows how to stand up for himself. Freshman Li Huan is moody and taciturn, haughty and, at times, outright rude. How will these two manage to get along, and wher...",
+    "synopsis": "Sophomore Yu Yang is a real treasure. He has a cheerful, easy-going, and emphatic personality. Seniors look up to him, and he knows how to stand up for himself. Freshman Li Huan is moody and taciturn, haughty and, at times, outright rude. How will these two manage to get along, and where will it lead them..? Note: Includes 20 extra chapters.",
     "trailerUrl": "s9PRHSlDCaA"
   },
   {
@@ -2437,7 +2437,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx85189-06aXUBq5jwce.jpg",
     "author": "ONE",
     "artist": "ONE",
-    "synopsis": "Do you or someone you know need an exorcist who works cheap? Reigen's your guy! What's his secret to busting ghosts while keeping prices low? Well, first, he's a fraud, and second, he pays the guy who's got the real psychic power—his student assistant Shigeo—less than minimum wage. Shig...",
+    "synopsis": "Do you or someone you know need an exorcist who works cheap? Reigen's your guy! What's his secret to busting ghosts while keeping prices low? Well, first, he's a fraud, and second, he pays the guy who's got the real psychic power—his student assistant Shigeo—less than minimum wage. Shigeo is an awkward but kind boy whose urge to help others and get along with them is bound up with the mental safety locks he's placed on his own emotions. Reigen knows he needs to exploit Shigeo to stay in business, yet for better or worse he's also his mentor and counselor. And he also knows whenever the normally repressed kid's emotions reach level 100, it may unleash more psychic energy than either of them can handle! Note: Includes 12 extra chapters.",
     "trailerUrl": "mV39saBlBLI"
   },
   {
@@ -2469,7 +2469,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30651-xLufeLnDPqpn.jpg",
     "author": "Hayao Miyazaki",
     "artist": "Hayao Miyazaki",
-    "synopsis": "Humanity, in its hubris, has precipitated a devastating environmental disaster. Flourishing industrial civilizations have been swallowed up by the Sea of Corruption, an enormous forest of fungi releases a miasma of poisonous spores into the air. Nausicaa, a compassionate young princess,...",
+    "synopsis": "Humanity, in its hubris, has precipitated a devastating environmental disaster. Flourishing industrial civilizations have been swallowed up by the Sea of Corruption, an enormous forest of fungi releases a miasma of poisonous spores into the air. Nausicaa, a compassionate young princess, and her allies battle to heal a wounded world and its inhabitants... Note: Won the 26th Seiun Award for Best Comic (1995).",
     "trailerUrl": "6zhLBe319KE"
   },
   {
@@ -2530,7 +2530,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30418-8unnG2Y01lXX.jpg",
     "author": "Yuki Urushibara",
     "artist": "Yuki Urushibara",
-    "synopsis": "Some live in the deep darkness behind your eyelids. Some eat silence. Some thoughtlessly kill. Some simply drive men mad. They are known as mushi—creatures that came into being shortly after life emerged from the primordial ooze. They still exist parallel to our own lives and can only b...",
+    "synopsis": "Some live in the deep darkness behind your eyelids. Some eat silence. Some thoughtlessly kill. Some simply drive men mad. They are known as mushi—creatures that came into being shortly after life emerged from the primordial ooze. They still exist parallel to our own lives and can only be seen by a select few. As a mushishi, Ginko is one of the few who are aware of their existence, and this young man with a sardonic smile roams from place to place with the knowledge and skill to aid those unwittingly affected by mushi. Note: Won the Excellence Prize for Manga at the 7th Japan Media Arts Festival in 2003 and the Kodansha Manga Award for General Manga in 2006.",
     "trailerUrl": "q2VxLiVmD8A"
   },
   {
@@ -2562,7 +2562,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30745-kueBpwriQkvZ.jpg",
     "author": "Makoto Tezuka",
     "artist": "Naoki Urasawa",
-    "synopsis": "In an ideal world where man and robots coexist, someone or something has destroyed the powerful Swiss robot Mont Blanc. Elsewhere a key figure in a robot rights group is murdered. The two incidents appear to be unrelated...except for one very conspicuous clue - the bodies of both victim...",
+    "synopsis": "In an ideal world where man and robots coexist, someone or something has destroyed the powerful Swiss robot Mont Blanc. Elsewhere a key figure in a robot rights group is murdered. The two incidents appear to be unrelated...except for one very conspicuous clue - the bodies of both victims have been fashioned into some sort of bizarre collage complete with makeshift horns placed by the victims' heads. Interpol assigns robot detective Gesicht to this most strange and complex case - and he eventually discovers that he too, as one of the seven great robots of the world, is one of the targets.",
     "trailerUrl": "9ez8lm9I26Y"
   },
   {
@@ -2594,7 +2594,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30756-rlxjQWBAizHX.jpg",
     "author": "Akimi Yoshida",
     "artist": "Akimi Yoshida",
-    "synopsis": "Nature made Ash Lynx beautiful; nurture made him a cold ruthless killer. A runaway brought up as the adopted heir and sex toy of \"Papa\" Dino Golzine, Ash, now at the rebellious age of seventeen, forsakes the kingdom held out by the devil who raised him. But the hideous secret that drove...",
+    "synopsis": "Nature made Ash Lynx beautiful; nurture made him a cold ruthless killer. A runaway brought up as the adopted heir and sex toy of \"Papa\" Dino Golzine, Ash, now at the rebellious age of seventeen, forsakes the kingdom held out by the devil who raised him. But the hideous secret that drove Ash's older brother mad in Vietnam has suddenly fallen into Papa's insatiably ambitious hands--and it's exactly the wrong time for Eiji Okamura, a pure-hearted young photographer from Japan, to make Ash Lynx's acquaintance...",
     "trailerUrl": "Rm54hW42O10"
   },
   {
@@ -2623,7 +2623,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30904-KRN1WE3ZU3vl.jpg",
     "author": "Kazuo Koike",
     "artist": "Goseki Kojima",
-    "synopsis": "An epic samurai adventure of staggering proportions—over 7000 pages—Lone Wolf and Cub (Kozure Okami in Japan) is acknowledged worldwide for the brilliant writing of series creator Kazuo Koike and the groundbreaking cinematic visuals of the late Goseki Kojima, creating unforgettable imag..."
+    "synopsis": "An epic samurai adventure of staggering proportions—over 7000 pages—Lone Wolf and Cub (Kozure Okami in Japan) is acknowledged worldwide for the brilliant writing of series creator Kazuo Koike and the groundbreaking cinematic visuals of the late Goseki Kojima, creating unforgettable imagery of stark beauty, kinetic fury, and visceral thematic power that influenced a generation of visual storytellers both in Japan and in the West."
   },
   {
     "id": "mv-al-35744",
@@ -2652,7 +2652,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx35744-JB0ACECS2Ts2.png",
     "author": "Taiyou Matsumoto",
     "artist": "Deron Bennett",
-    "synopsis": "Makoto “Smile” Tsukimoto and his friend Yutaka “Peco” Hoshino have been playing table tennis since they were kids, but as they enter high school, they find that the game has changed. Seeing potential in them that they themselves don’t fully realize, the coach recruits them for the schoo...",
+    "synopsis": "Makoto “Smile” Tsukimoto and his friend Yutaka “Peco” Hoshino have been playing table tennis since they were kids, but as they enter high school, they find that the game has changed. Seeing potential in them that they themselves don’t fully realize, the coach recruits them for the school team. Bringing out their best will mean challenging the top players from rival schools in the summer tournament, including an ace Chinese exchange student who almost made the Olympic team. With the pressure on, can Smile and Peco take the heat and make it into the finals?",
     "trailerUrl": "lmZVuMDlw-w"
   },
   {
@@ -2682,7 +2682,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx41514-IHeXFwqmWivk.jpg",
     "author": "Kaoru Mori",
     "artist": "Kaoru Mori",
-    "synopsis": "A Bride&rsquo;s Story tells the tale of a beautiful young bride in nineteenth-century Asia. At the age of twenty, Amir is sent to a neighboring town to be wed. But her surprise at learning her new husband, Karluk, is eight years younger than her is quickly replaced by a deep affection f...",
+    "synopsis": "A Bride&rsquo;s Story tells the tale of a beautiful young bride in nineteenth-century Asia. At the age of twenty, Amir is sent to a neighboring town to be wed. But her surprise at learning her new husband, Karluk, is eight years younger than her is quickly replaced by a deep affection for the boy and his family. Though she hails from just beyond the mountains, Amir&rsquo;s clan had very different customs, foods, and clothes from what Karluk is used to. As the two of them learn more about each other through their day-to-day lives, the bond of respect and love grows stronger. Note: Won the Prix Intergénérations (\"Intergenerational Award\") at the Angoulême International Comics Festival in 2012 and the 7th Manga Taishou award in 2014.",
     "trailerUrl": "-yO7Ybp91WA"
   },
   {
@@ -2711,7 +2711,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx45547-sAOWG4CYBq6g.jpg",
     "author": "Hideki Arai",
     "artist": "Hideki Arai",
-    "synopsis": "Ever more uncompromising in the face of injustice, Kiichi has become a star. Known around the world for shaking the Japanese establishment, he doesn't intend to stop there. Now at the head of a big company, between school of thought and mafia, whose members number in the thousands, he w..."
+    "synopsis": "Ever more uncompromising in the face of injustice, Kiichi has become a star. Known around the world for shaking the Japanese establishment, he doesn't intend to stop there. Now at the head of a big company, between school of thought and mafia, whose members number in the thousands, he wants once again to get the population moving, even if it means provoking the powerful of the country!"
   },
   {
     "id": "mv-al-55515",
@@ -2742,7 +2742,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx55515-HhCsfAsd7VK1.png",
     "author": "Hirohiko Araki",
     "artist": "Hirohiko Araki",
-    "synopsis": "This part will take place in Morioh-Cho (the same town in Part 4: Diamond is Unbreakable), but in the alternative universe in which Steel Ball Run takes place.    Following the Great East Japan earthquake, Morioh has been stricken by vast earthen protrusions known by the locals as Wall ...",
+    "synopsis": "This part will take place in Morioh-Cho (the same town in Part 4: Diamond is Unbreakable), but in the alternative universe in which Steel Ball Run takes place. Following the Great East Japan earthquake, Morioh has been stricken by vast earthen protrusions known by the locals as Wall Eyes. Despite investigation, professional estimations are left empty. Meanwhile, the young girl Yasuho Hirose discovers a man buried within the ground, he possesses a distinctive star-shaped birthmark together with deeply penetrating bite marks. The man, who has contracted a staple case of amnesia is taken in by a local family and given the name Jousuke Higashikata, however mysterious events cannot stop from piling one upon the other and soon that enigma known as stands emerges to complement the great cloud of confusion.",
     "trailerUrl": "hkW8l5A3nh4"
   },
   {
@@ -2774,7 +2774,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx85849-TYAa7nhwSvbx.jpg",
     "author": "Sou Yayoi",
     "artist": "Sou Yayoi",
-    "synopsis": "When the responsibilities of being an adult and the ugly side of corporate bullying betrays one's childhood dreams, many would wish to return to their innocent childhood to relive their life and make the right decisions. Dumbfounded by the offer presented to him, 27-year-old Arata Kaiza...",
+    "synopsis": "When the responsibilities of being an adult and the ugly side of corporate bullying betrays one's childhood dreams, many would wish to return to their innocent childhood to relive their life and make the right decisions. Dumbfounded by the offer presented to him, 27-year-old Arata Kaizaki hopes to turn his life around through a once-in-a-lifetime opportunity. Returning home from his part-time job, Arata is persuaded by Ryou Yoake, an employee of ReLife Research Institute, into participating in an experiment which will help him overcome his difficulties and re-enter corporate life. As part of the ReLife experiment, Arata's physique is reverted to that of a 17-year-old, and all he must do is relive his high school life for one year. Waiting for him at the end of the experiment is a job offer that he has been struggling to get ever since he left his first company. With few other options, he decides to go along with this plan. However, with adult-like tendencies and many years since his last formal education, Arata steps into an unexpectedly challenging territory—a normal day of high school. Note: Includes 16 extra chapters.",
     "trailerUrl": "3eFySl9W3ec"
   },
   {
@@ -2833,7 +2833,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx106929-flAUvHZDUz5v.jpg",
     "author": "Jae-Ho Son",
     "artist": "Hye-Jin Kim",
-    "synopsis": "Ji-U is a kind-hearted young man who harnesses the lightning quick reflexes of a cat to secretly make the world a better place – one saved little child or foster pet at a time. Kayden is a secret agent on the run, who finds himself stuck in the body of a…um…decidedly fat old fluffy cat....",
+    "synopsis": "Ji-U is a kind-hearted young man who harnesses the lightning quick reflexes of a cat to secretly make the world a better place – one saved little child or foster pet at a time. Kayden is a secret agent on the run, who finds himself stuck in the body of a…um…decidedly fat old fluffy cat. Together, armed with Ji-U’s super powers and Kayden’s uber-smarts, they’re out to fight those forces who would let evil rule this world. That is, if they can stand each other long enough to get the job done.",
     "trailerUrl": "-Vqya5QAqpc"
   },
   {
@@ -2863,7 +2863,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132288-YnkpDO1wNHNM.png",
     "author": "Keigo Shinzo",
     "artist": "Keigo Shinzo",
-    "synopsis": "With a carefree outlook on life, Hiroto knows better than anyone that slowing down is sometimes the best way to move forward.    At 29 years old, carefree Hiroto Ikuta doesn’t have a girlfriend, a full-time job, or a plan for the future—and he couldn’t be happier. Hiroto’s breezy attitu...",
+    "synopsis": "With a carefree outlook on life, Hiroto knows better than anyone that slowing down is sometimes the best way to move forward. At 29 years old, carefree Hiroto Ikuta doesn’t have a girlfriend, a full-time job, or a plan for the future—and he couldn’t be happier. Hiroto’s breezy attitude isn’t easy for everyone to understand, though. In a world filled with anxiety, confusion, and grief, Hiroto and the people who surround him are all just doing their best to figure out this thing called life. After developing an unlikely friendship with the grouchy old granny who lives in his neighborhood, Hiroto suddenly finds himself inheriting not just her house, but some rather difficult emotions as well. His 18-year-old cousin Natsumi moves in with him, but as a struggling art student, she has her own troubles to deal with and may just put Hiroto’s easygoing lifestyle to the test. Note: Includes one extra chapter.",
     "trailerUrl": "BtRhVT3XH70"
   },
   {
@@ -2895,7 +2895,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30102-MJuQ0e0k2CgU.png",
     "author": "Natsuki Takaya",
     "artist": "Natsuki Takaya",
-    "synopsis": "After a family tragedy turns her life upside down, plucky high schooler Tohru Honda takes matters into her own hands and moves out...into a tent! Unfortunately for her, she pitches her new home on private land belonging to the mysterious Sohma clan, and it isn't long before the owners d...",
+    "synopsis": "After a family tragedy turns her life upside down, plucky high schooler Tohru Honda takes matters into her own hands and moves out...into a tent! Unfortunately for her, she pitches her new home on private land belonging to the mysterious Sohma clan, and it isn't long before the owners discover her secret. But, as Tohru quickly finds out when the family offers to take her in, the Sohmas have a secret of their own--when touched by the opposite sex, they turn into the animals of the Chinese Zodiac! Note: Volume 9 includes the bonus chapter \"Rain Shelter of Terror\".",
     "trailerUrl": "4jgVaA4bxDI"
   },
   {
@@ -2927,7 +2927,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx33031-LzNWgqS69qAj.jpg",
     "author": "Jun Mochizuki",
     "artist": "Jun Mochizuki",
-    "synopsis": "The air of celebration surrounding fifteen-year-old Oz Vessalius&rsquo;s coming-of-age ceremony quickly turns to horror when he is condemned for a sin about which he knows nothing. He is thrown into an eternal, inescapable prison known as the Abyss from which there is no escape. There, ...",
+    "synopsis": "The air of celebration surrounding fifteen-year-old Oz Vessalius&rsquo;s coming-of-age ceremony quickly turns to horror when he is condemned for a sin about which he knows nothing. He is thrown into an eternal, inescapable prison known as the Abyss from which there is no escape. There, he meets a young girl named Alice, who is not what she seems. Now that the relentless cogs of fate have begun to turn, do they lead only to crushing despair for Oz, or is there some shred of hope for him to grasp on to? Note: Includes two extra chapters and the pilot one-shot.",
     "trailerUrl": "9Psc_hBkOoc"
   },
   {
@@ -2959,7 +2959,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86551-0EzmsMZiPSu9.jpg",
     "author": "Akihito Tsukushi",
     "artist": "Akihito Tsukushi",
-    "synopsis": "In an age when the corners of the world have been scoured for their secrets, only one place remains unexplored–a massive cave system known as the Abyss. Those who traverse its endless pits and labyrinth-like tunnels are known as Cave Raiders. A young orphan named Riko dreams of followin...",
+    "synopsis": "In an age when the corners of the world have been scoured for their secrets, only one place remains unexplored–a massive cave system known as the Abyss. Those who traverse its endless pits and labyrinth-like tunnels are known as Cave Raiders. A young orphan named Riko dreams of following in her mother’s footsteps as a Cave Raider, and when she meets a strange robot when exploring the Abyss, she’s one step closer to achieving her goal! Notes: - Includes the 5-chapter \"How Are You? Somewhere\" side story. - Nominated for the 11th Manga Taishou Awards (2018).",
     "trailerUrl": "AQbaZeby2zA"
   },
   {
@@ -2991,7 +2991,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx101563-nTBq5IEYYWbX.png",
     "author": "Luo Di Cheng Qiu",
     "artist": "Luo Di Cheng Qiu",
-    "synopsis": "Feared and hated for his sinister abilities, Wei Wuxian–the grandmaster of demonic cultivation–was driven to his death when the most powerful clans united to destroy him.    Thirteen years later, Wei Wuxian is reborn. Summoned by a young man who sacrificed his soul in a forbidden ritual..."
+    "synopsis": "Feared and hated for his sinister abilities, Wei Wuxian–the grandmaster of demonic cultivation–was driven to his death when the most powerful clans united to destroy him. Thirteen years later, Wei Wuxian is reborn. Summoned by a young man who sacrificed his soul in a forbidden ritual, Wei Wuxian is now bound to seek vengeance on the stranger’s behalf or risk the destruction of his own soul. But when an evil entity emerges, a familiar face from Wei Wuxian’s past suddenly appears amidst the chaos–Lan Wangji, a powerful cultivator who will help shine a light on the dark truths that surround them."
   },
   {
     "id": "mv-al-171068",
@@ -3052,7 +3052,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30698-0niTa3yn2rNK.png",
     "author": "Hideaki Anno",
     "artist": "Yoshiyuki Sadamoto",
-    "synopsis": "In 2015, the \"Angels\" have returned, and Shinji Ikari, a fourteen year-old child of the new Earth, is forced by his father Gendo--commander of the secret organization NERV--to pilot the monstrous biomechanical weapon called \"Evangelion\" to match the Angels' fearsome power...    (Source:...",
+    "synopsis": "In 2015, the \"Angels\" have returned, and Shinji Ikari, a fourteen year-old child of the new Earth, is forced by his father Gendo--commander of the secret organization NERV--to pilot the monstrous biomechanical weapon called \"Evangelion\" to match the Angels' fearsome power...",
     "trailerUrl": "kOH2_8MkgZY"
   },
   {
@@ -3084,7 +3084,7 @@ const MANGA_DATABASE = [
     "coverUrl": "mangas/covers/mv-59f47645.jpg",
     "author": "Ishida Sui",
     "artist": "Ishida Sui",
-    "synopsis": "Shy Ken Kaneki is thrilled to go on a date with the beautiful Rize. But it turns out that she’s only interested in his body—eating it, that is. When a morally questionable rescue transforms him into the first half-human half-Ghoul hybrid, Ken is drawn into the dark and violent world of ...",
+    "synopsis": "Shy Ken Kaneki is thrilled to go on a date with the beautiful Rize. But it turns out that she’s only interested in his body—eating it, that is. When a morally questionable rescue transforms him into the first half-human half-Ghoul hybrid, Ken is drawn into the dark and violent world of Ghouls, which exists alongside our own. Note: Includes one extra chapter.",
     "trailerUrl": "61_N5Wz_oMg"
   },
   {
@@ -3114,7 +3114,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132144-i5B4VnG9sRgh.png",
     "author": "Biga",
     "artist": "LICO",
-    "synopsis": "When Cheong-Myeong of the Mount Hua Sect awakens a hundred years in the future, his last memories are of a bloody battle against the Leader of the Demonic Cult, the evil Cheon-Ma. The battle almost saw the end of the Ten Great Sects of ancient China, when Cheong-Myeong ended the hard-fo...",
+    "synopsis": "When Cheong-Myeong of the Mount Hua Sect awakens a hundred years in the future, his last memories are of a bloody battle against the Leader of the Demonic Cult, the evil Cheon-Ma. The battle almost saw the end of the Ten Great Sects of ancient China, when Cheong-Myeong ended the hard-fought struggle by striking down Cheon-Ma. Soon after, he succumbed to his wounds, filled with regret at their pyrrhic victory. All is not lost, however, as he awakens to his second chance at life. Shocked to find his beloved Mount Hua Sect reduced to a mere shadow of itself in the present day, Cheong-Myeong embarks on a journey to restore Mount Hua to its former glory.",
     "trailerUrl": "ZHTcZsg975A"
   },
   {
@@ -3145,7 +3145,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx74347-sZpmNJ5xLwRK.jpg",
     "author": "ONE",
     "artist": "Yuusuke Murata",
-    "synopsis": "In this new action-comedy, everything about a young man named Saitama screams \"AVERAGE,&rdquo; from his lifeless expression, to his bald head, to his unimpressive physique. However, this average-looking fellow doesn't have your average problem... He's actually a superhero that's looking...",
+    "synopsis": "In this new action-comedy, everything about a young man named Saitama screams \"AVERAGE,&rdquo; from his lifeless expression, to his bald head, to his unimpressive physique. However, this average-looking fellow doesn't have your average problem... He's actually a superhero that's looking for tough opponents! The problem is, every time he finds a promising candidate he beats the snot out of them in one punch. Can Saitama finally find an evil villain strong enough to challenge him? Follow Saitama through his hilarious romps as he searches for new bad guys to challenge!",
     "trailerUrl": "-Z0pey2j5To"
   },
   {
@@ -3175,7 +3175,7 @@ const MANGA_DATABASE = [
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b85850-C9jxTZSRutBw.png",
     "author": "Old Xian",
     "artist": "Old Xian",
-    "synopsis": "A group photo in kindergarten is the start of a lifetime friendship between Jian Yi and Zhan Zhengxi. They grew up together, and met good friends like He Tian and Mo Guanshan on campus.   \"19 Days\" not only shows the relaxed and happy school days of the four, but is also a story in whic..."
+    "synopsis": "A group photo in kindergarten is the start of a lifetime friendship between Jian Yi and Zhan Zhengxi. They grew up together, and met good friends like He Tian and Mo Guanshan on campus. \"19 Days\" not only shows the relaxed and happy school days of the four, but is also a story in which the boys come to understand each other and help each other grow up."
   },
   {
     "id": "mv-e896c48c",
@@ -3730,7 +3730,9 @@ const MANGA_DATABASE = [
       "dropTime": "Synced 2026-12-12"
     },
     "syncedAt": "2026-12-12T13:39:41.070Z",
-    "isSimulpub": false
+    "isSimulpub": false,
+    "synopsis": "Although Yuji Itadori looks like your average teenager, his immense physical strength is something to behold! Every sports club wants him to join, but Itadori would rather hang out with the school outcasts in the Occult Research Club. One day, the club manages to get their hands on a sealed cursed object. Little do they know the terror they’ll unleash when they break the seal… Notes: - Ranked 1st in Japan's Bookstore Employees Top Manga of 2018. - Nominated for the 25th Annual Tezuka Osamu Cultural Prize in 2021. - Nominated for the 65th Shogakukan Manga Award in the Shounen Category in 2019. - Includes one extra chapter.",
+    "artist": "Gege Akutami"
   },
   {
     "id": "attack-on-titan",
@@ -3772,7 +3774,9 @@ const MANGA_DATABASE = [
       "dropTime": "Synced 2026-12-12"
     },
     "syncedAt": "2026-12-12T13:39:41.069Z",
-    "isSimulpub": false
+    "isSimulpub": false,
+    "synopsis": "In this post-apocalyptic sci-fi story, humanity has been devastated by the bizarre, giant humanoids known as the Titans. Little is known about where they came from or why they are bent on consuming mankind. Seemingly unintelligent, they have roamed the world for years, killing everyone they see. For the past century, what's left of man has hidden in a giant, three-walled city. People believe their 50-meter-high walls will protect them from the Titans, but the sudden appearance of an immense Titan is about to change everything. Note: Includes two extra chapters.",
+    "artist": "Hajime Isayama"
   },
   {
     "id": "death-note",
@@ -3853,7 +3857,9 @@ const MANGA_DATABASE = [
       "dropTime": "Synced 2026-12-12"
     },
     "syncedAt": "2026-12-12T13:39:41.070Z",
-    "isSimulpub": false
+    "isSimulpub": false,
+    "synopsis": "The setting is Taisho era Japan. Tanjirou is a kindhearted young boy who lived peacefully with his family as a coal seller. Their normal life changes completely when his family is slaughtered by demons. The only other survivor, Tanjirou's younger sister Nezuko, has become a ferocious demon. In order to return Nezuko to normal and get revenge on the demon that killed their family, the two of them depart on a journey. From a young talent, an adventure tale of blood and swords begins! Notes: - Includes two extra chapters. - Nominated to the 24th and 25th Annual Tezuka Osamu Cultural Prize.",
+    "artist": "Koyoharu Gotouge"
   },
   {
     "id": "my-hero-academia",
@@ -15401,13 +15407,13 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 4.05,
-    "totalChapters": 250,
+    "totalChapters": 251,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 250,
-      "title": "Chapter 250",
+      "number": 251,
+      "title": "Chapter 251",
       "views": "56K",
-      "dropTime": "Archive Vault"
+      "dropTime": "Synced 2026-12-15"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -15419,7 +15425,8 @@ const MANGA_DATABASE = [
     "author": "Kouji Miura",
     "artist": "Kouji Miura",
     "synopsis": "Taiki Inomata is on the boys' badminton team at sports powerhouse Eimei Junior and Senior High. He's in love with basketball player Chinatsu Kano, the older girl he trains alongside every morning in the gym. One Spring day, their relationship takes a sharp turn ... And thus begins this brand-new series of love, sports and youth!(Source: MANGA Plus)",
-    "language": "ja"
+    "language": "ja",
+    "syncedAt": "2026-12-15T17:19:44.191Z"
   },
   {
     "id": "mv-al-143724",
@@ -22435,7 +22442,7 @@ const MANGA_DATABASE = [
     "trailerUrl": "tnRHkeLvaMc",
     "author": "Shouji Gatou",
     "artist": "Hiroshi Ueda",
-    "synopsis": "Tells the same story as Full Metal Panic Second Raid and is as such, also based on the novels The End Of Day By Day.\r Leaving off after the original series, this series tells of Sousuke and Mithril as they fight Amalgam. Like the original series, but both sides have gotten a bit more aggressive...",
+    "synopsis": "Tells the same story as Full Metal Panic Second Raid and is as such, also based on the novels The End Of Day By Day. Leaving off after the original series, this series tells of Sousuke and Mithril as they fight Amalgam. Like the original series, but both sides have gotten a bit more aggressive...",
     "language": "ja"
   },
   {
@@ -24177,7 +24184,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 153,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -24552,7 +24559,7 @@ const MANGA_DATABASE = [
     "trailerUrl": null,
     "author": "Yuki Kodama",
     "artist": "Yuki Kodama",
-    "synopsis": "Once again, we join Sentarou, Kaoru and their friends in a short jam session of friendship, music and love.  1. Junichi and Yurika, after Junichi's move to Tokyo 2. A short story about Kouta, Ritsuko and the guy who answered the phone when Kaoru called Ritsuko 3. Tsutomu Murae (Ritsuko's dad) and how he finds his way into Jazz 4. Sentarou Kawabuchi and how he discovers his new resolve 5. After story...",
+    "synopsis": "Once again, we join Sentarou, Kaoru and their friends in a short jam session of friendship, music and love. 1. Junichi and Yurika, after Junichi's move to Tokyo 2. A short story about Kouta, Ritsuko and the guy who answered the phone when Kaoru called Ritsuko 3. Tsutomu Murae (Ritsuko's dad) and how he finds his way into Jazz 4. Sentarou Kawabuchi and how he discovers his new resolve 5. After story...",
     "language": "ja"
   },
   {
@@ -27712,7 +27719,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Supernatural"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 37,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -32075,7 +32082,7 @@ const MANGA_DATABASE = [
     "genres": [
       "Romance"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 216,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -32794,7 +32801,7 @@ const MANGA_DATABASE = [
     "trailerUrl": null,
     "author": "Nemui Asada",
     "artist": "Nemui Asada",
-    "synopsis": "Sada is an earnest high school teacher admired by students and colleagues alike. One night while walking through the city, he stumbles upon a student being violently attacked in an alley. As he tries to call for help, Sada finds himself on the end of the attacker's blade, bleeding to death on the ground. When he wakes up on a slab in an unknown laboratory, he comes face-to-face with his savior, a scientist named Mamiya. But Sada quickly realizes that in cheating death, he has become something...",
+    "synopsis": "Sada is an earnest high school teacher admired by students and colleagues alike. One night while walking through the city, he stumbles upon a student being violently attacked in an alley. As he tries to call for help, Sada finds himself on the end of the attacker's blade, bleeding to death on the ground. When he wakes up on a slab in an unknown laboratory, he comes face-to-face with his savior, a scientist named Mamiya. But Sada quickly realizes that in cheating death, he has become something...inhuman. What's more, he's now fully dependent on Mamiya to survive. What awaits him in this new life of death and deadly secrets? Note: Includes two extra chapters.",
     "language": "ja"
   },
   {
@@ -34387,9 +34394,9 @@ function detectApiBase() {
     return '/api/v1';
   }
   const h = window.location.hostname;
-  if (h === 'localhost' || h === '127.0.0.1') return 'http://localhost:7890/backend/public/v1';
+  if (h === 'localhost' || h === '127.0.0.1') return '/api/v1';
   if (h.endsWith('.vercel.app')) return null; // no backend on Vercel
-  return '/api/v1'; // cPanel with .htaccess routing
+  return '/api/v1';
 }
 
 const API_BASE_URL = (typeof window !== 'undefined' && window.MANGAVERSE_API_URL) ? window.MANGAVERSE_API_URL : detectApiBase();
@@ -35371,6 +35378,9 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
   AppState.activeReader.currentPage = 1;
   AppState.activeReader.totalPages = 8; // placeholder until real pages load
   AppState.activeReader._offlinePages = null;
+  AppState.activeReader._proxiedPages = null;
+  AppState.activeReader._externalChapterUrl = null;
+  AppState.activeReader._loadingPages = false;
 
   if (typeof window !== "undefined" && window.location && typeof history !== "undefined" && history.pushState) {
     const slug = manga.slug || manga.id;
@@ -35428,6 +35438,48 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
     }
   } catch (e) {}
 
+  // Resolve live chapter UUID for MangaDex if not yet loaded
+  let resolvedChapterUuid = (mangadexChapterId && /^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(String(mangadexChapterId)))
+    ? String(mangadexChapterId)
+    : null;
+
+  if (!activeChapterPages && !activeChapterPdf && !AppState.activeReader._offlinePages && !manga.openAccess) {
+    let chList = (AppState.activeSeriesManga && AppState.activeSeriesManga.id === manga.id && Array.isArray(AppState.activeSeriesChapters) && AppState.activeSeriesChapters.length > 0)
+      ? AppState.activeSeriesChapters
+      : null;
+
+    if (!chList && manga.mangadexId) {
+      const apiChRes = await apiFetch(`/manga/${encodeURIComponent(manga.slug || manga.id)}/chapters`, 10000);
+      if (apiChRes?.success && Array.isArray(apiChRes.chapters) && apiChRes.chapters.length > 0) {
+        chList = apiChRes.chapters.map((c, idx) => ({
+          id: c.external_chapter_id || c.id || `api-ch-${c.chapter_number || idx + 1}`,
+          number: String(c.chapter_number || idx + 1),
+          volume: String(c.volume_number || 1),
+          title: c.chapter_title || `Chapter ${c.chapter_number || idx + 1}`,
+          publishAt: c.publish_at || null,
+          pages: Number(c.page_count) || 0,
+          externalUrl: c.external_url || null,
+          isOfficial: true,
+          hasReadablePages: !c.external_url && Number(c.page_count) > 0 && Boolean(c.external_chapter_id)
+        }));
+        AppState.activeSeriesManga = manga;
+        AppState.activeSeriesChapters = chList;
+      }
+    }
+
+    if (chList) {
+      const matchedCh = chList.find(c => String(c.number) === String(chapterNum))
+        || chList.find(c => parseFloat(c.number) === parseFloat(chapterNum));
+      if (matchedCh) {
+        if (matchedCh.externalUrl) {
+          AppState.activeReader._externalChapterUrl = matchedCh.externalUrl;
+        } else if (!resolvedChapterUuid && matchedCh.id && /^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(String(matchedCh.id))) {
+          resolvedChapterUuid = String(matchedCh.id);
+        }
+      }
+    }
+  }
+
   const modal = document.getElementById("readerModal");
   if (modal) {
     modal.className = `reader-modal open reader-theme-${AppState.activeReader.theme || "white"}`;
@@ -35438,13 +35490,18 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
   const titleEl = document.getElementById("readerMangaTitle");
   if (titleEl) titleEl.textContent = manga.title;
 
-  // Build chapter selector cleanly from verified catalog counts
+  // Build chapter selector cleanly from verified chapters or catalog counts
   const select = document.getElementById("readerChapterSelect");
   const totalChCount = Math.max(1, Number(manga.totalChapters) || 1);
   if (select) {
     if (openAccessManifest && Array.isArray(openAccessManifest.chapters) && openAccessManifest.chapters.length > 0) {
       select.innerHTML = openAccessManifest.chapters
         .map(c => `<option value="${c.number}" ${String(c.number) === String(chapterNum) ? "selected" : ""}>${escapeHtml(c.title || `Chapter ${c.number}`)}</option>`)
+        .join("");
+    } else if (AppState.activeSeriesManga && AppState.activeSeriesManga.id === manga.id && Array.isArray(AppState.activeSeriesChapters) && AppState.activeSeriesChapters.length > 0) {
+      select.innerHTML = [...AppState.activeSeriesChapters]
+        .sort((a, b) => (parseFloat(a.number) || 0) - (parseFloat(b.number) || 0))
+        .map(c => `<option value="${escapeHtml(String(c.number))}" ${String(c.number) === String(chapterNum) ? "selected" : ""}>${escapeHtml(c.title || `Chapter ${c.number}`)}</option>`)
         .join("");
     } else if (Array.isArray(manga.chapters) && manga.chapters.length > 0) {
       select.innerHTML = manga.chapters
@@ -35465,6 +35522,9 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
 
   if (!manga.customPages && !AppState.activeReader._offlinePages && !manga.pdfData) {
     AppState.activeReader.totalPages = 1;
+    if (resolvedChapterUuid && !AppState.activeReader._externalChapterUrl) {
+      AppState.activeReader._loadingPages = true;
+    }
   }
 
   if (slider) {
@@ -35473,6 +35533,26 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
   }
 
   renderReaderViewport();
+
+  // Fetch real hosted MangaDex chapter pages asynchronously and re-render reader
+  if (resolvedChapterUuid && !AppState.activeReader._externalChapterUrl && !manga.customPages && !AppState.activeReader._offlinePages && !manga.pdfData) {
+    const targetKey = `${manga.id}:${chapterNum}`;
+    const pagesRes = await apiFetch(`/proxy/pages/${encodeURIComponent(resolvedChapterUuid)}`, 12000);
+    if (AppState.activeReader.isOpen && `${AppState.activeReader.manga?.id}:${AppState.activeReader.chapterNumber}` === targetKey) {
+      AppState.activeReader._loadingPages = false;
+      if (pagesRes?.success && Array.isArray(pagesRes.pages) && pagesRes.pages.length > 0) {
+        manga.customPages = pagesRes.pages;
+        AppState.activeReader._proxiedPages = Array.isArray(pagesRes.proxiedPages) ? pagesRes.proxiedPages : null;
+        AppState.activeReader.totalPages = pagesRes.pages.length;
+        if (slider) {
+          slider.max = pagesRes.pages.length;
+          slider.value = 1;
+        }
+      }
+      renderReaderViewport();
+    }
+  }
+
   loadAndRenderChapterComments();
   MangaDB.saveProgress(manga.id, chapterNum, 1, AppState.activeReader.totalPages);
 
@@ -35755,12 +35835,23 @@ function renderReaderViewport() {
   `;
 
   const { publisherName, publisherUrl, anilistUrl } = resolveOfficialPublisher(manga);
+  const resolvedReadUrl = AppState.activeReader._externalChapterUrl || publisherUrl;
   const secondaryActionHtml = anilistUrl
     ? `<a class="btn-bridge-secondary" href="${anilistUrl}" target="_blank" rel="noopener noreferrer">View Metadata on AniList ↗</a>`
     : `<button type="button" class="btn-bridge-secondary" onclick="toggleCardFavorite(event, '${manga.id}')">Save Series to Library</button>`;
 
   const coverUrl = typeof generateCoverSVG === "function" ? generateCoverSVG(manga) : (manga.cover || "");
-  const officialBridgeHtml = !hasLivePages ? `
+  const isLoadingLivePages = Boolean(AppState.activeReader._loadingPages);
+  const officialBridgeHtml = (!hasLivePages && isLoadingLivePages) ? `
+    <div class="reader-official-stage">
+      <div class="reader-official-bridge-card">
+        <div class="chapter-spinner" style="margin:0 auto 14px;"></div>
+        <span class="bridge-tag">LOADING CHAPTER PAGES</span>
+        <h2 class="bridge-title">${escapeHtml(manga.title)} — Chapter ${chapterNumber}</h2>
+        <p class="bridge-desc">Fetching real chapter pages from the live index...</p>
+      </div>
+    </div>
+  ` : (!hasLivePages ? `
     <div class="reader-official-stage">
       ${coverUrl ? `<div class="reader-official-stage-backdrop" style="background-image:url('${coverUrl}')"></div>` : ""}
       <div class="reader-official-bridge-card">
@@ -35771,7 +35862,7 @@ function renderReaderViewport() {
         <h2 class="bridge-title">${escapeHtml(manga.title)} — Chapter ${chapterNumber}</h2>
         <p class="bridge-desc">Managaa respects creator and publisher rights by directing readers to authorized licensed platforms. Read Chapter ${chapterNumber} officially on ${publisherName} and track your progress here.</p>
         <div class="bridge-actions">
-          <a class="btn-bridge-read" href="${publisherUrl}" target="_blank" rel="noopener noreferrer">
+          <a class="btn-bridge-read" href="${resolvedReadUrl}" target="_blank" rel="noopener noreferrer">
             Read on ${publisherName} →
           </a>
           ${secondaryActionHtml}
@@ -35781,7 +35872,7 @@ function renderReaderViewport() {
         </div>
       </div>
     </div>
-  ` : "";
+  ` : "");
 
   const openAccessAttributionHtml = (hasLivePages && manga.openAccess) ? `
     <div class="reader-open-attribution" style="max-width:860px;margin:0 auto 14px;padding:10px 14px;border-radius:10px;background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.3);font-size:0.84rem;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;">
@@ -35796,7 +35887,7 @@ function renderReaderViewport() {
         const pageSrc = getReaderPageSrc(manga, chapterNumber, pageNum, totalPages);
         return `
           <div class="reader-page-card">
-            <img class="manga-page-img" src="${pageSrc}" alt="Page ${pageNum}" loading="lazy" referrerpolicy="no-referrer"/>
+            <img class="manga-page-img" src="${pageSrc}" alt="Page ${pageNum}" loading="lazy" referrerpolicy="no-referrer" onerror="handleReaderPageError(this, ${i})"/>
             <div class="reader-page-pill">Page ${pageNum} / ${totalPages}</div>
           </div>
         `;
@@ -35831,7 +35922,7 @@ function renderReaderViewport() {
         ${hasLivePages ? quickNavHtml : ""}
         ${officialBridgeHtml}
         ${livePagesHtml}
-        ${milestoneHtml}
+        ${isLoadingLivePages ? "" : milestoneHtml}
       </div>
     `;
   } else if (mode === "double-spread") {
@@ -35845,8 +35936,8 @@ function renderReaderViewport() {
       <div class="reader-viewport-spread" style="position:relative;">
         <div class="tap-zone-left" onclick="prevReaderPage()" title="Previous Page"></div>
         <div class="tap-zone-right" onclick="nextReaderPage()" title="Next Page"></div>
-        <img class="spread-page-img" src="${src1}" alt="Page ${page1}" referrerpolicy="no-referrer"/>
-        ${page2 !== page1 ? `<img class="spread-page-img" src="${src2}" alt="Page ${page2}" referrerpolicy="no-referrer"/>` : ""}
+        <img class="spread-page-img" src="${src1}" alt="Page ${page1}" referrerpolicy="no-referrer" onerror="handleReaderPageError(this, ${page1 - 1})"/>
+        ${page2 !== page1 ? `<img class="spread-page-img" src="${src2}" alt="Page ${page2}" referrerpolicy="no-referrer" onerror="handleReaderPageError(this, ${page2 - 1})"/>` : ""}
       </div>
     `;
   } else {
@@ -35857,7 +35948,7 @@ function renderReaderViewport() {
       <div class="reader-viewport-single" style="position:relative;">
         <div class="tap-zone-left" onclick="${mode === 'single-rtl' ? 'nextReaderPage()' : 'prevReaderPage()'}" title="Flip"></div>
         <div class="tap-zone-right" onclick="${mode === 'single-rtl' ? 'prevReaderPage()' : 'nextReaderPage()'}" title="Flip"></div>
-        <img class="paginated-img" src="${src}" alt="Page ${currentPage}" referrerpolicy="no-referrer"/>
+        <img class="paginated-img" src="${src}" alt="Page ${currentPage}" referrerpolicy="no-referrer" onerror="handleReaderPageError(this, ${currentPage - 1})"/>
       </div>
     `;
   }
@@ -35869,14 +35960,14 @@ function renderReaderViewport() {
     <button type="button" class="docked-ctrl-btn" onclick="downloadCurrentChapterOffline()">Save Offline</button>
   ` : `
     <button type="button" class="docked-ctrl-btn" onclick="markCurrentChapterTracked()">✓ Mark Complete</button>
-    <a class="docked-ctrl-btn active" href="${publisherUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Official ↗</a>
+    <a class="docked-ctrl-btn active" href="${resolvedReadUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Official ↗</a>
   `;
 
   const dockedControlsHtml = `
     <div class="reader-docked-controls">
       <div class="docked-status-wrap">
         <span class="docked-status-title">Reading Chapter ${chapterNumber}${allChapters.length ? ` of ${allChapters.length}` : ""}</span>
-        <span class="docked-status-sub">${hasLivePages ? `${totalPages} pages • ${manga.openAccess?.license || "Open Reader"}` : `Licensed • ${publisherName}`}</span>
+        <span class="docked-status-sub">${hasLivePages ? `${totalPages} pages • ${manga.openAccess?.license || "Live Reader"}` : `Licensed • ${publisherName}`}</span>
       </div>
       <div class="docked-actions-group">
         <button type="button" class="docked-ctrl-btn" ${prevAttr}>‹ Prev Ch</button>
@@ -36989,6 +37080,40 @@ function renderSeriesPage(manga) {
   _fetchAndRenderSeriesChapters(manga);
 }
 
+function handleReaderPageError(img, pageIdx) {
+  if (!img || img.dataset.proxyAttempted) return;
+  img.dataset.proxyAttempted = "1";
+  const proxied = AppState.activeReader?._proxiedPages?.[pageIdx];
+  if (proxied && img.src !== proxied) {
+    img.src = proxied;
+  }
+}
+
+async function _hydrateLiveSeriesDetails(manga) {
+  try {
+    const res = await apiFetch(`/manga/${encodeURIComponent(manga.slug || manga.id)}/details`, 8000);
+    if (!res?.success || !res.details) return;
+    const d = res.details;
+    if (!AppState.activeSeriesManga || AppState.activeSeriesManga.id !== manga.id) return;
+
+    if (d.synopsis && (!manga.synopsis || manga.synopsis.endsWith('...') || d.synopsis.length > manga.synopsis.length)) {
+      manga.synopsis = d.synopsis;
+      const synEl = document.querySelector("#seriesSection .series-synopsis-text");
+      if (synEl) {
+        synEl.innerHTML = `<strong>Read ${escapeHtml(manga.title)} ${escapeHtml((manga.type || 'Manga').toLowerCase())} online free</strong> on Managaa. ${escapeHtml(d.synopsis)}`;
+      }
+    }
+    if (d.author && (!manga.author || manga.author === 'Unknown')) manga.author = d.author;
+    if (d.artist && (!manga.artist || manga.artist === 'Unknown')) manga.artist = d.artist;
+    if (Array.isArray(d.genres) && d.genres.length > 0) manga.genres = d.genres;
+    if (d.rating) manga.rating = d.rating;
+    if (d.totalChapters && d.totalChapters > (manga.totalChapters || 0)) {
+      manga.totalChapters = d.totalChapters;
+    }
+    if (d.coverUrl) manga.coverUrl = d.coverUrl;
+  } catch (e) {}
+}
+
 async function _fetchAndRenderSeriesChapters(manga) {
   const grid = document.getElementById("seriesChapterGrid");
   const countBadge = document.getElementById("seriesChapterCounterBadge");
@@ -36997,10 +37122,13 @@ async function _fetchAndRenderSeriesChapters(manga) {
   const totalChLabel = document.getElementById("seriesTotalChLabel");
   if (!grid) return;
 
+  // Enrich series synopsis, author, artist, and genres live in background
+  _hydrateLiveSeriesDetails(manga);
+
   const normalizedChapters = [];
   const { publisherName } = resolveOfficialPublisher(manga);
 
-  // Build chapter entries from open-access manifests, Creator Studio chapters, or catalog totals
+  // 1. Open-access manifests (CC BY 4.0 / Public Domain)
   if (manga.openAccess) {
     const oaManifest = await loadOpenAccessManifest(manga.id);
     if (oaManifest && Array.isArray(oaManifest.chapters) && oaManifest.chapters.length > 0) {
@@ -37014,12 +37142,43 @@ async function _fetchAndRenderSeriesChapters(manga) {
           publishAt: manga.syncedAt || null,
           pages: Array.isArray(c.pages) ? c.pages.length : 1,
           externalUrl: null,
+          hasReadablePages: true,
           isOfficial: true
         });
       });
     }
   }
 
+  // 2. Live API chapters (MangaDex real chapter feed for 990+ series)
+  let chapterSource = manga.openAccess ? "open-access" : "catalog";
+  if (normalizedChapters.length === 0) {
+    const apiData = await apiFetch(`/manga/${encodeURIComponent(manga.slug || manga.id)}/chapters`, 10000);
+    if (apiData?.success && Array.isArray(apiData.chapters) && apiData.chapters.length > 0) {
+      chapterSource = apiData.source || "api";
+      apiData.chapters.forEach((c, idx) => {
+        const chNum = c.chapter_number || (idx + 1);
+        const hasUuid = Boolean(c.external_chapter_id) && /^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(String(c.external_chapter_id));
+        const hasPages = !c.external_url && Number(c.page_count) > 0 && hasUuid;
+        normalizedChapters.push({
+          id: c.external_chapter_id || c.id || `api-ch-${chNum}`,
+          number: String(chNum),
+          volume: String(c.volume_number || Math.ceil((parseFloat(chNum) || 1) / 15) || 1),
+          title: c.chapter_title || `Chapter ${chNum}`,
+          publishAt: c.publish_at || null,
+          pages: Number(c.page_count) || 0,
+          externalUrl: c.external_url || null,
+          scanlationGroup: c.scanlation_group || null,
+          hasReadablePages: hasPages,
+          isOfficial: true
+        });
+      });
+      if (normalizedChapters.length > (manga.totalChapters || 0)) {
+        manga.totalChapters = normalizedChapters.length;
+      }
+    }
+  }
+
+  // 3. Fallback to Creator Studio or catalog chapter totals
   if (normalizedChapters.length === 0 && Array.isArray(manga.chapters) && manga.chapters.length > 0) {
     manga.chapters.forEach((c, idx) => {
       const chNum = c.number || (idx + 1);
@@ -37031,6 +37190,7 @@ async function _fetchAndRenderSeriesChapters(manga) {
         publishAt: c.publishAt || null,
         pages: Array.isArray(c.pages) ? c.pages.length : 1,
         externalUrl: null,
+        hasReadablePages: Array.isArray(c.pages) && c.pages.length > 0,
         isOfficial: true
       });
     });
@@ -37048,21 +37208,25 @@ async function _fetchAndRenderSeriesChapters(manga) {
         pages: 0,
         externalUrl: null,
         publisherName,
+        hasReadablePages: false,
         isOfficial: true
       });
     }
   }
 
   AppState.activeSeriesChapters = normalizedChapters;
+  const readableCount = normalizedChapters.filter(c => c.hasReadablePages).length;
 
   // Update schedule status note
   if (scheduleNote) {
     if (manga.openAccess) {
       scheduleNote.textContent = `${manga.openAccess.license}: All ${normalizedChapters.length} open-license chapters are readable directly inside Managaa. ${manga.openAccess.attribution}`;
+    } else if (chapterSource === "mangadex" && readableCount > 0) {
+      scheduleNote.textContent = `Live Chapter Index: ${normalizedChapters.length} real chapters synced (${readableCount} readable directly in-reader).`;
     } else if (manga.releaseDay && manga.releaseDay !== "Archive") {
       const lastCh = normalizedChapters[normalizedChapters.length - 1];
       const pubDate = lastCh && lastCh.publishAt ? new Date(lastCh.publishAt) : null;
-      if (pubDate) {
+      if (pubDate && !isNaN(pubDate.getTime())) {
         const nextDrop = new Date(pubDate.getTime() + 7 * 24 * 60 * 60 * 1000);
         const now = new Date();
         const diffDays = Math.ceil((nextDrop - now) / (1000 * 60 * 60 * 24));
@@ -37180,13 +37344,13 @@ function renderSeriesChapterGrid() {
     const safeTitle = escapeHtml(ch.title || `Chapter ${ch.number}`);
     const pubDate = ch.publishAt
       ? new Date(ch.publishAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" })
-      : "Official Release";
+      : (ch.pages > 0 ? `${ch.pages} Pages` : "Official Release");
     const volLabel = ch.volume ? `Vol. ${ch.volume} • ` : "";
     const isExternal = Boolean(ch.externalUrl);
-    const badgeText = isExternal ? "External ↗" : "Official";
+    const badgeText = isExternal ? "External ↗" : (ch.hasReadablePages ? `${ch.pages}p` : "Official");
     const clickAction = isExternal
       ? `window.open('${escapeHtml(ch.externalUrl)}', '_blank', 'noopener,noreferrer')`
-      : `openReader('${manga.id}', '${ch.number}', '${ch.id || ''}')`;
+      : `openReader('${manga.id}', '${escapeHtml(String(ch.number))}', '${escapeHtml(String(ch.id || ''))}')`;
     const readBtnHtml = isExternal
       ? `<button class="chapter-card-read-btn" style="background:#27272a; border:1px solid #3f3f46; color:#a1a1aa;">Official ↗</button>`
       : `<button class="chapter-card-read-btn">Read →</button>`;
@@ -37194,7 +37358,7 @@ function renderSeriesChapterGrid() {
     return `
       <div class="chapter-card${isExternal ? " external-card" : ""}" onclick="${clickAction}">
         <div class="chapter-card-top">
-          <span class="chapter-card-vol">${volLabel}Chapter ${ch.number}</span>
+          <span class="chapter-card-vol">${volLabel}Chapter ${escapeHtml(String(ch.number))}</span>
           <span class="chapter-card-badge${isExternal ? " external-badge" : ""}">${badgeText}</span>
         </div>
         <div class="chapter-card-title" title="${safeTitle}">${safeTitle}</div>

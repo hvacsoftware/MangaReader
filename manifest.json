@@ -1,55 +1,22 @@
 {
   "id": "com.managaa.app",
-  "lang": "en",
-  "dir": "ltr",
   "name": "Managaa - The Infinite Manga Universe",
   "short_name": "Managaa",
-  "description": "Next-generation manga reader combining real-time Tokyo simulpubs, seasonal quest events, and power-tag filtering with offline reading capabilities.",
-  "start_url": "./index.html",
-  "scope": "/",
+  "description": "Online manga, manhwa, and webtoon directory and reader with Tokyo simulpubs and offline chapter caching.",
+  "start_url": "/",
   "display": "standalone",
-  "background_color": "#07090e",
+  "background_color": "#f6f7f9",
   "theme_color": "#c2410c",
-  "orientation": "any",
-  "categories": ["entertainment", "comics", "books"],
-  "shortcuts": [
-    {
-      "name": "Tokyo Simulpubs",
-      "short_name": "Simulpub",
-      "description": "Read today's live Tokyo simulpub releases",
-      "url": "/?section=simulpub"
-    },
-    {
-      "name": "My Library",
-      "short_name": "Library",
-      "description": "View bookmarked and offline manga",
-      "url": "/?section=library"
-    },
-    {
-      "name": "Manga Directory",
-      "short_name": "Directory",
-      "description": "Browse the full catalog with 40+ tag filters",
-      "url": "/?section=directory"
-    }
-  ],
   "icons": [
     {
       "src": "/favicon-192x192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     },
     {
       "src": "/favicon-512x512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "type": "image/png"
     }
   ]
 }

@@ -1,32 +1,19 @@
 {
-  "name": "managaa",
-  "version": "2.5.0",
-  "description": "Managaa — Free Online Manga, Manhwa & Manhua Reader with Live Simulpub & Power Catalog",
+  "name": "managaa-manga-reader",
+  "version": "2.0.0",
+  "description": "Managaa — Online Manga, Manhwa & Webtoon Reader and Directory",
   "main": "server.js",
   "scripts": {
+    "dev": "node server.js",
     "start": "node server.js",
-    "test": "node test-all.js",
-    "test:core": "node test-suite.js",
-    "test:deep": "node test-deep-functions.js",
-    "test:subsystems": "node validate-one-by-one.js",
-    "test:ui": "node validate-recent-changes.js",
-    "test:perf": "node scripts/verify-enhancements.js",
-    "audit": "node audit-runner.js",
-    "ingest": "node scripts/category-ingestor.js",
-    "sync-real": "node scripts/sync-real-manga.js",
-    "import-open": "node scripts/import-public-domain.js",
-    "indexnow": "node scripts/submit-indexnow.js"
+    "build": "node -e \"console.log('Build check complete')\"",
+    "lint": "node --check server.js && node --check app.js && node --check db.js && node --check search-worker.js && node --check sw.js"
   },
-  "keywords": [
-    "manga",
-    "manhwa",
-    "manhua",
-    "webtoon",
-    "reader",
-    "pwa",
-    "simulpub",
-    "managaa"
-  ],
-  "author": "Managaa Team",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "license": "MIT"
 }

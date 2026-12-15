@@ -1,32 +1,7 @@
 User-agent: *
+Allow: /
 Disallow: /backend/
 Disallow: /scripts/
 Disallow: /api/
-Allow: /
-
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: Bravebot
-Allow: /
-
-User-agent: Brave-Search
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
 
 Sitemap: https://www.managaa.website/sitemap.xml
-Sitemap: https://www.managaa.website/sitemap-index.xml
