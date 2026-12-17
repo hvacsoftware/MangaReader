@@ -18944,12 +18944,12 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 4.05,
-    "totalChapters": 125,
+    "totalChapters": 126,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 125,
-      "title": "Chapter 125",
-      "dropTime": "Synced 2026-12-15"
+      "number": 126,
+      "title": "Chapter 126",
+      "dropTime": "Synced 2026-12-17"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -18963,11 +18963,11 @@ const MANGA_DATABASE = [
     "synopsis": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshiro Kamiya must consider these questions as he’s faced with a difficult choice—save his family or save himself.  Kamiya is at the end of his rope. His mother is ill, and his job barely pays for her medi",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 125,
+    "readableChapters": 126,
     "externalChapters": 0,
     "firstReadableCh": "1",
     "slug": "fool-night",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T12:33:56.500Z"
   },
   {
     "id": "mv-al-129210",
