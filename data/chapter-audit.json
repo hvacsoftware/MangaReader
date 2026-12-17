@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T14:41:44.766Z",
+  "updatedAt": "2026-12-17T04:34:14.008Z",
   "summary": {
     "open-access": 4,
-    "readable": 650,
-    "partial": 187,
-    "external": 87,
+    "readable": 628,
+    "partial": 181,
+    "external": 83,
     "catalog": 134
   },
-  "total": 1062,
+  "total": 1030,
   "items": {
     "oa-little-nemo-slumberland": {
       "id": "oa-little-nemo-slumberland",
@@ -643,8 +643,8 @@
       "id": "mv-al-97553",
       "title": "Three Days of Happiness",
       "mangadexId": "9e03b2ca-5191-44a6-88b6-c0cd49d06b51",
-      "readStatus": "partial",
-      "readableChapters": 3,
+      "readStatus": "readable",
+      "readableChapters": 11,
       "externalChapters": 0,
       "totalFeed": 4,
       "firstReadableCh": "1"
@@ -1013,9 +1013,9 @@
       "id": "mv-e896c48c",
       "title": "Chainsaw Man",
       "mangadexId": "e896c48c-3150-437d-ba57-d8567eb399ae",
-      "readStatus": "partial",
-      "readableChapters": 6,
-      "externalChapters": 0,
+      "readStatus": "readable",
+      "readableChapters": 97,
+      "externalChapters": 3,
       "totalFeed": 6,
       "firstReadableCh": "1"
     },
@@ -1094,10 +1094,10 @@
       "title": "One-Punch Man",
       "mangadexId": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3",
       "readStatus": "readable",
-      "readableChapters": 302,
+      "readableChapters": 255,
       "externalChapters": 0,
       "totalFeed": 1938,
-      "firstReadableCh": "1"
+      "firstReadableCh": "98"
     },
     "mv-eb2d1a45": {
       "id": "mv-eb2d1a45",
@@ -1171,7 +1171,7 @@
     },
     "mv-829fc3a7": {
       "id": "mv-829fc3a7",
-      "title": "Nán Hào Shàng Fēng",
+      "title": "Nan Hao Shang Feng",
       "mangadexId": "829fc3a7-d4f4-42e9-9032-0917083f9e0d",
       "readStatus": "readable",
       "readableChapters": 149,
@@ -1181,7 +1181,7 @@
     },
     "mv-3f1453fb": {
       "id": "mv-3f1453fb",
-      "title": "Tāmen De Gùshì",
+      "title": "Tamen De Gushi",
       "mangadexId": "3f1453fb-9dac-4aca-a2ea-69613856c952",
       "readStatus": "readable",
       "readableChapters": 262,
@@ -1501,7 +1501,7 @@
       "id": "mv-al-39115",
       "title": "Spice & Wolf",
       "mangadexId": "48ea29fc-5544-4f7a-b2ed-04c4dbb21bb1",
-      "readStatus": "readable",
+      "readStatus": "partial",
       "readableChapters": 6,
       "externalChapters": 0,
       "totalFeed": 6,
@@ -2118,10 +2118,10 @@
       "title": "Pick Me Up",
       "mangadexId": "58167656-a065-4b49-b499-bd73d00555d5",
       "readStatus": "readable",
-      "readableChapters": 50,
+      "readableChapters": 1,
       "externalChapters": 0,
       "totalFeed": 50,
-      "firstReadableCh": "1"
+      "firstReadableCh": "232"
     },
     "mv-al-85611": {
       "id": "mv-al-85611",
@@ -2548,7 +2548,7 @@
       "title": "Nichijou",
       "mangadexId": "89bdd0d8-d21a-41b0-82e7-eb48f02d7213",
       "readStatus": "readable",
-      "readableChapters": 34,
+      "readableChapters": 35,
       "externalChapters": 0,
       "totalFeed": 34,
       "firstReadableCh": "1"
@@ -2906,10 +2906,10 @@
       "title": "Detective Conan",
       "mangadexId": "7f30dfc3-0b80-4dcc-a3b9-0cd746fac005",
       "readStatus": "readable",
-      "readableChapters": 1114,
+      "readableChapters": 616,
       "externalChapters": 0,
       "totalFeed": 1558,
-      "firstReadableCh": "0"
+      "firstReadableCh": "552"
     },
     "mv-al-86406": {
       "id": "mv-al-86406",
@@ -3252,7 +3252,7 @@
       "title": "Absolute Regression",
       "mangadexId": "db1f4c31-f92f-4f4f-a8c6-fc898e432888",
       "readStatus": "readable",
-      "readableChapters": 1,
+      "readableChapters": 3,
       "externalChapters": 0,
       "totalFeed": 1,
       "firstReadableCh": "130"
@@ -4424,7 +4424,7 @@
       "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
       "mangadexId": "dfffa880-4154-40d1-abd2-0dff94248908",
       "readStatus": "readable",
-      "readableChapters": 17,
+      "readableChapters": 18,
       "externalChapters": 292,
       "totalFeed": 310,
       "firstReadableCh": "1"
@@ -5320,7 +5320,7 @@
       "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? On the Side: Sword Oratoria",
       "mangadexId": "dfffa880-4154-40d1-abd2-0dff94248908",
       "readStatus": "readable",
-      "readableChapters": 17,
+      "readableChapters": 18,
       "externalChapters": 292,
       "totalFeed": 310,
       "firstReadableCh": "1"
@@ -5456,10 +5456,10 @@
       "title": "Chiikawa: Nanka Chiisakute Kawaii Yatsu",
       "mangadexId": "d104c1c3-5d20-484d-9f36-24f149a6c889",
       "readStatus": "readable",
-      "readableChapters": 1247,
+      "readableChapters": 1000,
       "externalChapters": 0,
       "totalFeed": 1247,
-      "firstReadableCh": "1"
+      "firstReadableCh": "249"
     },
     "mv-al-78025": {
       "id": "mv-al-78025",
@@ -7708,7 +7708,7 @@
       "title": "Haimiya Is Scary Cute",
       "mangadexId": "c4ca02fb-8378-433b-8049-fbbea5d25cba",
       "readStatus": "readable",
-      "readableChapters": 87,
+      "readableChapters": 88,
       "externalChapters": 2,
       "totalFeed": 183,
       "firstReadableCh": "1"

@@ -181,13 +181,12 @@ const MANGA_DATABASE = [
       "Horror"
     ],
     "rating": 4.6,
-    "totalChapters": 376,
+    "totalChapters": 386,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 376,
-      "title": "Chapter 376",
-      "views": "4.1M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 386,
+      "title": "Chapter 386: Can you seize the wandering bird in the clouds?",
+      "dropTime": "Synced 2026-07-09"
     },
     "isSimulpub": true,
     "isFeatured": true,
@@ -200,7 +199,8 @@ const MANGA_DATABASE = [
     "readableChapters": 404,
     "externalChapters": 0,
     "firstReadableCh": "0.01",
-    "slug": "berserk"
+    "slug": "berserk",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-31706",
@@ -538,13 +538,12 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 4.45,
-    "totalChapters": 96,
+    "totalChapters": 207,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 96,
-      "title": "Chapter 96",
-      "views": "4.6M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 207,
+      "title": "Chapter 207.2: (End of Season 2)",
+      "dropTime": "Synced 2020-08-16"
     },
     "isSimulpub": true,
     "isFeatured": true,
@@ -557,7 +556,8 @@ const MANGA_DATABASE = [
     "readableChapters": 275,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "real"
+    "slug": "real",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-119247",
@@ -748,13 +748,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.45,
-    "totalChapters": 67,
+    "totalChapters": 114,
     "releaseDay": "Tue",
     "latestChapter": {
-      "number": 67,
-      "title": "Chapter 67",
-      "views": "6.7M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 114,
+      "title": "Chapter 114: Yotsuba & The Teacher",
+      "dropTime": "Synced 2025-03-09"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -766,7 +765,8 @@ const MANGA_DATABASE = [
     "readableChapters": 124,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "yotsuba"
+    "slug": "yotsuba",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-65243",
@@ -885,13 +885,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.4,
-    "totalChapters": 72,
+    "totalChapters": 90,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 72,
-      "title": "Chapter 72",
-      "views": "6.0M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 90,
+      "title": "Chapter 90: My Childhood Friend Is Unusually Aggressive ㊲",
+      "dropTime": "Synced 2026-12-15"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -904,7 +903,8 @@ const MANGA_DATABASE = [
     "readableChapters": 172,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "nana"
+    "slug": "nana",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-30026",
@@ -1168,13 +1168,12 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 4.35,
-    "totalChapters": 29,
+    "totalChapters": 1493,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 29,
-      "title": "Chapter 29",
-      "views": "1.3M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 1493,
+      "title": "Chapter 1493: On A Whim",
+      "dropTime": "Synced 2025-05-27"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -1186,7 +1185,8 @@ const MANGA_DATABASE = [
     "readableChapters": 6,
     "externalChapters": 3,
     "firstReadableCh": "1488",
-    "slug": "hajime-no-ippo-fighting-spirit"
+    "slug": "hajime-no-ippo-fighting-spirit",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-31224",
@@ -1201,13 +1201,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.35,
-    "totalChapters": 31,
+    "totalChapters": 238,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 31,
-      "title": "Chapter 31",
-      "views": "2.3M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 238,
+      "title": "Chapter 238: Akari's Ginza Story",
+      "dropTime": "Synced 2018-12-07"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -1220,7 +1219,8 @@ const MANGA_DATABASE = [
     "readableChapters": 238,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "march-comes-in-like-a-lion"
+    "slug": "march-comes-in-like-a-lion",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-106331",
@@ -1379,13 +1379,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.35,
-    "totalChapters": 25,
+    "totalChapters": 92,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 25,
-      "title": "Chapter 25",
-      "views": "7.6M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 92,
+      "title": "Chapter 92.1",
+      "dropTime": "Synced 2024-08-31"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -1397,7 +1396,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 7,
-    "slug": "witch-hat-atelier"
+    "slug": "witch-hat-atelier",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-53900",
@@ -1449,13 +1449,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.35,
-    "totalChapters": 50,
+    "totalChapters": 91,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 50,
-      "title": "Chapter 50",
-      "views": "6.6M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 91,
+      "title": "Chapter 91: Bloodied Gilded Feast",
+      "dropTime": "Synced 2023-06-27"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -1467,7 +1466,8 @@ const MANGA_DATABASE = [
     "readableChapters": 55,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "heaven-officials-blessing"
+    "slug": "heaven-officials-blessing",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-85135",
@@ -1551,13 +1551,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.35,
-    "totalChapters": 66,
+    "totalChapters": 145,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 66,
-      "title": "Chapter 66",
-      "views": "2.2M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 145,
+      "title": "Chapter 145: Видение будущего",
+      "dropTime": "Synced 2025-09-19"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -1570,7 +1569,8 @@ const MANGA_DATABASE = [
     "readableChapters": 31,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "frieren-beyond-journeys-end"
+    "slug": "frieren-beyond-journeys-end",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-107279",
@@ -1829,13 +1829,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.3,
-    "totalChapters": 29,
+    "totalChapters": 199,
     "releaseDay": "Fri",
     "latestChapter": {
-      "number": 29,
-      "title": "Chapter 29",
-      "views": "1.6M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 199,
+      "title": "Chapter 199: The Hoshina Family’s Dinner Table",
+      "dropTime": "Synced 2024-09-09"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -1848,7 +1847,8 @@ const MANGA_DATABASE = [
     "readableChapters": 9,
     "externalChapters": 7,
     "firstReadableCh": "2.6",
-    "slug": "the-fragrant-flower-blooms-with-dignity"
+    "slug": "the-fragrant-flower-blooms-with-dignity",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-30081",
@@ -2009,13 +2009,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.3,
-    "totalChapters": 230,
+    "totalChapters": 262,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 230,
-      "title": "Chapter 230",
-      "views": "3.6M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 262,
+      "title": "Chapter 262: Sky-Breaking Sword Saint (3)",
+      "dropTime": "Synced 2025-05-14"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -2028,7 +2027,8 @@ const MANGA_DATABASE = [
     "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "255",
-    "slug": "omniscient-reader"
+    "slug": "omniscient-reader",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-136109",
@@ -2044,13 +2044,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.3,
-    "totalChapters": 32,
+    "totalChapters": 53,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 32,
-      "title": "Chapter 32",
-      "views": "1.1M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 53,
+      "title": "Chapter 53.1: After School",
+      "dropTime": "Synced 2026-12-04"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -2063,7 +2062,8 @@ const MANGA_DATABASE = [
     "readableChapters": 28,
     "externalChapters": 0,
     "firstReadableCh": "33",
-    "slug": "the-moon-on-a-rainy-night"
+    "slug": "the-moon-on-a-rainy-night",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-174875",
@@ -2183,13 +2183,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.3,
-    "totalChapters": 45,
+    "totalChapters": 70,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 45,
-      "title": "Chapter 45",
-      "views": "7.4M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 70,
+      "title": "Chapter 70: Flustered Culture Festival",
+      "dropTime": "Synced 2025-05-07"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -2202,7 +2201,8 @@ const MANGA_DATABASE = [
     "readableChapters": 2,
     "externalChapters": 0,
     "firstReadableCh": "69",
-    "slug": "skip-and-loafer"
+    "slug": "skip-and-loafer",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-97553",
@@ -2253,13 +2253,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.3,
-    "totalChapters": 21,
+    "totalChapters": 49,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 21,
-      "title": "Chapter 21",
-      "views": "4.6M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 49,
+      "title": "Chapter 49",
+      "dropTime": "Synced 2025-10-04"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -2271,7 +2270,8 @@ const MANGA_DATABASE = [
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "43",
-    "slug": "my-bias-gets-on-the-last-train"
+    "slug": "my-bias-gets-on-the-last-train",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-44483",
@@ -2764,13 +2764,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 53,
+    "totalChapters": 116,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 53,
-      "title": "Chapter 53",
-      "views": "1.3M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 116,
+      "title": "Chapter 116",
+      "dropTime": "Synced 2024-03-14"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -2783,7 +2782,8 @@ const MANGA_DATABASE = [
     "readableChapters": 140,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "natsumes-book-of-friends"
+    "slug": "natsumes-book-of-friends",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-85189",
@@ -3085,13 +3085,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.25,
-    "totalChapters": 48,
+    "totalChapters": 113,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 48,
-      "title": "Chapter 48",
-      "views": "2.1M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 113,
+      "title": "Chapter 113: Marriage - Part 2 -",
+      "dropTime": "Synced 2025-08-01"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -3104,7 +3103,8 @@ const MANGA_DATABASE = [
     "readableChapters": 105,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "a-brides-story"
+    "slug": "a-brides-story",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-45547",
@@ -3260,13 +3260,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 24,
+    "totalChapters": 390,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 24,
-      "title": "Chapter 24",
-      "views": "5.4M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 390,
+      "title": "Chapter 390",
+      "dropTime": "Synced 2026-06-24"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -3279,7 +3278,8 @@ const MANGA_DATABASE = [
     "readableChapters": 103,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "eleceed"
+    "slug": "eleceed",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-132288",
@@ -3621,13 +3621,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.2,
-    "totalChapters": 82,
+    "totalChapters": 318,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 82,
-      "title": "Chapter 82",
-      "views": "8.5M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 318,
+      "title": "Chapter 318",
+      "dropTime": "Synced 2026-12-16"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -3637,10 +3636,11 @@ const MANGA_DATABASE = [
     "synopsis": "In this new action-comedy, everything about a young man named Saitama screams \"AVERAGE,&rdquo; from his lifeless expression, to his bald head, to his unimpressive physique. However, this average-looking fellow doesn't have your average problem... He's actually a superhero that's looking for tough opponents! The problem is, every time he finds a promising candidate he beats the snot out of them in one punch. Can Saitama finally find an evil villain strong enough to challenge him? Follow Saitama through his hilarious romps as he searches for new bad guys to challenge!",
     "trailerUrl": "-Z0pey2j5To",
     "readStatus": "readable",
-    "readableChapters": 302,
+    "readableChapters": 255,
     "externalChapters": 0,
-    "firstReadableCh": "1",
-    "slug": "one-punch-man"
+    "firstReadableCh": "98",
+    "slug": "one-punch-man",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-85850",
@@ -3656,13 +3656,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 90,
+    "totalChapters": 454,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 90,
-      "title": "Chapter 90",
-      "views": "5.1M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 454,
+      "title": "Chapter 454: Forgotten",
+      "dropTime": "Synced 2024-09-07"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -3674,7 +3673,8 @@ const MANGA_DATABASE = [
     "readableChapters": 496,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "19-tian"
+    "slug": "19-tian",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-e896c48c",
@@ -3690,16 +3690,16 @@ const MANGA_DATABASE = [
       "Horror",
       "Supernatural"
     ],
-    "rating": 4.96,
+    "rating": 4.2,
     "totalChapters": 232,
-    "releaseDay": "Tue",
+    "releaseDay": "Archive",
     "latestChapter": {
       "number": 175,
       "title": "Chapter 175",
       "views": "14.2M",
       "dropTime": "Today (Tokyo Sync)"
     },
-    "isSimulpub": true,
+    "isSimulpub": false,
     "isFeatured": true,
     "coverUrl": "https://uploads.mangadex.org/covers/e896c48c-3150-437d-ba57-d8567eb399ae/fa06e4e4-ef2a-477b-bfb6-a2a88793620b.jpg.512.jpg",
     "author": "Fujimoto Tatsuki",
@@ -3941,13 +3941,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.9,
-    "totalChapters": 112,
+    "totalChapters": 187,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 112,
-      "title": "Chapter 112",
-      "views": "4.3M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 187,
+      "title": "Chapter 187: Welcome Back!",
+      "dropTime": "Synced 2026-11-15"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -3960,7 +3959,8 @@ const MANGA_DATABASE = [
     "readableChapters": 213,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "ki-ni-natteru-hito-ga-otoko-ja-nakatta"
+    "slug": "ki-ni-natteru-hito-ga-otoko-ja-nakatta",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-d7037b2a",
@@ -3977,13 +3977,12 @@ const MANGA_DATABASE = [
       "Comedy"
     ],
     "rating": 4.89,
-    "totalChapters": 116,
+    "totalChapters": 470,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 116,
-      "title": "Chapter 116",
-      "views": "4.0M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 470,
+      "title": "Chapter 470: Departure",
+      "dropTime": "Synced 2026-12-10"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -3996,7 +3995,8 @@ const MANGA_DATABASE = [
     "readableChapters": 531,
     "externalChapters": 0,
     "firstReadableCh": "0.5",
-    "slug": "mairimashita-iruma-kun"
+    "slug": "mairimashita-iruma-kun",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-878634d2",
@@ -4153,7 +4153,7 @@ const MANGA_DATABASE = [
       "School Life",
       "Slice of Life"
     ],
-    "rating": 4.84,
+    "rating": 4.2,
     "totalChapters": 150,
     "releaseDay": "Fri",
     "latestChapter": {
@@ -4190,13 +4190,12 @@ const MANGA_DATABASE = [
       "Adventure"
     ],
     "rating": 4.83,
-    "totalChapters": 140,
+    "totalChapters": 468,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 140,
-      "title": "Chapter 140",
-      "views": "2.5M",
-      "dropTime": "Today (Tokyo Sync)"
+      "number": 468,
+      "title": "Chapter 468",
+      "dropTime": "Synced 2024-04-30"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -4208,7 +4207,8 @@ const MANGA_DATABASE = [
     "readableChapters": 556,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "yao-shen-ji"
+    "slug": "yao-shen-ji",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-3f1453fb",
@@ -4224,7 +4224,7 @@ const MANGA_DATABASE = [
       "Drama",
       "School Life"
     ],
-    "rating": 4.82,
+    "rating": 4.1,
     "totalChapters": 264,
     "releaseDay": "Sun",
     "latestChapter": {
@@ -5427,11 +5427,12 @@ const MANGA_DATABASE = [
     "artist": "Isuna Hasekura",
     "synopsis": "The life of a traveling merchant is a lonely one, a fact with which Kraft Lawrence is well acquainted. Wandering from town to town with just his horse, cart, and whatever wares have come his way, the peddler has pretty well settled into his routine&mdash;that is, until the night Lawrence finds a wolf goddess asleep in his cart. Taking the form of a fetching girl with wolf ears and a tail, Holo has wearied of tending to harvests in the countryside and strikes up a bargain with the merchant to len",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 6,
     "externalChapters": 0,
     "firstReadableCh": "1.1",
-    "slug": "spice-wolf"
+    "slug": "spice-wolf",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-110800",
@@ -7514,13 +7515,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 121,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "9K",
-      "dropTime": "Live"
+      "number": 121,
+      "title": "Chapter 121",
+      "dropTime": "Synced 2025-04-08"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -7537,7 +7537,8 @@ const MANGA_DATABASE = [
     "readableChapters": 6,
     "externalChapters": 0,
     "firstReadableCh": "3",
-    "slug": "after-school-lessons-for-unripe-apples"
+    "slug": "after-school-lessons-for-unripe-apples",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-159441",
@@ -7551,13 +7552,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 232,
     "releaseDay": "Tue",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "47K",
-      "dropTime": "Live"
+      "number": 232,
+      "title": "Chapter 232",
+      "dropTime": "Synced 2026-12-16"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -7571,10 +7571,11 @@ const MANGA_DATABASE = [
     "synopsis": "1-Star heroes are just fodder for learning a boss' attack patterns. That was Seojin Han's philosophy when playing the notoriously difficult game Pick Me Up. But after being transported into the game as one of those 1-star heroes, he's got no choice but to rise in rank and defeat the player controlling him and his party. Can a gacha game character hope to defeat a player akin to being his god? (Source: Tapas)",
     "language": "ko",
     "readStatus": "readable",
-    "readableChapters": 50,
+    "readableChapters": 1,
     "externalChapters": 0,
-    "firstReadableCh": "1",
-    "slug": "pick-me-up"
+    "firstReadableCh": "232",
+    "slug": "pick-me-up",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-30042",
@@ -9185,13 +9186,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.15,
-    "totalChapters": 29,
+    "totalChapters": 35,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "17K",
-      "dropTime": "Live"
+      "number": 35,
+      "title": "Chapter 35: Skill Runaway",
+      "dropTime": "Synced 2026-12-17"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -9205,10 +9205,11 @@ const MANGA_DATABASE = [
     "synopsis": "Nichijou primarily focuses on the daily antics of a trio of childhood friends—high school girls Mio Naganohara, Yuuko Aioi and Mai Minakami—whose stories soon intertwine with the young genius Hakase Shinonome, her robot caretaker Nano, and their talking cat Sakamoto. With every passing day, the lives of these six, as well as of the many people around them, experience both the calms of normal life and the insanity of the absurd. Walking to school, being bitten by a talking crow, spending time wit",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 34,
+    "readableChapters": 35,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "nichijou"
+    "slug": "nichijou",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-33083",
@@ -9410,13 +9411,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 58,
+    "totalChapters": 60,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "4K",
-      "dropTime": "Live"
+      "number": 60,
+      "title": "Chapter 60",
+      "dropTime": "Synced 2026-12-10"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -9433,7 +9433,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "58",
-    "slug": "too-many-losing-heroines"
+    "slug": "too-many-losing-heroines",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-143720",
@@ -9786,13 +9787,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 2,
+    "totalChapters": 5,
     "releaseDay": "Tue",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "15K",
-      "dropTime": "Live"
+      "number": 5,
+      "title": "Chapter 5: The Shape of the Heart",
+      "dropTime": "Synced 2026-12-15"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -9809,7 +9809,8 @@ const MANGA_DATABASE = [
     "readableChapters": 5,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "magus-of-the-library"
+    "slug": "magus-of-the-library",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-109921",
@@ -10004,13 +10005,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 161,
+    "totalChapters": 162,
     "releaseDay": "Tue",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "71K",
-      "dropTime": "Live"
+      "number": 162,
+      "title": "Chapter 162",
+      "dropTime": "Synced 2026-12-03"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -10027,7 +10027,8 @@ const MANGA_DATABASE = [
     "readableChapters": 12,
     "externalChapters": 0,
     "firstReadableCh": "151",
-    "slug": "sss-class-revival-hunter"
+    "slug": "sss-class-revival-hunter",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-143079",
@@ -10227,13 +10228,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.15,
-    "totalChapters": 144,
+    "totalChapters": 145,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "161K",
-      "dropTime": "Live"
+      "number": 145,
+      "title": "Chapter 145",
+      "dropTime": "Synced 2026-12-06"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -10249,7 +10249,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 16,
-    "slug": "spy-x-family"
+    "slug": "spy-x-family",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-109206",
@@ -10336,13 +10337,12 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 1,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
       "title": "Chapter 1",
-      "views": "7K",
-      "dropTime": "Live"
+      "dropTime": "Synced 2026-07-16"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -10359,7 +10359,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "dungeon-eul-geurineun-hwaga"
+    "slug": "dungeon-eul-geurineun-hwaga",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-31061",
@@ -10394,10 +10395,11 @@ const MANGA_DATABASE = [
     "synopsis": "Precocious high school student Jimmy Kudo uses his keen powers of observation and astute intuition to solve mysteries that have left law enforcement officials baffled. Hot on the trail of a suspect, Jimmy is accosted from behind and fed a strange chemical which physically transforms him into a grade schooler! Taking on the pseudonym Conan Edogawa, he attempts to track down the people who did this to him. But until he finds a cure for his bizarre condition, Jimmy continues to help the police solv",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 1114,
+    "readableChapters": 616,
     "externalChapters": 0,
-    "firstReadableCh": "0",
-    "slug": "detective-conan"
+    "firstReadableCh": "552",
+    "slug": "detective-conan",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-33573",
@@ -11731,13 +11733,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 132,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "20K",
-      "dropTime": "Live"
+      "number": 132,
+      "title": "Chapter 132",
+      "dropTime": "Synced 2026-12-16"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -11751,10 +11752,11 @@ const MANGA_DATABASE = [
     "synopsis": "The past has changed, but like a fiery comet, he still comes. Mugi Hwa, the one without equal, slashed through Murim's skies with his sword, toppling every lord who dared to face him–even Cheonma, Mugeuk Geom’s father. But Mugeuk didn’t accept defeat. Instead, he turned to the forbidden: a time-bending ritual that hurled him into his own past. Now, retracing his steps, he races against the clock until Mugi emerges once again. But this time, it's not just about power, but mending old wounds and f",
     "language": "ko",
     "readStatus": "readable",
-    "readableChapters": 1,
+    "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "130",
-    "slug": "absolute-regression"
+    "slug": "absolute-regression",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-30010",
@@ -12618,13 +12620,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 74,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "21K",
-      "dropTime": "Live"
+      "number": 74,
+      "title": "Chapter 74: \"Lato\" (9)",
+      "dropTime": "Synced 2025-05-02"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -12641,7 +12642,8 @@ const MANGA_DATABASE = [
     "readableChapters": 2,
     "externalChapters": 7,
     "firstReadableCh": "73",
-    "slug": "a-stepmothers-marchen"
+    "slug": "a-stepmothers-marchen",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-163002",
@@ -13545,13 +13547,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 133,
+    "totalChapters": 136,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "33K",
-      "dropTime": "Live"
+      "number": 136,
+      "title": "Chapter 136",
+      "dropTime": "Synced 2026-12-10"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -13568,7 +13569,8 @@ const MANGA_DATABASE = [
     "readableChapters": 31,
     "externalChapters": 0,
     "firstReadableCh": "17",
-    "slug": "the-extras-academy-survival-guide"
+    "slug": "the-extras-academy-survival-guide",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-31414",
@@ -14730,13 +14732,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.1,
-    "totalChapters": 254,
+    "totalChapters": 255,
     "releaseDay": "Tue",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "119K",
-      "dropTime": "Live"
+      "number": 255,
+      "title": "Chapter 255: Let's Go to the Ferris Wheel",
+      "dropTime": "Synced 2026-12-07"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -14752,7 +14753,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 19,
-    "slug": "dandadan"
+    "slug": "dandadan",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-143721",
@@ -14876,13 +14878,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.25,
-    "totalChapters": 0,
+    "totalChapters": 6,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "1K",
-      "dropTime": "Live"
+      "number": 6,
+      "title": "Chapter 6.5: Extra",
+      "dropTime": "Synced 2023-12-13"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -14899,7 +14900,8 @@ const MANGA_DATABASE = [
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "all-about-my-two-dads"
+    "slug": "all-about-my-two-dads",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-167422",
@@ -14949,13 +14951,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.25,
-    "totalChapters": 0,
+    "totalChapters": 1,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
       "title": "Chapter 1",
-      "views": "3K",
-      "dropTime": "Live"
+      "dropTime": "Synced 2026-06-23"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -14972,7 +14973,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "spacewalking-with-you"
+    "slug": "spacewalking-with-you",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-30024",
@@ -15324,13 +15326,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.05,
-    "totalChapters": 10,
+    "totalChapters": 11,
     "releaseDay": "Fri",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "11K",
-      "dropTime": "Live"
+      "number": 11,
+      "title": "Chapter 11: Showdown",
+      "dropTime": "Synced 2026-12-01"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -15347,7 +15348,8 @@ const MANGA_DATABASE = [
     "readableChapters": 11,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "a-man-and-his-cat"
+    "slug": "a-man-and-his-cat",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-102540",
@@ -15942,10 +15944,11 @@ const MANGA_DATABASE = [
     "synopsis": "In Orario, fearless adventurers band together in search of fame and fortune within the monstrous underground labyrinth known as Dungeon.  But while riches and renown are incentive enough for most, Bell Cranel, would-be hero extraordinaire, has bigger plans.  He wants to pick up girls.  Is it wrong to face the perils of Dungeon alone, in a single-member guild blessed by a failed goddess? Maybe. Is it wrong to dream of playing hero to hapless maidens in Dungeon? Maybe not. After one misguided adve",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 17,
+    "readableChapters": 18,
     "externalChapters": 292,
     "firstReadableCh": "1",
-    "slug": "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon"
+    "slug": "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-85316",
@@ -17194,13 +17197,12 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 4.05,
-    "totalChapters": 232,
+    "totalChapters": 234,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "25K",
-      "dropTime": "Live"
+      "number": 234,
+      "title": "Chapter 234: Manliness",
+      "dropTime": "Synced 2026-12-13"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -17216,7 +17218,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 24,
-    "slug": "akane-banashi"
+    "slug": "akane-banashi",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-154361",
@@ -17676,13 +17679,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.05,
-    "totalChapters": 176,
+    "totalChapters": 177,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "69K",
-      "dropTime": "Live"
+      "number": 177,
+      "title": "Chapter 177: Level",
+      "dropTime": "Synced 2026-12-01"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -17699,7 +17701,8 @@ const MANGA_DATABASE = [
     "readableChapters": 6,
     "externalChapters": 4,
     "firstReadableCh": "123",
-    "slug": "gachiakuta"
+    "slug": "gachiakuta",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-145268",
@@ -18934,13 +18937,12 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 125,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "13K",
-      "dropTime": "Live"
+      "number": 125,
+      "title": "Chapter 125",
+      "dropTime": "Synced 2026-12-15"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -18957,7 +18959,8 @@ const MANGA_DATABASE = [
     "readableChapters": 125,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "fool-night"
+    "slug": "fool-night",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-129210",
@@ -19047,13 +19050,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.25,
-    "totalChapters": 228,
+    "totalChapters": 231,
     "releaseDay": "Tue",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "2K",
-      "dropTime": "Live"
+      "number": 231,
+      "title": "Chapter 231",
+      "dropTime": "Synced 2026-10-25"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -19070,7 +19072,8 @@ const MANGA_DATABASE = [
     "readableChapters": 231,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "byeorisamsyap"
+    "slug": "byeorisamsyap",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-30009",
@@ -19325,10 +19328,11 @@ const MANGA_DATABASE = [
     "synopsis": "A side story of Dungeon ni Deai o Motomeru no wa Machigatte Iru Darou ka. It covers the story of the strongest 1st class adventurer \"Sword Princess\" Ais Wallenstein and her desire to reach even greater heights with her friends in the Loki Familia.",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 17,
+    "readableChapters": 18,
     "externalChapters": 292,
     "firstReadableCh": "1",
-    "slug": "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-on-the-side-sword-oratoria"
+    "slug": "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-on-the-side-sword-oratoria",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-108946",
@@ -19672,13 +19676,12 @@ const MANGA_DATABASE = [
       "Comedy"
     ],
     "rating": 4.25,
-    "totalChapters": 1244,
+    "totalChapters": 1248,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "1K",
-      "dropTime": "Live"
+      "number": 1248,
+      "title": "Chapter 1248: Surge of Power",
+      "dropTime": "Synced 2026-12-05"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -19692,10 +19695,11 @@ const MANGA_DATABASE = [
     "synopsis": "The sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.  (Source: Anime News Network)  Note: The manga started being published by Nagano in their own Twitter since January, 2020. The manga got licensed by the publishing editorial Kodansha on February, 2021.",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 1247,
+    "readableChapters": 1000,
     "externalChapters": 0,
-    "firstReadableCh": "1",
-    "slug": "chiikawa-nanka-chiisakute-kawaii-yatsu"
+    "firstReadableCh": "249",
+    "slug": "chiikawa-nanka-chiisakute-kawaii-yatsu",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-140951",
@@ -20084,13 +20088,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 3,
     "releaseDay": "Tue",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "13K",
-      "dropTime": "Live"
+      "number": 3,
+      "title": "Chapter 3",
+      "dropTime": "Synced 2026-12-15"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -20107,7 +20110,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "the-witch-and-the-beast"
+    "slug": "the-witch-and-the-beast",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-105332",
@@ -20236,13 +20240,12 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 170,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "50K",
-      "dropTime": "Live"
+      "number": 170,
+      "title": "Chapter 170: Zapadnięcie dziewięciu meridianów yin <3>",
+      "dropTime": "Synced 2025-11-28"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -20259,7 +20262,8 @@ const MANGA_DATABASE = [
     "readableChapters": 151,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "nano-machine"
+    "slug": "nano-machine",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-141756",
@@ -21153,13 +21157,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 9,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "25K",
-      "dropTime": "Live"
+      "number": 9,
+      "title": "Chapter 9: WAIFU KOBRAJA ZAMYKA MAŁEGO BRATA W JASKINI BY STAŁ SIĘ TAKI JAK ON, EWENTUALNIE COŚ GO ZEZRE. MAŁA STRATA DLA ŚWIATA. PHI.",
+      "dropTime": "Synced 2025-10-26"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -21176,7 +21179,8 @@ const MANGA_DATABASE = [
     "readableChapters": 9,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "log-in-murim"
+    "slug": "log-in-murim",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-143703",
@@ -22715,13 +22719,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 15,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "4K",
-      "dropTime": "Live"
+      "number": 15,
+      "title": "Chapter 15.5: Surat dari kakek",
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -22738,7 +22741,8 @@ const MANGA_DATABASE = [
     "readableChapters": 17,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "like-the-beast"
+    "slug": "like-the-beast",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-56144",
@@ -24372,13 +24376,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4,
-    "totalChapters": 12,
+    "totalChapters": 16,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "28K",
-      "dropTime": "Live"
+      "number": 16,
+      "title": "Chapter 16",
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -24395,7 +24398,8 @@ const MANGA_DATABASE = [
     "readableChapters": 16,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "return-of-the-mad-demon"
+    "slug": "return-of-the-mad-demon",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-142894",
@@ -24519,13 +24523,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 126,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "22K",
-      "dropTime": "Live"
+      "number": 126,
+      "title": "Chapter 126",
+      "dropTime": "Synced 2025-11-09"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -24542,7 +24545,8 @@ const MANGA_DATABASE = [
     "readableChapters": 39,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "dungeon-odyssey"
+    "slug": "dungeon-odyssey",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-181531",
@@ -24922,13 +24926,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 104,
     "releaseDay": "Fri",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "11K",
-      "dropTime": "Live"
+      "number": 104,
+      "title": "Chapter 104.2: Um Pequeno Casamento Fadado Ao Fracasso 13",
+      "dropTime": "Synced 2026-09-02"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -24944,7 +24947,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 22,
-    "slug": "the-broken-ring-this-marriage-will-fail-anyway"
+    "slug": "the-broken-ring-this-marriage-will-fail-anyway",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-186963",
@@ -26317,13 +26321,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 141,
+    "totalChapters": 142,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "73K",
-      "dropTime": "Live"
+      "number": 142,
+      "title": "Chapter 142: Battle at Yagira Villa, Part 4",
+      "dropTime": "Synced 2026-12-06"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -26339,7 +26342,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 23,
-    "slug": "kagurabachi"
+    "slug": "kagurabachi",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-180668",
@@ -26388,13 +26392,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 5,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "3K",
-      "dropTime": "Live"
+      "number": 5,
+      "title": "Chapter 5",
+      "dropTime": "Synced 2025-10-10"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -26411,7 +26414,8 @@ const MANGA_DATABASE = [
     "readableChapters": 5,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "miss-pendleton"
+    "slug": "miss-pendleton",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-199496",
@@ -26425,13 +26429,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 43,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "6K",
-      "dropTime": "Live"
+      "number": 43,
+      "title": "Chapter 43",
+      "dropTime": "Synced 2026-12-06"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -26448,7 +26451,8 @@ const MANGA_DATABASE = [
     "readableChapters": 43,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "fog-land"
+    "slug": "fog-land",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-43897",
@@ -26718,13 +26722,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 12,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "8K",
-      "dropTime": "Live"
+      "number": 12,
+      "title": "Chapter 12: Chuva de Arco-Íris Bem-Vinda",
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -26741,7 +26744,8 @@ const MANGA_DATABASE = [
     "readableChapters": 12,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "go-with-the-clouds-north-by-northwest"
+    "slug": "go-with-the-clouds-north-by-northwest",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-99549",
@@ -27641,13 +27645,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 16,
     "releaseDay": "Fri",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "10K",
-      "dropTime": "Live"
+      "number": 16,
+      "title": "Chapter 16: BEN !!!! TY KURWO, PO UJ CI TEN TELEFON JAK NIE ODBIERASZ, NAWET KOBRAJ MA ŁATWIEJ DO MURZYNKA SIĘ DODZWONIĆ !!!!!!!!!!!!",
+      "dropTime": "Synced 2025-07-27"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -27664,7 +27667,8 @@ const MANGA_DATABASE = [
     "readableChapters": 17,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "the-superhuman-era"
+    "slug": "the-superhuman-era",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-133797",
@@ -27713,13 +27717,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 71,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "42K",
-      "dropTime": "Live"
+      "number": 71,
+      "title": "Chapter 71",
+      "dropTime": "Synced 2026-01-06"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -27736,7 +27739,8 @@ const MANGA_DATABASE = [
     "readableChapters": 71,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "doom-breaker"
+    "slug": "doom-breaker",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-143216",
@@ -27785,13 +27789,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 24,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "19K",
-      "dropTime": "Live"
+      "number": 24,
+      "title": "Chapter 24: PALAEG I KOMNATA ZAPOMNIANEJ KUPY !!!!!",
+      "dropTime": "Synced 2026-11-19"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -27808,7 +27811,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "24",
-    "slug": "tyrant-of-the-tower-defense-game"
+    "slug": "tyrant-of-the-tower-defense-game",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-180752",
@@ -27823,13 +27827,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 108,
+    "totalChapters": 110,
     "releaseDay": "Fri",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "31K",
-      "dropTime": "Live"
+      "number": 110,
+      "title": "Chapter 110: Hold Your Head High",
+      "dropTime": "Synced 2026-12-13"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -27845,7 +27848,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 106,
-    "slug": "ichi-the-witch"
+    "slug": "ichi-the-witch",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-183367",
@@ -27858,13 +27862,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 117,
+    "totalChapters": 118,
     "releaseDay": "Tue",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "5K",
-      "dropTime": "Live"
+      "number": 118,
+      "title": "Chapter 118",
+      "dropTime": "Synced 2026-12-16"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -27881,7 +27884,8 @@ const MANGA_DATABASE = [
     "readableChapters": 119,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "the-counts-secret-maid"
+    "slug": "the-counts-secret-maid",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-201773",
@@ -27915,10 +27919,11 @@ const MANGA_DATABASE = [
     "synopsis": "At my high school, everyone fears Haimiya-senpai. With her sharp piercings, striking grey wolf-cut, and that brutally honest Kansai dialect, she has a reputation for being downright terrifying. Yet, for some mysterious reason...this intimidating upperclassman is kind and gentle only to me! The curtain rises upon this heart-fluttering romantic comedy about a terrifying-yet-sweet senpai!  (Source: Manga UP!) Note: Won 3rd place in the Next Manga Award 2026 Web Manga Category.",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 87,
+    "readableChapters": 88,
     "externalChapters": 2,
     "firstReadableCh": "1",
-    "slug": "haimiya-is-scary-cute"
+    "slug": "haimiya-is-scary-cute",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-30020",
@@ -28410,13 +28415,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 31,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "6K",
-      "dropTime": "Live"
+      "number": 31,
+      "title": "Chapter 31",
+      "dropTime": "Synced 2026-09-03"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -28433,7 +28437,8 @@ const MANGA_DATABASE = [
     "readableChapters": 31,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "pink-candy-kiss"
+    "slug": "pink-candy-kiss",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-187994",
@@ -30218,13 +30223,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 59,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "1K",
-      "dropTime": "Live"
+      "number": 59,
+      "title": "Chapter 59",
+      "dropTime": "Synced 2026-11-29"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -30241,7 +30245,8 @@ const MANGA_DATABASE = [
     "readableChapters": 73,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "futarigurashi"
+    "slug": "futarigurashi",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-143031",
@@ -30402,13 +30407,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 28,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "11K",
-      "dropTime": "Live"
+      "number": 28,
+      "title": "Chapter 28: Coração Explodido",
+      "dropTime": "Synced 2026-09-26"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -30425,7 +30429,8 @@ const MANGA_DATABASE = [
     "readableChapters": 11,
     "externalChapters": 0,
     "firstReadableCh": "9",
-    "slug": "fall-in-love-you-false-angels"
+    "slug": "fall-in-love-you-false-angels",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-173934",
@@ -31214,13 +31219,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 35,
+    "totalChapters": 36,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "6K",
-      "dropTime": "Live"
+      "number": 36,
+      "title": "Chapter 36",
+      "dropTime": "Synced 2026-12-11"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -31237,7 +31241,8 @@ const MANGA_DATABASE = [
     "readableChapters": 37,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "the-summer-with-you"
+    "slug": "the-summer-with-you",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-110804",
@@ -32341,13 +32346,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 8,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "3K",
-      "dropTime": "Live"
+      "number": 8,
+      "title": "Chapter 8: 波琉的另外一面",
+      "dropTime": "Synced 2025-10-05"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -32364,7 +32368,8 @@ const MANGA_DATABASE = [
     "readableChapters": 8,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "the-dragons-betrothed"
+    "slug": "the-dragons-betrothed",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-102905",
@@ -33248,13 +33253,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 2,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "3K",
-      "dropTime": "Live"
+      "number": 2,
+      "title": "Chapter 2: Reglas Básicas",
+      "dropTime": "Synced 2026-06-13"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -33271,7 +33275,8 @@ const MANGA_DATABASE = [
     "readableChapters": 2,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "yuri-espoir"
+    "slug": "yuri-espoir",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-113399",
@@ -33322,13 +33327,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 77,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "5K",
-      "dropTime": "Live"
+      "number": 77,
+      "title": "Chapter 77",
+      "dropTime": "Synced 2024-08-28"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -33345,7 +33349,8 @@ const MANGA_DATABASE = [
     "readableChapters": 82,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "jianle-dongxi-de-lang"
+    "slug": "jianle-dongxi-de-lang",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-137431",
@@ -34134,13 +34139,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 77,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "6K",
-      "dropTime": "Live"
+      "number": 77,
+      "title": "Chapter 77",
+      "dropTime": "Synced 2024-08-28"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -34157,7 +34161,8 @@ const MANGA_DATABASE = [
     "readableChapters": 82,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "another-typical-fantasy-romance"
+    "slug": "another-typical-fantasy-romance",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-144484",
@@ -34316,13 +34321,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 3,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "7K",
-      "dropTime": "Live"
+      "number": 3,
+      "title": "Chapter 3",
+      "dropTime": "Synced 2026-12-15"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -34339,7 +34343,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "the-witch-and-the-mercenary"
+    "slug": "the-witch-and-the-mercenary",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-176688",
@@ -34723,13 +34728,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 123,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "6K",
-      "dropTime": "Live"
+      "number": 123,
+      "title": "Chapter 123",
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -34746,7 +34750,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "121",
-    "slug": "the-otherworldly-genius-method-actor"
+    "slug": "the-otherworldly-genius-method-actor",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-30057",
@@ -35723,13 +35728,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 103,
     "releaseDay": "Fri",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "12K",
-      "dropTime": "Live"
+      "number": 103,
+      "title": "Chapter 103",
+      "dropTime": "Synced 2025-08-31"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -35746,7 +35750,8 @@ const MANGA_DATABASE = [
     "readableChapters": 21,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "nebulas-civilization"
+    "slug": "nebulas-civilization",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-187427",
@@ -36091,13 +36096,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 35,
+    "totalChapters": 36,
     "releaseDay": "Fri",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "3K",
-      "dropTime": "Live"
+      "number": 36,
+      "title": "Chapter 36",
+      "dropTime": "Synced 2026-12-11"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -36114,7 +36118,8 @@ const MANGA_DATABASE = [
     "readableChapters": 37,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "reincarnated-as-a-sword"
+    "slug": "reincarnated-as-a-sword",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-104140",
@@ -36567,13 +36572,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 115,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "18K",
-      "dropTime": "Live"
+      "number": 115,
+      "title": "Chapter 115",
+      "dropTime": "Synced 2025-04-06"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -36590,7 +36594,8 @@ const MANGA_DATABASE = [
     "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "112",
-    "slug": "absolute-sword-sense"
+    "slug": "absolute-sword-sense",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-161929",
@@ -36637,13 +36642,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 8,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "2K",
-      "dropTime": "Live"
+      "number": 8,
+      "title": "Chapter 8",
+      "dropTime": "Synced 2025-09-02"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -36660,7 +36664,8 @@ const MANGA_DATABASE = [
     "readableChapters": 8,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "your-ryan"
+    "slug": "your-ryan",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mv-al-211413",
@@ -36934,13 +36939,12 @@ const MANGA_DATABASE = [
       "School Life"
     ],
     "rating": 4.2,
-    "totalChapters": 139,
+    "totalChapters": 172,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 139,
-      "title": "Chapter 139",
-      "views": "180K",
-      "dropTime": "Live"
+      "number": 172,
+      "title": "Chapter 172: Of One Cloth—The Fire Within, Part 2",
+      "dropTime": "Synced 2026-12-03"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -36956,7 +36960,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 13,
-    "slug": "blue-exorcist"
+    "slug": "blue-exorcist",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "cowboy-bebop",
@@ -37082,13 +37087,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.4,
-    "totalChapters": 347,
+    "totalChapters": 349,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 347,
-      "title": "Chapter 347",
-      "views": "800K",
-      "dropTime": "Complete"
+      "number": 349,
+      "title": "Chapter 349: Farewell!!! Beloved Surface",
+      "dropTime": "Synced 2018-03-23"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -37105,7 +37109,8 @@ const MANGA_DATABASE = [
     "readableChapters": 349,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "dragon-quest-the-adventure-of-dai"
+    "slug": "dragon-quest-the-adventure-of-dai",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "heroic-legend-of-arslan",
@@ -37308,13 +37313,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.4,
-    "totalChapters": 60,
+    "totalChapters": 68,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 60,
-      "title": "Chapter 60",
-      "views": "280K",
-      "dropTime": "Live"
+      "number": 68,
+      "title": "Chapter 68.3",
+      "dropTime": "Synced 2025-05-09"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -37331,7 +37335,8 @@ const MANGA_DATABASE = [
     "readableChapters": 80,
     "externalChapters": 1,
     "firstReadableCh": "1",
-    "slug": "the-faraway-paladin"
+    "slug": "the-faraway-paladin",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "record-of-lodoss-war",
@@ -37675,13 +37680,12 @@ const MANGA_DATABASE = [
       "Monsters"
     ],
     "rating": 4.1,
-    "totalChapters": 118,
+    "totalChapters": 129,
     "releaseDay": "Thu",
     "latestChapter": {
-      "number": 118,
-      "title": "Chapter 118",
-      "views": "2.2M",
-      "dropTime": "Live"
+      "number": 129,
+      "title": "Chapter 129: The Disheveled Hero Makes His Return...",
+      "dropTime": "Synced 2026-08-26"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -37697,7 +37701,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 8,
-    "slug": "kaiju-no-8"
+    "slug": "kaiju-no-8",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mashle",
@@ -37860,13 +37865,12 @@ const MANGA_DATABASE = [
       "Adventure"
     ],
     "rating": 4.4,
-    "totalChapters": 112,
+    "totalChapters": 121,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 112,
-      "title": "Chapter 112",
-      "views": "500K",
-      "dropTime": "Complete"
+      "number": 121,
+      "title": "Chapter 121.2: The End of the Beginning",
+      "dropTime": "Synced 2024-11-05"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -37883,7 +37887,8 @@ const MANGA_DATABASE = [
     "readableChapters": 112,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "galaxy-express-999"
+    "slug": "galaxy-express-999",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   },
   {
     "id": "mazinger-z",
@@ -37934,13 +37939,12 @@ const MANGA_DATABASE = [
       "Adventure"
     ],
     "rating": 4.4,
-    "totalChapters": 23,
+    "totalChapters": 71,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 23,
-      "title": "Chapter 23",
-      "views": "700K",
-      "dropTime": "Complete"
+      "number": 71,
+      "title": "Chapter 71.5: Robot Fortress",
+      "dropTime": "Synced 2020-10-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -37957,7 +37961,8 @@ const MANGA_DATABASE = [
     "readableChapters": 5,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "astro-boy"
+    "slug": "astro-boy",
+    "syncedAt": "2026-12-17T04:34:14.008Z"
   }
 ];
 
