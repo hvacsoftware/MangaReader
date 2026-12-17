@@ -393,13 +393,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.5,
-    "totalChapters": 222,
+    "totalChapters": 223,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 222,
-      "title": "Chapter 222",
-      "views": "2.6M",
-      "dropTime": "Synced 2026-12-12"
+      "number": 223,
+      "title": "Chapter 223.9: A Laborer (April Folklore)",
+      "dropTime": "Synced 2026-04-01"
     },
     "isSimulpub": false,
     "isFeatured": true,
@@ -408,7 +407,7 @@ const MANGA_DATABASE = [
     "artist": "Hyeon-Su Kim",
     "synopsis": "When civil engineering student Su-Ho Kim falls asleep reading a fantasy novel, he wakes up as a character in the book! Su-Ho is now in the body of Lloyd Frontera, a lazy noble who loves to drink, and whose family is in a mountain of debt. Using his engineering knowledge, Su-Ho designs inventions to avert the terrible future that lies in wait for him. With the help of a giant hamster, a knight, and the world’s magic, can Su-Ho dig his new family out of debt and build a better future? Note: Includes 12 extra chapters.",
     "trailerUrl": "ODhmGJ42c_w",
-    "syncedAt": "2026-12-12T13:39:38.387Z",
+    "syncedAt": "2026-12-17T04:51:38.982Z",
     "readStatus": "partial",
     "readableChapters": 3,
     "externalChapters": 0,
@@ -849,13 +848,12 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.4,
-    "totalChapters": 2,
+    "totalChapters": 327,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 2,
-      "title": "Chapter 2",
-      "views": "6.3M",
-      "dropTime": "Archive Vault"
+      "number": 327,
+      "title": "Chapter 327: The Man Named Tadoki",
+      "dropTime": "Synced 2018-03-19"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -868,7 +866,8 @@ const MANGA_DATABASE = [
     "readableChapters": 112,
     "externalChapters": 0,
     "firstReadableCh": "216",
-    "slug": "vagabond-saigo-no-manga-ten"
+    "slug": "vagabond-saigo-no-manga-ten",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-30028",
@@ -1619,13 +1618,12 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 4.35,
-    "totalChapters": 539,
+    "totalChapters": 710,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 539,
-      "title": "Chapter 539",
-      "views": "6.4M",
-      "dropTime": "Archive Vault"
+      "number": 710,
+      "title": "Chapter 710: The Interviews",
+      "dropTime": "Synced 2020-11-07"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -1638,7 +1636,8 @@ const MANGA_DATABASE = [
     "readableChapters": 585,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "usogui"
+    "slug": "usogui",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-117620",
@@ -2234,11 +2233,12 @@ const MANGA_DATABASE = [
     "author": "Sugaru Miaki",
     "artist": "Shouichi Taguchi",
     "synopsis": "HOW MUCH IS LIFE TRULY WORTH? Kusunoki used to believe he was destined for great things. Ostracized as a child, he held on to a belief that a good life was waiting for him in the years ahead. Now approaching the age of twenty, he's a completely mediocre college student with no motivation, no dreams, and no money. After learning he can sell his remaining years-and just how little they're worth-he chooses to divest himself of all but his last three months. Has Kusunoki truly destroyed his last cha",
-    "readStatus": "readable",
-    "readableChapters": 11,
+    "readStatus": "partial",
+    "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "three-days-of-happiness"
+    "slug": "three-days-of-happiness",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-187944",
@@ -2437,10 +2437,11 @@ const MANGA_DATABASE = [
     "artist": "Hitoshi Ashinano",
     "synopsis": "Set hundreds of years in the future after an environmental catastrophe, Yokohama Kaidashi Kikou (also known as Yokohama Shopping Log) centers on the simple life of Alpha, an android who runs a small coffee shop in coastal Japan. Alpha stands witness to chronicle the end of humanity’s days with coffee, a slice of watermelon, and the sound of her moon guitar backed by distant seagulls. Quiet and bittersweet, this tale is about the melancholy beauty that can be found even as the end approaches. Note: Includes four extra chapters.",
     "readStatus": "partial",
-    "readableChapters": 4,
+    "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "2",
-    "slug": "yokohama-kaidashi-kikou"
+    "slug": "yokohama-kaidashi-kikou",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-41054",
@@ -2697,13 +2698,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 22,
+    "totalChapters": 129,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 22,
-      "title": "Chapter 22",
-      "views": "8.9M",
-      "dropTime": "Archive Vault"
+      "number": 129,
+      "title": "Chapter 129: “Farewell”",
+      "dropTime": "Synced 2026-02-03"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -2716,7 +2716,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "127",
-    "slug": "bungo-stray-dogs-beast"
+    "slug": "bungo-stray-dogs-beast",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-146656",
@@ -2838,13 +2839,12 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.25,
-    "totalChapters": 59,
+    "totalChapters": 67,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 59,
-      "title": "Chapter 59",
-      "views": "8.3M",
-      "dropTime": "Archive Vault"
+      "number": 67,
+      "title": "Chapter 67",
+      "dropTime": "Synced 2023-11-28"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -2857,7 +2857,8 @@ const MANGA_DATABASE = [
     "readableChapters": 51,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "nausicaa-of-the-valley-of-the-wind"
+    "slug": "nausicaa-of-the-valley-of-the-wind",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-121565",
@@ -2925,10 +2926,11 @@ const MANGA_DATABASE = [
     "synopsis": "Some live in the deep darkness behind your eyelids. Some eat silence. Some thoughtlessly kill. Some simply drive men mad. They are known as mushi—creatures that came into being shortly after life emerged from the primordial ooze. They still exist parallel to our own lives and can only be seen by a select few. As a mushishi, Ginko is one of the few who are aware of their existence, and this young man with a sardonic smile roams from place to place with the knowledge and skill to aid those unwittingly affected by mushi. Note: Won the Excellence Prize for Manga at the 7th Japan Media Arts Festival in 2003 and the Kodansha Manga Award for General Manga in 2006.",
     "trailerUrl": "q2VxLiVmD8A",
     "readStatus": "partial",
-    "readableChapters": 4,
+    "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "2",
-    "slug": "mushishi"
+    "slug": "mushishi",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-30745",
@@ -3227,13 +3229,12 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.25,
-    "totalChapters": 21,
+    "totalChapters": 37,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 21,
-      "title": "Chapter 21",
-      "views": "6.9M",
-      "dropTime": "Archive Vault"
+      "number": 37,
+      "title": "Chapter 37: Akino, the Bathhouse, and a Secret",
+      "dropTime": "Synced 2026-12-05"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -3244,7 +3245,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 43,
-    "slug": "the-horizon"
+    "slug": "the-horizon",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-106929",
@@ -3550,13 +3552,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 144,
+    "totalChapters": 179,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 144,
-      "title": "Chapter 144",
-      "views": "5.7M",
-      "dropTime": "Archive Vault"
+      "number": 179,
+      "title": "Chapter 179: Song Of The Goat",
+      "dropTime": "Synced 2018-07-21"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -3569,7 +3570,8 @@ const MANGA_DATABASE = [
     "readableChapters": 134,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "tokyo-ghoul"
+    "slug": "tokyo-ghoul",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-132144",
@@ -3636,11 +3638,11 @@ const MANGA_DATABASE = [
     "synopsis": "In this new action-comedy, everything about a young man named Saitama screams \"AVERAGE,&rdquo; from his lifeless expression, to his bald head, to his unimpressive physique. However, this average-looking fellow doesn't have your average problem... He's actually a superhero that's looking for tough opponents! The problem is, every time he finds a promising candidate he beats the snot out of them in one punch. Can Saitama finally find an evil villain strong enough to challenge him? Follow Saitama through his hilarious romps as he searches for new bad guys to challenge!",
     "trailerUrl": "-Z0pey2j5To",
     "readStatus": "readable",
-    "readableChapters": 255,
+    "readableChapters": 379,
     "externalChapters": 0,
-    "firstReadableCh": "98",
+    "firstReadableCh": "38.2",
     "slug": "one-punch-man",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-85850",
@@ -3706,12 +3708,13 @@ const MANGA_DATABASE = [
     "artist": "Fujimoto Tatsuki",
     "synopsis": "The name says it all! Denji's life of poverty is changed forever when he merges with his pet chainsaw dog, Pochita! Now he's living in the big city and an official Devil Hunter. But he's got a lot to learn about his new job and chainsaw powers!  (Source: MANGA Plus)  Notes: - Nominated for the 2020 Manga Taisho Award. - Winner of the 2021 Kono Manga ga Sugoi Award. - Winner of the 66th Shogakukan Manga Award in the shounen category. - Winner of the 2021 and 2022 Harvey Award for Best Manga. - Ch",
     "trailerUrl": "q9GpIJKPMGk",
-    "readStatus": "readable",
-    "readableChapters": 97,
-    "externalChapters": 3,
+    "readStatus": "partial",
+    "readableChapters": 6,
+    "externalChapters": 0,
     "firstReadableCh": "1",
     "anilistId": 105778,
-    "slug": "chainsaw-man"
+    "slug": "chainsaw-man",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-6114f59f",
@@ -3798,14 +3801,13 @@ const MANGA_DATABASE = [
       "School Life",
       "Slice of Life"
     ],
-    "rating": 4.92,
-    "totalChapters": 152,
+    "rating": 4.1,
+    "totalChapters": 610,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 125,
-      "title": "Chapter 125",
-      "views": "8.6M",
-      "dropTime": "Archive Vault"
+      "number": 610,
+      "title": "Chapter 610",
+      "dropTime": "Synced 2025-08-11"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -3819,7 +3821,8 @@ const MANGA_DATABASE = [
     "externalChapters": 0,
     "firstReadableCh": "1",
     "anilistId": 72451,
-    "slug": "horimiya"
+    "slug": "horimiya",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-37f5cce0",
@@ -4119,13 +4122,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.85,
-    "totalChapters": 236,
+    "totalChapters": 238,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 236,
-      "title": "Chapter 236",
-      "views": "3.0M",
-      "dropTime": "Archive Vault"
+      "number": 238,
+      "title": "Chapter 238: Bonus 2",
+      "dropTime": "Synced 2025-06-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -4138,7 +4140,8 @@ const MANGA_DATABASE = [
     "readableChapters": 273,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "senpai-ga-uzai-kouhai-no-hanashi"
+    "slug": "senpai-ga-uzai-kouhai-no-hanashi",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-829fc3a7",
@@ -4297,7 +4300,7 @@ const MANGA_DATABASE = [
       "Adventure",
       "Fantasy"
     ],
-    "rating": 4.2,
+    "rating": 4,
     "year": 2018,
     "releaseDay": "Archive",
     "tags": [
@@ -4916,13 +4919,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.75,
-    "totalChapters": 0,
+    "totalChapters": 1,
     "releaseDay": "Archive",
     "latestChapter": {
       "number": 1,
-      "title": "Chapter 1",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "title": "Chapter 1: Lời hứa",
+      "dropTime": "Synced 2026-05-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -4939,7 +4941,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch"
+    "slug": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-143701",
@@ -5182,13 +5185,12 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 4.7,
-    "totalChapters": 0,
+    "totalChapters": 1,
     "releaseDay": "Archive",
     "latestChapter": {
       "number": 1,
-      "title": "Chapter 1",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "title": "Chapter 1: Lời hứa",
+      "dropTime": "Synced 2026-05-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -5205,7 +5207,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch"
+    "slug": "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-92936",
@@ -5220,13 +5223,12 @@ const MANGA_DATABASE = [
       "Mystery"
     ],
     "rating": 4.4,
-    "totalChapters": 0,
+    "totalChapters": 1,
     "releaseDay": "Archive",
     "latestChapter": {
       "number": 1,
-      "title": "Chapter 1",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "title": "Chapter 1: Lời hứa",
+      "dropTime": "Synced 2026-05-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -5243,7 +5245,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "umineko-no-naku-koro-ni-chiru-episode-5-end-of-the-golden-witch"
+    "slug": "umineko-no-naku-koro-ni-chiru-episode-5-end-of-the-golden-witch",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-44893",
@@ -5483,13 +5486,12 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.35,
-    "totalChapters": 183,
+    "totalChapters": 218,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 183,
-      "title": "Chapter 183",
-      "views": "5K",
-      "dropTime": "Archive Vault"
+      "number": 218,
+      "title": "Chapter 218: The Judgment To Be Passed Down",
+      "dropTime": "Synced 2026-11-14"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -5506,7 +5508,8 @@ const MANGA_DATABASE = [
     "readableChapters": 16,
     "externalChapters": 288,
     "firstReadableCh": "203",
-    "slug": "a-certain-magical-index-nt"
+    "slug": "a-certain-magical-index-nt",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-145163",
@@ -5521,13 +5524,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.35,
-    "totalChapters": 5,
+    "totalChapters": 15,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 5,
-      "title": "Chapter 5",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 15,
+      "title": "Chapter 15.5",
+      "dropTime": "Synced 2025-01-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -5544,7 +5546,8 @@ const MANGA_DATABASE = [
     "readableChapters": 19,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "rascal-does-not-dream-of-a-dreaming-girl"
+    "slug": "rascal-does-not-dream-of-a-dreaming-girl",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-143722",
@@ -5712,13 +5715,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.3,
-    "totalChapters": 51,
+    "totalChapters": 124,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 51,
-      "title": "Chapter 51",
-      "views": "3K",
-      "dropTime": "Archive Vault"
+      "number": 124,
+      "title": "Chapter 124",
+      "dropTime": "Synced 2026-11-16"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -5735,7 +5737,8 @@ const MANGA_DATABASE = [
     "readableChapters": 17,
     "externalChapters": 0,
     "firstReadableCh": "109",
-    "slug": "mushoku-tensei-redundant-reincarnation"
+    "slug": "mushoku-tensei-redundant-reincarnation",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-105388",
@@ -5748,13 +5751,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.3,
-    "totalChapters": 9,
+    "totalChapters": 45,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 9,
-      "title": "Chapter 9",
-      "views": "6K",
-      "dropTime": "Archive Vault"
+      "number": 45,
+      "title": "Chapter 45.5: Volume 8 Extras",
+      "dropTime": "Synced 2019-11-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -5771,7 +5773,8 @@ const MANGA_DATABASE = [
     "readableChapters": 60,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "bloom-into-you-regarding-saeki-sayaka"
+    "slug": "bloom-into-you-regarding-saeki-sayaka",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-143842",
@@ -5823,13 +5826,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.3,
-    "totalChapters": 6,
+    "totalChapters": 18,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "3K",
-      "dropTime": "Archive Vault"
+      "number": 18,
+      "title": "Chapter 18: code 18",
+      "dropTime": "Synced 2026-08-26"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -5846,7 +5848,8 @@ const MANGA_DATABASE = [
     "readableChapters": 10,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "bungo-stray-dogs-storm-bringer"
+    "slug": "bungo-stray-dogs-storm-bringer",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-114920",
@@ -5937,13 +5940,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 6,
+    "totalChapters": 29,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "12K",
-      "dropTime": "Archive Vault"
+      "number": 29,
+      "title": "Chapter 29: Everyday Life",
+      "dropTime": "Synced 2019-09-21"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -5960,7 +5962,8 @@ const MANGA_DATABASE = [
     "readableChapters": 29,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "rascal-does-not-dream-of-bunny-girl-senpai"
+    "slug": "rascal-does-not-dream-of-bunny-girl-senpai",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-123117",
@@ -5975,13 +5978,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 6,
+    "totalChapters": 129,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "2K",
-      "dropTime": "Archive Vault"
+      "number": 129,
+      "title": "Chapter 129: “Farewell”",
+      "dropTime": "Synced 2026-02-03"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -5998,7 +6000,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "127",
-    "slug": "bungo-stray-dogs-osamu-dazai-and-the-dark-era"
+    "slug": "bungo-stray-dogs-osamu-dazai-and-the-dark-era",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-87383",
@@ -6198,13 +6201,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.4,
-    "totalChapters": 18,
+    "totalChapters": 33,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 18,
-      "title": "Chapter 18",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 33,
+      "title": "Chapter 33.7: Gossiping by the Well - ToBooks Exclusive",
+      "dropTime": "Synced 2023-06-21"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -6221,7 +6223,8 @@ const MANGA_DATABASE = [
     "readableChapters": 44,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "ascendance-of-a-bookworm-royal-academy-stories-first-year"
+    "slug": "ascendance-of-a-bookworm-royal-academy-stories-first-year",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-143749",
@@ -6386,13 +6389,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 6,
+    "totalChapters": 12,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 12,
+      "title": "Chapter 12.5",
+      "dropTime": "Synced 2025-01-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -6409,7 +6411,8 @@ const MANGA_DATABASE = [
     "readableChapters": 15,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "rascal-does-not-dream-of-a-sister-home-alone"
+    "slug": "rascal-does-not-dream-of-a-sister-home-alone",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-74227",
@@ -6576,13 +6579,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 8,
+    "totalChapters": 69,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 8,
-      "title": "Chapter 8",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 69,
+      "title": "Chapter 69: As Intrigas de Haruhi Suzumiya I",
+      "dropTime": "Synced 2025-05-10"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -6599,7 +6601,8 @@ const MANGA_DATABASE = [
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
-    "slug": "the-disappearance-of-haruhi-suzumiya"
+    "slug": "the-disappearance-of-haruhi-suzumiya",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-169725",
@@ -6613,13 +6616,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.55,
-    "totalChapters": 6,
+    "totalChapters": 59,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 59,
+      "title": "Chapter 59: Cherry Blossoms for the Two of Us 1",
+      "dropTime": "Synced 2026-11-08"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -6636,7 +6638,8 @@ const MANGA_DATABASE = [
     "readableChapters": 80,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "adachi-and-shimamura-999"
+    "slug": "adachi-and-shimamura-999",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-86099",
@@ -6862,10 +6865,11 @@ const MANGA_DATABASE = [
     "synopsis": "Welcome to Neo-Tokyo, built on the ashes of a Tokyo annihilated by a blast of unknown origin that triggered World War III. The lives of two streetwise teenage friends, Tetsuo and Kaneda, change forever when paranormal abilities begin to waken in Tetsuo, making him a target for a shadowy agency that will stop at nothing to prevent another catastrophe like the one that leveled Tokyo. At the core of the agency's motivation is a raw, all-consuming fear of an unthinkable, monstrous power known only a",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 59,
+    "readableChapters": 60,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "akira"
+    "slug": "akira",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-94490",
@@ -7108,13 +7112,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.2,
-    "totalChapters": 141,
+    "totalChapters": 142,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 127,
-      "title": "Chapter 127",
-      "views": "18K",
-      "dropTime": "Archive Vault"
+      "number": 142,
+      "title": "Chapter 142: May the blessing of Eris be upon this paladin! 1",
+      "dropTime": "Synced 2026-12-03"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -7131,7 +7134,8 @@ const MANGA_DATABASE = [
     "readableChapters": 83,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "konosuba-gods-blessing-on-this-wonderful-world"
+    "slug": "konosuba-gods-blessing-on-this-wonderful-world",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-86355",
@@ -7295,13 +7299,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 80,
+    "totalChapters": 82,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 80,
-      "title": "Chapter 80",
-      "views": "14K",
-      "dropTime": "Archive Vault"
+      "number": 82,
+      "title": "Chapter 82: Hide and Seek",
+      "dropTime": "Synced 2026-12-15"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -7318,7 +7321,8 @@ const MANGA_DATABASE = [
     "readableChapters": 29,
     "externalChapters": 0,
     "firstReadableCh": "54",
-    "slug": "blue-giant"
+    "slug": "blue-giant",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-97298",
@@ -7478,13 +7482,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.2,
-    "totalChapters": 7,
+    "totalChapters": 22,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 7,
-      "title": "Chapter 7",
-      "views": "6K",
-      "dropTime": "Archive Vault"
+      "number": 22,
+      "title": "Chapter 22.4",
+      "dropTime": "Synced 2026-09-06"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -7500,7 +7503,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 61,
-    "slug": "a-home-far-away"
+    "slug": "a-home-far-away",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-134191",
@@ -7533,12 +7537,12 @@ const MANGA_DATABASE = [
     "artist": "sunkki",
     "synopsis": "Mi-Ae is just a normal middle school girl trying to survive school. She likes reading comics, the pop group “The Fire Boys”, and karaoke. One day, a boy she used to know transfers to her school and begins to stir up trouble. No matter what she does, it seems he just doesn’t appreciate her efforts to get to know him. What’s up with that?  (Source: WEBTOONS)",
     "language": "ko",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 6,
     "externalChapters": 0,
     "firstReadableCh": "3",
     "slug": "after-school-lessons-for-unripe-apples",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-159441",
@@ -7570,12 +7574,12 @@ const MANGA_DATABASE = [
     "artist": "Wasakbasak",
     "synopsis": "1-Star heroes are just fodder for learning a boss' attack patterns. That was Seojin Han's philosophy when playing the notoriously difficult game Pick Me Up. But after being transported into the game as one of those 1-star heroes, he's got no choice but to rise in rank and defeat the player controlling him and his party. Can a gacha game character hope to defeat a player akin to being his god? (Source: Tapas)",
     "language": "ko",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "232",
     "slug": "pick-me-up",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-30042",
@@ -7743,13 +7747,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.45,
-    "totalChapters": 0,
+    "totalChapters": 1,
     "releaseDay": "Archive",
     "latestChapter": {
       "number": 1,
-      "title": "Chapter 1",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "title": "Chapter 1: Lời hứa",
+      "dropTime": "Synced 2026-05-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -7766,7 +7769,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "umineko-no-naku-koro-ni-chiru-episode-6-dawn-of-the-golden-witch"
+    "slug": "umineko-no-naku-koro-ni-chiru-episode-6-dawn-of-the-golden-witch",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-171729",
@@ -8037,13 +8041,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 11,
+    "totalChapters": 58,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 11,
-      "title": "Chapter 11",
-      "views": "6K",
-      "dropTime": "Archive Vault"
+      "number": 58,
+      "title": "Chapter 58.3",
+      "dropTime": "Synced 2026-12-14"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -8060,7 +8063,8 @@ const MANGA_DATABASE = [
     "readableChapters": 83,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "blanc"
+    "slug": "blanc",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-113533",
@@ -8149,13 +8153,12 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.2,
-    "totalChapters": 134,
+    "totalChapters": 520,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 134,
-      "title": "Chapter 134",
-      "views": "10K",
-      "dropTime": "Archive Vault"
+      "number": 520,
+      "title": "Chapter 520: Ancient Egypt Raider - You Can't Forget Her",
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -8172,7 +8175,8 @@ const MANGA_DATABASE = [
     "readableChapters": 521,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "phoenix"
+    "slug": "phoenix",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-33649",
@@ -9002,13 +9006,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.15,
-    "totalChapters": 131,
+    "totalChapters": 161,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 131,
-      "title": "Chapter 131",
-      "views": "14K",
-      "dropTime": "Archive Vault"
+      "number": 161,
+      "title": "Chapter 161",
+      "dropTime": "Synced 2026-06-15"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -9025,7 +9028,8 @@ const MANGA_DATABASE = [
     "readableChapters": 65,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "lost-in-the-cloud"
+    "slug": "lost-in-the-cloud",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-136807",
@@ -9075,13 +9079,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.15,
-    "totalChapters": 7,
+    "totalChapters": 58,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 7,
-      "title": "Chapter 7",
-      "views": "2K",
-      "dropTime": "Archive Vault"
+      "number": 58,
+      "title": "Chapter 58: All of This World is a Cat's Dream (by Hakamada Mera)",
+      "dropTime": "Synced 2022-08-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -9098,7 +9101,8 @@ const MANGA_DATABASE = [
     "readableChapters": 14,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "wait-for-me-yesterday-in-spring"
+    "slug": "wait-for-me-yesterday-in-spring",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-143764",
@@ -9225,13 +9229,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.15,
-    "totalChapters": 9,
+    "totalChapters": 69,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 9,
-      "title": "Chapter 9",
-      "views": "10K",
-      "dropTime": "Archive Vault"
+      "number": 69,
+      "title": "Chapter 69: As Intrigas de Haruhi Suzumiya I",
+      "dropTime": "Synced 2025-05-10"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -9248,7 +9251,8 @@ const MANGA_DATABASE = [
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
-    "slug": "the-melancholy-of-haruhi-suzumiya"
+    "slug": "the-melancholy-of-haruhi-suzumiya",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-35249",
@@ -9282,11 +9286,12 @@ const MANGA_DATABASE = [
     "artist": "Tatsuhiko Takimoto",
     "synopsis": "Tatsuhiro Satou, a university dropout entering his fourth year of unemployment. He leads a reclusive life as a hikikomori, ultimately coming to the bizarre conclusion that this happened due to some sort of conspiracy. One day just when his life seems entirely unchanging, he meets Misaki Nakahara, a mysterious girl who claims to be able to cure Tatsuhiro of his hikikomori ways. She presents him with a contract basically outlining that once a day they would meet in the evening in a local park wher",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 6,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "welcome-to-the-nhk"
+    "slug": "welcome-to-the-nhk",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-48200",
@@ -9301,13 +9306,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.15,
-    "totalChapters": 16,
+    "totalChapters": 36,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 16,
-      "title": "Chapter 16",
-      "views": "10K",
-      "dropTime": "Archive Vault"
+      "number": 36,
+      "title": "Chapter 36.3",
+      "dropTime": "Synced 2026-11-11"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -9324,7 +9328,8 @@ const MANGA_DATABASE = [
     "readableChapters": 68,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "classmates"
+    "slug": "classmates",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-104677",
@@ -9375,13 +9380,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.15,
-    "totalChapters": 2,
+    "totalChapters": 16,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 2,
-      "title": "Chapter 2",
-      "views": "2K",
-      "dropTime": "Archive Vault"
+      "number": 16,
+      "title": "Chapter 16: The Silent Firefly Burns itself out ",
+      "dropTime": "Synced 2026-08-06"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -9398,7 +9402,8 @@ const MANGA_DATABASE = [
     "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "13",
-    "slug": "bungo-stray-dogs-the-untold-origins-of-the-detective-agency"
+    "slug": "bungo-stray-dogs-the-untold-origins-of-the-detective-agency",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-135276",
@@ -9566,13 +9571,12 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 4.15,
-    "totalChapters": 94,
+    "totalChapters": 197,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 94,
-      "title": "Chapter 94",
-      "views": "78K",
-      "dropTime": "Archive Vault"
+      "number": 197,
+      "title": "Chapter 197: Finale",
+      "dropTime": "Synced 2026-01-25"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -9589,7 +9593,8 @@ const MANGA_DATABASE = [
     "readableChapters": 44,
     "externalChapters": 7,
     "firstReadableCh": "1",
-    "slug": "bastard"
+    "slug": "bastard",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-98544",
@@ -9676,13 +9681,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.15,
-    "totalChapters": 10,
+    "totalChapters": 200,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 10,
-      "title": "Chapter 10",
-      "views": "23K",
-      "dropTime": "Archive Vault"
+      "number": 200,
+      "title": "Chapter 200",
+      "dropTime": "Synced 2025-09-10"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -9699,7 +9703,8 @@ const MANGA_DATABASE = [
     "readableChapters": 195,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "i-want-to-eat-your-pancreas"
+    "slug": "i-want-to-eat-your-pancreas",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-111189",
@@ -9823,13 +9828,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 41,
+    "totalChapters": 152,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 41,
-      "title": "Chapter 41",
-      "views": "15K",
-      "dropTime": "Archive Vault"
+      "number": 152,
+      "title": "Chapter 152.1: Break Notice",
+      "dropTime": "Synced 2026-11-23"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -9845,7 +9849,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 168,
-    "slug": "my-love-mix-up"
+    "slug": "my-love-mix-up",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-129574",
@@ -10042,13 +10047,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 6,
+    "totalChapters": 14,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "7K",
-      "dropTime": "Archive Vault"
+      "number": 14,
+      "title": "Chapter 14: Oneshotting",
+      "dropTime": "Synced 2025-04-27"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -10065,7 +10069,8 @@ const MANGA_DATABASE = [
     "readableChapters": 9,
     "externalChapters": 0,
     "firstReadableCh": "6",
-    "slug": "touch-within-the-abyss"
+    "slug": "touch-within-the-abyss",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-30030",
@@ -10264,13 +10269,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 30,
+    "totalChapters": 66,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 30,
-      "title": "Chapter 30",
-      "views": "8K",
-      "dropTime": "Archive Vault"
+      "number": 66,
+      "title": "Chapter 66: The Gathering",
+      "dropTime": "Synced 2026-11-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -10287,7 +10291,8 @@ const MANGA_DATABASE = [
     "readableChapters": 31,
     "externalChapters": 0,
     "firstReadableCh": "5.5",
-    "slug": "im-in-love-with-the-villainess"
+    "slug": "im-in-love-with-the-villainess",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-175916",
@@ -10395,11 +10400,11 @@ const MANGA_DATABASE = [
     "synopsis": "Precocious high school student Jimmy Kudo uses his keen powers of observation and astute intuition to solve mysteries that have left law enforcement officials baffled. Hot on the trail of a suspect, Jimmy is accosted from behind and fed a strange chemical which physically transforms him into a grade schooler! Taking on the pseudonym Conan Edogawa, he attempts to track down the people who did this to him. But until he finds a cure for his bizarre condition, Jimmy continues to help the police solv",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 616,
+    "readableChapters": 1110,
     "externalChapters": 0,
-    "firstReadableCh": "552",
+    "firstReadableCh": "58",
     "slug": "detective-conan",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-33573",
@@ -10666,13 +10671,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.15,
-    "totalChapters": 5,
+    "totalChapters": 11,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 5,
-      "title": "Chapter 5",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 11,
+      "title": "Chapter 11.2: A Night of Rain Washes it all Away 3",
+      "dropTime": "Synced 2022-05-19"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -10689,7 +10693,8 @@ const MANGA_DATABASE = [
     "readableChapters": 23,
     "externalChapters": 0,
     "firstReadableCh": "0.1",
-    "slug": "rascal-does-not-dream-of-logical-witch"
+    "slug": "rascal-does-not-dream-of-logical-witch",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-148305",
@@ -10702,13 +10707,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 36,
+    "totalChapters": 66,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 36,
-      "title": "Chapter 36",
-      "views": "11K",
-      "dropTime": "Archive Vault"
+      "number": 66,
+      "title": "Chapter 66: The Gathering",
+      "dropTime": "Synced 2026-11-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -10725,7 +10729,8 @@ const MANGA_DATABASE = [
     "readableChapters": 31,
     "externalChapters": 0,
     "firstReadableCh": "5.5",
-    "slug": "within-the-villainess"
+    "slug": "within-the-villainess",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-169272",
@@ -10854,13 +10859,12 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.15,
-    "totalChapters": 132,
+    "totalChapters": 218,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 132,
-      "title": "Chapter 132",
-      "views": "11K",
-      "dropTime": "Archive Vault"
+      "number": 218,
+      "title": "Chapter 218: The Judgment To Be Passed Down",
+      "dropTime": "Synced 2026-11-14"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -10877,7 +10881,8 @@ const MANGA_DATABASE = [
     "readableChapters": 16,
     "externalChapters": 288,
     "firstReadableCh": "203",
-    "slug": "a-certain-magical-index"
+    "slug": "a-certain-magical-index",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-46144",
@@ -11183,13 +11188,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 324,
+    "totalChapters": 744,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 324,
-      "title": "Chapter 324",
-      "views": "14K",
-      "dropTime": "Archive Vault"
+      "number": 744,
+      "title": "Chapter 744: Gash Cafe Bonus Segment: Suzume & Big Boing",
+      "dropTime": "Synced 2022-12-15"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -11206,7 +11210,8 @@ const MANGA_DATABASE = [
     "readableChapters": 356,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "zatch-bell"
+    "slug": "zatch-bell",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-33575",
@@ -11221,13 +11226,12 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.15,
-    "totalChapters": 90,
+    "totalChapters": 103,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 90,
-      "title": "Chapter 90",
-      "views": "12K",
-      "dropTime": "Archive Vault"
+      "number": 103,
+      "title": "Chapter 103.1: Holiday for a Prince",
+      "dropTime": "Synced 2024-09-09"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -11243,7 +11247,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 7,
-    "slug": "the-legend-of-the-strongest-kurosawa"
+    "slug": "the-legend-of-the-strongest-kurosawa",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-40443",
@@ -11368,13 +11373,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 32,
+    "totalChapters": 686,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 32,
-      "title": "Chapter 32",
-      "views": "3K",
-      "dropTime": "Archive Vault"
+      "number": 686,
+      "title": "Chapter 686: Death & Strawberry",
+      "dropTime": "Synced 2026-08-26"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -11390,7 +11394,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 5,
-    "slug": "bleach-cant-fear-your-own-world"
+    "slug": "bleach-cant-fear-your-own-world",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-143003",
@@ -11751,12 +11756,12 @@ const MANGA_DATABASE = [
     "artist": "Jin-Hwan Park",
     "synopsis": "The past has changed, but like a fiery comet, he still comes. Mugi Hwa, the one without equal, slashed through Murim's skies with his sword, toppling every lord who dared to face him–even Cheonma, Mugeuk Geom’s father. But Mugeuk didn’t accept defeat. Instead, he turned to the forbidden: a time-bending ritual that hurled him into his own past. Now, retracing his steps, he races against the clock until Mugi emerges once again. But this time, it's not just about power, but mending old wounds and f",
     "language": "ko",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "130",
     "slug": "absolute-regression",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-30010",
@@ -12138,13 +12143,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.1,
-    "totalChapters": 8,
+    "totalChapters": 129,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 8,
-      "title": "Chapter 8",
-      "views": "4K",
-      "dropTime": "Archive Vault"
+      "number": 129,
+      "title": "Chapter 129: “Farewell”",
+      "dropTime": "Synced 2026-02-03"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -12161,7 +12165,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "127",
-    "slug": "bungo-stray-dogs-osamu-dazais-entrance-exam"
+    "slug": "bungo-stray-dogs-osamu-dazais-entrance-exam",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-100355",
@@ -12290,13 +12295,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 115,
+    "totalChapters": 220,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 115,
-      "title": "Chapter 115",
-      "views": "22K",
-      "dropTime": "Archive Vault"
+      "number": 220,
+      "title": "Chapter 220.5: Afterwords",
+      "dropTime": "Synced 2025-08-20"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -12313,7 +12317,8 @@ const MANGA_DATABASE = [
     "readableChapters": 9,
     "externalChapters": 0,
     "firstReadableCh": "1.1",
-    "slug": "leviathan"
+    "slug": "leviathan",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-124139",
@@ -12638,12 +12643,12 @@ const MANGA_DATABASE = [
     "artist": "ORKA",
     "synopsis": "The marchioness Shuri Von Neuschwanstein is no stranger to hardship: her husband dies when she’s still a teenager, leaving her to manage his lands and raise his semi-grown children herself. Her stepchildren never warm up to her, and other nobles disparage her behind her back. Years later, however, it seems her efforts have finally paid off: her eldest stepson is to be married and take over the estate, freeing her of many responsibilities. But shortly after learning the cruel truth that she’s not",
     "language": "ko",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 2,
     "externalChapters": 7,
     "firstReadableCh": "73",
     "slug": "a-stepmothers-marchen",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-163002",
@@ -12787,10 +12792,11 @@ const MANGA_DATABASE = [
     "synopsis": "Wimpy Sena Kobayakawa has been running away from bullies all his life. But when the football gear comes on, things change&mdash;Sena's speed and uncanny ability to elude big bullies just might give him what it takes to become a great high school football hero! Enjoy all the bone-crushing action and slapstick comedy that this heartwarming coming-of-age story has to offer.  (Source: VIZ Media)",
     "language": "ja",
     "readStatus": "partial",
-    "readableChapters": 2,
+    "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "eyeshield-21"
+    "slug": "eyeshield-21",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-30443",
@@ -12897,11 +12903,12 @@ const MANGA_DATABASE = [
     "artist": "Kouji Mori",
     "synopsis": "Yuu is a high school kid who doesn't really fit anywhere. To find a place he can belong, be accepted, he will do anything. However one thing leads to another and he is forced to fight to keep his place, his holyland.",
     "language": "ja",
-    "readStatus": "partial",
-    "readableChapters": 1,
+    "readStatus": "readable",
+    "readableChapters": 182,
     "externalChapters": 0,
-    "firstReadableCh": "138",
-    "slug": "holyland"
+    "firstReadableCh": "1",
+    "slug": "holyland",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-100676",
@@ -13023,13 +13030,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 7,
+    "totalChapters": 12,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 7,
-      "title": "Chapter 7",
-      "views": "4K",
-      "dropTime": "Archive Vault"
+      "number": 12,
+      "title": "Chapter 12.1: Author's Commentaries and Faity Tale Summaries",
+      "dropTime": "Synced 2018-03-26"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -13046,7 +13052,8 @@ const MANGA_DATABASE = [
     "readableChapters": 13,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "snow-fairy"
+    "slug": "snow-fairy",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-143762",
@@ -13511,13 +13518,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.3,
-    "totalChapters": 8,
+    "totalChapters": 69,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 8,
-      "title": "Chapter 8",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 69,
+      "title": "Chapter 69: As Intrigas de Haruhi Suzumiya I",
+      "dropTime": "Synced 2025-05-10"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -13534,7 +13540,8 @@ const MANGA_DATABASE = [
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
-    "slug": "the-surprise-of-haruhi-suzumiya"
+    "slug": "the-surprise-of-haruhi-suzumiya",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-172619",
@@ -13806,13 +13813,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.1,
-    "totalChapters": 44,
+    "totalChapters": 46,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 44,
-      "title": "Chapter 44",
-      "views": "12K",
-      "dropTime": "Archive Vault"
+      "number": 46,
+      "title": "Chapter 46.2: Acting Like Oneself",
+      "dropTime": "Synced 2026-11-27"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -13829,7 +13835,8 @@ const MANGA_DATABASE = [
     "readableChapters": 79,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "my-girl"
+    "slug": "my-girl",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-37519",
@@ -13954,13 +13961,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.1,
-    "totalChapters": 19,
+    "totalChapters": 31,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 19,
-      "title": "Chapter 19",
-      "views": "6K",
-      "dropTime": "Archive Vault"
+      "number": 31,
+      "title": "Chapter 31",
+      "dropTime": "Synced 2024-10-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -13977,7 +13983,8 @@ const MANGA_DATABASE = [
     "readableChapters": 31,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "i-hear-the-sunspot-limit"
+    "slug": "i-hear-the-sunspot-limit",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-116353",
@@ -14099,13 +14106,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.1,
-    "totalChapters": 6,
+    "totalChapters": 12,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "2K",
-      "dropTime": "Archive Vault"
+      "number": 12,
+      "title": "Chapter 12",
+      "dropTime": "Synced 2021-01-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -14122,7 +14128,8 @@ const MANGA_DATABASE = [
     "readableChapters": 12,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "rascal-does-not-dream-of-petite-devil-kohai"
+    "slug": "rascal-does-not-dream-of-petite-devil-kohai",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-155713",
@@ -15175,13 +15182,12 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.05,
-    "totalChapters": 86,
+    "totalChapters": 87,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 86,
-      "title": "Chapter 86",
-      "views": "6K",
-      "dropTime": "Archive Vault"
+      "number": 87,
+      "title": "Chapter 87: Extra: Hagio Moto's Comments in the Illustration Book",
+      "dropTime": "Synced 2024-08-21"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -15198,7 +15204,8 @@ const MANGA_DATABASE = [
     "readableChapters": 87,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "zankoku-na-kami-ga-shihai-suru"
+    "slug": "zankoku-na-kami-ga-shihai-suru",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-44790",
@@ -15366,13 +15373,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 3,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "2K",
-      "dropTime": "Archive Vault"
+      "number": 3,
+      "title": "Chapter 3: Altın Cadı",
+      "dropTime": "Synced 2025-11-26"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -15389,7 +15395,8 @@ const MANGA_DATABASE = [
     "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "umineko-no-naku-koro-ni-episode-1-legend-of-the-golden-witch"
+    "slug": "umineko-no-naku-koro-ni-episode-1-legend-of-the-golden-witch",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-103270",
@@ -15810,13 +15817,12 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 4.05,
-    "totalChapters": 314,
+    "totalChapters": 319,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 314,
-      "title": "Chapter 314",
-      "views": "11K",
-      "dropTime": "Archive Vault"
+      "number": 319,
+      "title": "Chapter 319: Farewell",
+      "dropTime": "Synced 2025-10-31"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -15833,7 +15839,8 @@ const MANGA_DATABASE = [
     "readableChapters": 321,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "hanma-baki"
+    "slug": "hanma-baki",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-38967",
@@ -16000,13 +16007,12 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.05,
-    "totalChapters": 130,
+    "totalChapters": 240,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 130,
-      "title": "Chapter 130",
-      "views": "43K",
-      "dropTime": "Archive Vault"
+      "number": 240,
+      "title": "Chapter 240.3: The Wisdom Of A House Husband",
+      "dropTime": "Synced 2026-10-31"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -16023,7 +16029,8 @@ const MANGA_DATABASE = [
     "readableChapters": 265,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "tomodachi-game"
+    "slug": "tomodachi-game",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-97100",
@@ -16189,13 +16196,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 101,
+    "totalChapters": 102,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 101,
-      "title": "Chapter 101",
-      "views": "14K",
-      "dropTime": "Archive Vault"
+      "number": 102,
+      "title": "Chapter 102",
+      "dropTime": "Synced 2025-06-14"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -16212,7 +16218,8 @@ const MANGA_DATABASE = [
     "readableChapters": 103,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "surviving-romance"
+    "slug": "surviving-romance",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-133795",
@@ -16864,13 +16871,12 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 4.05,
-    "totalChapters": 1,
+    "totalChapters": 6,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "15K",
-      "dropTime": "Archive Vault"
+      "number": 6,
+      "title": "Chapter 6: Is this moment supposed to be a plot twist in my ordinary life?",
+      "dropTime": "Synced 2026-10-04"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -16887,7 +16893,8 @@ const MANGA_DATABASE = [
     "readableChapters": 6,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "koe-no-katachi"
+    "slug": "koe-no-katachi",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-87197",
@@ -16901,13 +16908,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 58,
+    "totalChapters": 63,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 58,
-      "title": "Chapter 58",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 63,
+      "title": "Chapter 63",
+      "dropTime": "Synced 2026-11-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -16924,7 +16930,8 @@ const MANGA_DATABASE = [
     "readableChapters": 47,
     "externalChapters": 0,
     "firstReadableCh": "14",
-    "slug": "lord-el-melloi-ii-sei-no-jikenbo"
+    "slug": "lord-el-melloi-ii-sei-no-jikenbo",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-92453",
@@ -16974,13 +16981,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 1,
+    "totalChapters": 386,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "5K",
-      "dropTime": "Archive Vault"
+      "number": 386,
+      "title": "Chapter 386: Can you seize the wandering bird in the clouds?",
+      "dropTime": "Synced 2026-07-09"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -16997,7 +17003,8 @@ const MANGA_DATABASE = [
     "readableChapters": 404,
     "externalChapters": 0,
     "firstReadableCh": "0.01",
-    "slug": "berserk-shinen-no-kami-2"
+    "slug": "berserk-shinen-no-kami-2",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-97894",
@@ -17350,13 +17357,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 180,
+    "totalChapters": 196,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 180,
-      "title": "Chapter 180",
-      "views": "9K",
-      "dropTime": "Archive Vault"
+      "number": 196,
+      "title": "Chapter 196: Special - Natsume",
+      "dropTime": "Synced 2018-05-01"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -17373,7 +17379,8 @@ const MANGA_DATABASE = [
     "readableChapters": 187,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "gakuen-alice"
+    "slug": "gakuen-alice",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-31297",
@@ -17755,13 +17762,12 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.25,
-    "totalChapters": 0,
+    "totalChapters": 3,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 3,
+      "title": "Chapter 3: Altın Cadı",
+      "dropTime": "Synced 2025-11-26"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -17778,7 +17784,8 @@ const MANGA_DATABASE = [
     "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch"
+    "slug": "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-147567",
@@ -17866,13 +17873,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.35,
-    "totalChapters": 2,
+    "totalChapters": 129,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 2,
-      "title": "Chapter 2",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 129,
+      "title": "Chapter 129: “Farewell”",
+      "dropTime": "Synced 2026-02-03"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -17889,7 +17895,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "127",
-    "slug": "bungo-stray-dogs-the-day-i-took-in-dazai"
+    "slug": "bungo-stray-dogs-the-day-i-took-in-dazai",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-182066",
@@ -18347,13 +18354,12 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.05,
-    "totalChapters": 12,
+    "totalChapters": 15,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 12,
-      "title": "Chapter 12",
-      "views": "3K",
-      "dropTime": "Archive Vault"
+      "number": 15,
+      "title": "Chapter 15",
+      "dropTime": "Synced 2026-12-14"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -18370,7 +18376,8 @@ const MANGA_DATABASE = [
     "readableChapters": 15,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "nierautomata-long-story-short"
+    "slug": "nierautomata-long-story-short",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-118269",
@@ -18460,13 +18467,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 5,
+    "totalChapters": 15,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 5,
-      "title": "Chapter 5",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 15,
+      "title": "Chapter 15.5",
+      "dropTime": "Synced 2025-01-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -18483,7 +18489,8 @@ const MANGA_DATABASE = [
     "readableChapters": 19,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "rascal-does-not-dream-of-a-nightingale"
+    "slug": "rascal-does-not-dream-of-a-nightingale",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-147149",
@@ -19494,13 +19501,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.35,
-    "totalChapters": 1,
+    "totalChapters": 150,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 150,
+      "title": "Chapter 150: Hana to Yume March 2020 Special",
+      "dropTime": "Synced 2026-08-09"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -19517,7 +19523,8 @@ const MANGA_DATABASE = [
     "readableChapters": 158,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "kamisama-hajimemashita"
+    "slug": "kamisama-hajimemashita",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-116843",
@@ -19695,11 +19702,11 @@ const MANGA_DATABASE = [
     "synopsis": "The sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.  (Source: Anime News Network)  Note: The manga started being published by Nagano in their own Twitter since January, 2020. The manga got licensed by the publishing editorial Kodansha on February, 2021.",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 1000,
+    "readableChapters": 1247,
     "externalChapters": 0,
-    "firstReadableCh": "249",
+    "firstReadableCh": "1",
     "slug": "chiikawa-nanka-chiisakute-kawaii-yatsu",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-140951",
@@ -20753,13 +20760,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4,
-    "totalChapters": 7,
+    "totalChapters": 31,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 7,
-      "title": "Chapter 7",
-      "views": "6K",
-      "dropTime": "Archive Vault"
+      "number": 31,
+      "title": "Chapter 31",
+      "dropTime": "Synced 2024-10-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -20776,7 +20782,8 @@ const MANGA_DATABASE = [
     "readableChapters": 31,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "i-hear-the-sunspot-theory-of-happiness"
+    "slug": "i-hear-the-sunspot-theory-of-happiness",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-126107",
@@ -20973,13 +20980,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4,
-    "totalChapters": 1,
+    "totalChapters": 4,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "3K",
-      "dropTime": "Archive Vault"
+      "number": 4,
+      "title": "Chapter 4",
+      "dropTime": "Synced 2025-04-06"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -20996,7 +21002,8 @@ const MANGA_DATABASE = [
     "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "belladonna-no-koibito"
+    "slug": "belladonna-no-koibito",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-31668",
@@ -21046,13 +21053,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 100,
+    "totalChapters": 140,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 100,
-      "title": "Chapter 100",
-      "views": "9K",
-      "dropTime": "Archive Vault"
+      "number": 140,
+      "title": "Chapter 140: BD1 Bonus: Kuzunoha and Tama",
+      "dropTime": "Synced 2025-01-22"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -21069,7 +21075,8 @@ const MANGA_DATABASE = [
     "readableChapters": 101,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "sengoku-youko"
+    "slug": "sengoku-youko",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-99140",
@@ -21714,13 +21721,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 4,
+    "totalChapters": 11,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 4,
-      "title": "Chapter 4",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 11,
+      "title": "Chapter 11",
+      "dropTime": "Synced 2021-03-11"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -21737,7 +21743,8 @@ const MANGA_DATABASE = [
     "readableChapters": 11,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "kimi-wa-tsukiyo-ni-hikarikagayaku"
+    "slug": "kimi-wa-tsukiyo-ni-hikarikagayaku",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-109455",
@@ -22057,10 +22064,11 @@ const MANGA_DATABASE = [
     "synopsis": "Mon, a man shrouded in madness who succumbs to violence at the whim of his instincts. And Toshi, a lonely boy whose hobby is making bombs. The path they walk can't be described without destruction—a road of violence. In just seven days, the number of victims of Toshimon reached 96. At the same time, a mysterious giant creature, the Higumadon, landed on Honshu from the northern seas. It claimed numerous victims and wreaked utter destruction. The catharsis that occurs when these two forms of madne",
     "language": "ja",
     "readStatus": "partial",
-    "readableChapters": 7,
+    "readableChapters": 8,
     "externalChapters": 0,
     "firstReadableCh": "0.1",
-    "slug": "the-world-is-mine"
+    "slug": "the-world-is-mine",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-31474",
@@ -22189,13 +22197,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4,
-    "totalChapters": 65,
+    "totalChapters": 66,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 65,
-      "title": "Chapter 65",
-      "views": "21K",
-      "dropTime": "Archive Vault"
+      "number": 66,
+      "title": "Chapter 66: Taiyou and the World + Bonus Illustrations",
+      "dropTime": "Synced 2018-04-08"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -22212,7 +22219,8 @@ const MANGA_DATABASE = [
     "readableChapters": 66,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "lucifer-and-the-biscuit-hammer"
+    "slug": "lucifer-and-the-biscuit-hammer",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-70761",
@@ -22939,13 +22947,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4,
-    "totalChapters": 55,
+    "totalChapters": 127,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 55,
-      "title": "Chapter 55",
-      "views": "13K",
-      "dropTime": "Archive Vault"
+      "number": 127,
+      "title": "Chapter 127: Genshiken, the Second Generation",
+      "dropTime": "Synced 2018-04-22"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -22962,7 +22969,8 @@ const MANGA_DATABASE = [
     "readableChapters": 72,
     "externalChapters": 0,
     "firstReadableCh": "56",
-    "slug": "genshiken"
+    "slug": "genshiken",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-31032",
@@ -23563,13 +23571,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4,
-    "totalChapters": 9,
+    "totalChapters": 244,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 9,
-      "title": "Chapter 9",
-      "views": "20K",
-      "dropTime": "Archive Vault"
+      "number": 244,
+      "title": "Chapter 244",
+      "dropTime": "Synced 2025-10-05"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -23586,7 +23593,8 @@ const MANGA_DATABASE = [
     "readableChapters": 262,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "your-name"
+    "slug": "your-name",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-97700",
@@ -23969,13 +23977,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4,
-    "totalChapters": 20,
+    "totalChapters": 49,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 20,
-      "title": "Chapter 20",
-      "views": "4K",
-      "dropTime": "Archive Vault"
+      "number": 49,
+      "title": "Chapter 49.8",
+      "dropTime": "Synced 2018-03-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -23992,7 +23999,8 @@ const MANGA_DATABASE = [
     "readableChapters": 53,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "blue-spring-ride"
+    "slug": "blue-spring-ride",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-79835",
@@ -24229,13 +24237,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 9,
+    "totalChapters": 14,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 9,
-      "title": "Chapter 9",
-      "views": "4K",
-      "dropTime": "Archive Vault"
+      "number": 14,
+      "title": "Chapter 14: Final Chapter",
+      "dropTime": "Synced 2021-08-24"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -24252,7 +24259,8 @@ const MANGA_DATABASE = [
     "readableChapters": 22,
     "externalChapters": 0,
     "firstReadableCh": "1.1",
-    "slug": "koisuru-kiseichuu"
+    "slug": "koisuru-kiseichuu",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-99458",
@@ -24340,13 +24348,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4,
-    "totalChapters": 41,
+    "totalChapters": 57,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 41,
-      "title": "Chapter 41",
-      "views": "4K",
-      "dropTime": "Archive Vault"
+      "number": 57,
+      "title": "Chapter 57.2",
+      "dropTime": "Synced 2026-11-30"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -24363,7 +24370,8 @@ const MANGA_DATABASE = [
     "readableChapters": 84,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "my-girlfriends-child"
+    "slug": "my-girlfriends-child",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-137304",
@@ -24450,13 +24458,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4,
-    "totalChapters": 5,
+    "totalChapters": 8,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 5,
-      "title": "Chapter 5",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 8,
+      "title": "Chapter 8",
+      "dropTime": "Synced 2026-05-08"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -24473,7 +24480,8 @@ const MANGA_DATABASE = [
     "readableChapters": 12,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "rascal-does-not-dream-of-siscon-idol"
+    "slug": "rascal-does-not-dream-of-siscon-idol",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-147997",
@@ -24596,13 +24604,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4,
-    "totalChapters": 92,
+    "totalChapters": 94,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 92,
-      "title": "Chapter 92",
-      "views": "28K",
-      "dropTime": "Archive Vault"
+      "number": 94,
+      "title": "Chapter 94: Oblivion",
+      "dropTime": "Synced 2018-04-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -24619,7 +24626,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "90",
-    "slug": "hellsing"
+    "slug": "hellsing",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-30731",
@@ -24888,13 +24896,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.35,
-    "totalChapters": 6,
+    "totalChapters": 19,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 19,
+      "title": "Chapter 19.5: vol 1, 2 & 3 extra illustrations",
+      "dropTime": "Synced 2025-08-24"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -24911,7 +24918,8 @@ const MANGA_DATABASE = [
     "readableChapters": 20,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "imasara-tsubasa-to-iwaretemo"
+    "slug": "imasara-tsubasa-to-iwaretemo",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-154159",
@@ -25401,13 +25409,12 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 3.95,
-    "totalChapters": 46,
+    "totalChapters": 47,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 46,
-      "title": "Chapter 46",
-      "views": "5K",
-      "dropTime": "Archive Vault"
+      "number": 47,
+      "title": "Chapter 47",
+      "dropTime": "Synced 2020-09-04"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -25424,7 +25431,8 @@ const MANGA_DATABASE = [
     "readableChapters": 47,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "getting-to-know-grace"
+    "slug": "getting-to-know-grace",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-127249",
@@ -26138,13 +26146,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 35,
+    "totalChapters": 36,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 35,
-      "title": "Chapter 35",
-      "views": "2K",
-      "dropTime": "Archive Vault"
+      "number": 36,
+      "title": "Chapter 36: Chapter 36",
+      "dropTime": "Synced 2022-03-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -26161,7 +26168,8 @@ const MANGA_DATABASE = [
     "readableChapters": 55,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "devil-may-cry-5-visions-of-v"
+    "slug": "devil-may-cry-5-visions-of-v",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-110539",
@@ -26249,13 +26257,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.2,
-    "totalChapters": 30,
+    "totalChapters": 66,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 30,
-      "title": "Chapter 30",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 66,
+      "title": "Chapter 66: The Gathering",
+      "dropTime": "Synced 2026-11-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -26272,7 +26279,8 @@ const MANGA_DATABASE = [
     "readableChapters": 31,
     "externalChapters": 0,
     "firstReadableCh": "5.5",
-    "slug": "im-in-love-with-the-villainess-shes-so-cheeky-for-a-commoner"
+    "slug": "im-in-love-with-the-villainess-shes-so-cheeky-for-a-commoner",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-163408",
@@ -26539,13 +26547,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 25,
+    "totalChapters": 53,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 25,
-      "title": "Chapter 25",
-      "views": "19K",
-      "dropTime": "Archive Vault"
+      "number": 53,
+      "title": "Chapter 53: Twins and Kase-san (part 1)",
+      "dropTime": "Synced 2026-11-26"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -26562,7 +26569,8 @@ const MANGA_DATABASE = [
     "readableChapters": 58,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "kase-san-and"
+    "slug": "kase-san-and",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-74319",
@@ -27350,13 +27358,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 5,
+    "totalChapters": 51,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 5,
-      "title": "Chapter 5",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 51,
+      "title": "Chapter 51: Official Fanbook - Apollon of the Waves",
+      "dropTime": "Synced 2018-01-21"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -27373,7 +27380,8 @@ const MANGA_DATABASE = [
     "readableChapters": 56,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "sakamichi-no-apollon-bonus-track"
+    "slug": "sakamichi-no-apollon-bonus-track",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-92954",
@@ -27571,13 +27579,12 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 3.95,
-    "totalChapters": 87,
+    "totalChapters": 595,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 87,
-      "title": "Chapter 87",
-      "views": "2K",
-      "dropTime": "Archive Vault"
+      "number": 595,
+      "title": "Chapter 595: Magearna, Move",
+      "dropTime": "Synced 2023-03-15"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -27594,7 +27601,8 @@ const MANGA_DATABASE = [
     "readableChapters": 357,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "pokemon-adventures-ruby-sapphire"
+    "slug": "pokemon-adventures-ruby-sapphire",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-123868",
@@ -27807,12 +27815,12 @@ const MANGA_DATABASE = [
     "artist": "Gyong",
     "synopsis": "\"Protect the Empire\" was considered unbeatable for over a decade until streamer extraordinaire \"Mr. Gamer Geek\" comes along and defeats the game on its hardest mode. But just when he's about to rest on his laurels, he's sucked into the world of the game by some mysterious figure and thrust into Prince Ash's body! Ash now realizes that every click and command he had mindlessly sent out had real, gruesome costs - including his teammates' lives that he sacrificed for the sake of victory. To make up",
     "language": "ko",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "24",
     "slug": "tyrant-of-the-tower-defense-game",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-180752",
@@ -27959,10 +27967,11 @@ const MANGA_DATABASE = [
     "synopsis": "After stumbling across a haunted Go board, irresponsible Hikaru Shindo discovers that the spirit of a master player has taken up residence in his consciousness. In his pursuit of the \"Divine Move,\" Fujiwara-no-Sai awakens in Hikaru an untapped interest and genius for the game, and soon the schoolboy is chasing his own dream--defeating the famed Go prodigy Akira Toya!  (Source: VIZ Media) Note: There are 197 chapters total in the original release.",
     "language": "ja",
     "readStatus": "partial",
-    "readableChapters": 4,
+    "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "2",
-    "slug": "hikaru-no-go"
+    "slug": "hikaru-no-go",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-70099",
@@ -28303,13 +28312,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 102,
+    "totalChapters": 106,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 102,
-      "title": "Chapter 102",
-      "views": "17K",
-      "dropTime": "Archive Vault"
+      "number": 106,
+      "title": "Chapter 106: A Hunter in the Shadows",
+      "dropTime": "Synced 2026-03-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -28326,7 +28334,8 @@ const MANGA_DATABASE = [
     "readableChapters": 132,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "kill-the-villainess"
+    "slug": "kill-the-villainess",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-143516",
@@ -28674,13 +28683,12 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 3.95,
-    "totalChapters": 48,
+    "totalChapters": 181,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 48,
-      "title": "Chapter 48",
-      "views": "4K",
-      "dropTime": "Archive Vault"
+      "number": 181,
+      "title": "Chapter 181: VACATION",
+      "dropTime": "Synced 2024-08-31"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -28696,7 +28704,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 5,
-    "slug": "in-this-corner-of-the-world"
+    "slug": "in-this-corner-of-the-world",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-60315",
@@ -28896,13 +28905,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 73,
+    "totalChapters": 74,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 73,
-      "title": "Chapter 73",
-      "views": "6K",
-      "dropTime": "Archive Vault"
+      "number": 74,
+      "title": "Chapter 74: Epilogue",
+      "dropTime": "Synced 2022-03-20"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -28919,7 +28927,8 @@ const MANGA_DATABASE = [
     "readableChapters": 74,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "fools-original"
+    "slug": "fools-original",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-99516",
@@ -28933,13 +28942,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 7,
+    "totalChapters": 41,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 7,
-      "title": "Chapter 7",
-      "views": "3K",
-      "dropTime": "Archive Vault"
+      "number": 41,
+      "title": "Chapter 41: Fortune and Misfortune",
+      "dropTime": "Synced 2026-11-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -28956,7 +28964,8 @@ const MANGA_DATABASE = [
     "readableChapters": 53,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "welcome-home"
+    "slug": "welcome-home",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-114427",
@@ -29005,13 +29014,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 7,
+    "totalChapters": 85,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 7,
-      "title": "Chapter 7",
-      "views": "4K",
-      "dropTime": "Archive Vault"
+      "number": 85,
+      "title": "Chapter 85.2: Extra #2",
+      "dropTime": "Synced 2026-08-03"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -29028,7 +29036,8 @@ const MANGA_DATABASE = [
     "readableChapters": 100,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "kaichou-wa-maid-sama-marriage"
+    "slug": "kaichou-wa-maid-sama-marriage",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-130687",
@@ -29225,13 +29234,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.15,
-    "totalChapters": 4,
+    "totalChapters": 69,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 4,
-      "title": "Chapter 4",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 69,
+      "title": "Chapter 69: As Intrigas de Haruhi Suzumiya I",
+      "dropTime": "Synced 2025-05-10"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -29248,7 +29256,8 @@ const MANGA_DATABASE = [
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
-    "slug": "the-dissociation-of-haruhi-suzumiya"
+    "slug": "the-dissociation-of-haruhi-suzumiya",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-149332",
@@ -29597,13 +29606,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 4,
+    "totalChapters": 43,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 4,
-      "title": "Chapter 4",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 43,
+      "title": "Chapter 43: You and Me",
+      "dropTime": "Synced 2024-09-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -29620,7 +29628,8 @@ const MANGA_DATABASE = [
     "readableChapters": 43,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "kimi-to-boku-no-kowareta-sekai"
+    "slug": "kimi-to-boku-no-kowareta-sekai",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-55409",
@@ -29783,13 +29792,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 6,
+    "totalChapters": 10,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "16K",
-      "dropTime": "Archive Vault"
+      "number": 10,
+      "title": "Chapter 10.6",
+      "dropTime": "Synced 2026-11-27"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -29806,7 +29814,8 @@ const MANGA_DATABASE = [
     "readableChapters": 14,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "i-hear-the-sunspot"
+    "slug": "i-hear-the-sunspot",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-86206",
@@ -29967,13 +29976,12 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 3.95,
-    "totalChapters": 3,
+    "totalChapters": 18,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 3,
-      "title": "Chapter 3",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 18,
+      "title": "Chapter 18.1",
+      "dropTime": "Synced 2018-02-15"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -29990,7 +29998,8 @@ const MANGA_DATABASE = [
     "readableChapters": 21,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "qualia-the-purple"
+    "slug": "qualia-the-purple",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-94345",
@@ -30298,13 +30307,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 9,
+    "totalChapters": 69,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 9,
-      "title": "Chapter 9",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 69,
+      "title": "Chapter 69: As Intrigas de Haruhi Suzumiya I",
+      "dropTime": "Synced 2025-05-10"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -30321,7 +30329,8 @@ const MANGA_DATABASE = [
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
-    "slug": "the-intrigues-of-haruhi-suzumiya"
+    "slug": "the-intrigues-of-haruhi-suzumiya",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-146139",
@@ -31038,13 +31047,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 94,
+    "totalChapters": 95,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 94,
-      "title": "Chapter 94",
-      "views": "14K",
-      "dropTime": "Archive Vault"
+      "number": 95,
+      "title": "Chapter 95: Epilogue",
+      "dropTime": "Synced 2025-05-19"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -31061,7 +31069,8 @@ const MANGA_DATABASE = [
     "readableChapters": 13,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "the-kawai-complex-guide-to-manors-and-hostel-behavior"
+    "slug": "the-kawai-complex-guide-to-manors-and-hostel-behavior",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-60079",
@@ -31618,13 +31627,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 1,
+    "totalChapters": 2,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "13K",
-      "dropTime": "Archive Vault"
+      "number": 2,
+      "title": "Chapter 2",
+      "dropTime": "Synced 2021-11-16"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -31641,7 +31649,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 1,
     "firstReadableCh": "2",
-    "slug": "bleach-special-one-shot"
+    "slug": "bleach-special-one-shot",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-144311",
@@ -31980,13 +31989,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 4,
+    "totalChapters": 5,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 4,
-      "title": "Chapter 4",
-      "views": "10K",
-      "dropTime": "Archive Vault"
+      "number": 5,
+      "title": "Chapter 5.5: Epilogue",
+      "dropTime": "Synced 2018-04-03"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -32003,7 +32011,8 @@ const MANGA_DATABASE = [
     "readableChapters": 6,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "stargazing-dog"
+    "slug": "stargazing-dog",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-54801",
@@ -32418,13 +32427,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 15,
+    "totalChapters": 129,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 15,
-      "title": "Chapter 15",
-      "views": "3K",
-      "dropTime": "Archive Vault"
+      "number": 129,
+      "title": "Chapter 129: “Farewell”",
+      "dropTime": "Synced 2026-02-03"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -32441,7 +32449,8 @@ const MANGA_DATABASE = [
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "127",
-    "slug": "bungo-stray-dogs-dead-apple"
+    "slug": "bungo-stray-dogs-dead-apple",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-106789",
@@ -32744,13 +32753,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 1,
+    "totalChapters": 8,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "0K",
-      "dropTime": "Archive Vault"
+      "number": 8,
+      "title": "Chapter 8.1: The Sound Of The Piano (1)",
+      "dropTime": "Synced 2026-10-31"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -32767,7 +32775,8 @@ const MANGA_DATABASE = [
     "readableChapters": 11,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "kimi-no-yoru-ni-fureru"
+    "slug": "kimi-no-yoru-ni-fureru",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-189135",
@@ -32779,13 +32788,12 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 3.95,
-    "totalChapters": 1,
+    "totalChapters": 2,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 2,
+      "title": "Chapter 2",
+      "dropTime": "Synced 2025-05-01"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -32802,7 +32810,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 1,
     "firstReadableCh": "2",
-    "slug": "spring-returns-to-aois-room"
+    "slug": "spring-returns-to-aois-room",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-207874",
@@ -33035,13 +33044,12 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 3.9,
-    "totalChapters": 70,
+    "totalChapters": 114,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 70,
-      "title": "Chapter 70",
-      "views": "3K",
-      "dropTime": "Archive Vault"
+      "number": 114,
+      "title": "Chapter 114",
+      "dropTime": "Synced 2023-10-06"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -33058,7 +33066,8 @@ const MANGA_DATABASE = [
     "readableChapters": 1,
     "externalChapters": 0,
     "firstReadableCh": "114",
-    "slug": "starting-over"
+    "slug": "starting-over",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-100470",
@@ -33109,13 +33118,12 @@ const MANGA_DATABASE = [
       "Adventure"
     ],
     "rating": 3.9,
-    "totalChapters": 5,
+    "totalChapters": 9,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 5,
-      "title": "Chapter 5",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 9,
+      "title": "Chapter 9: Goku Vs Botamo",
+      "dropTime": "Synced 2022-11-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -33132,7 +33140,8 @@ const MANGA_DATABASE = [
     "readableChapters": 9,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "dragon-ball-super-broly"
+    "slug": "dragon-ball-super-broly",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-105865",
@@ -34395,13 +34404,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 64,
+    "totalChapters": 80,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 64,
-      "title": "Chapter 64",
-      "views": "3K",
-      "dropTime": "Archive Vault"
+      "number": 80,
+      "title": "Chapter 80: The End",
+      "dropTime": "Synced 2018-03-17"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -34418,7 +34426,8 @@ const MANGA_DATABASE = [
     "readableChapters": 80,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "feng-shen-ji-ii"
+    "slug": "feng-shen-ji-ii",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-82343",
@@ -34507,13 +34516,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 11,
+    "totalChapters": 763,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 11,
-      "title": "Chapter 11",
-      "views": "2K",
-      "dropTime": "Archive Vault"
+      "number": 763,
+      "title": "Chapter 763: Declaration of Humanity",
+      "dropTime": "Synced 2018-05-11"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -34530,7 +34538,8 @@ const MANGA_DATABASE = [
     "readableChapters": 761,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "one-piece-aces-story"
+    "slug": "one-piece-aces-story",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-111608",
@@ -34746,12 +34755,12 @@ const MANGA_DATABASE = [
     "artist": "Haega",
     "synopsis": "Ujin Kang is an ordinary nobody—until one day, he gains a strange ability. Whenever he reads a script or screenplay, he’s pulled into a mysterious dimension where he can relive the character’s experiences. When he ends up showcasing a performance born from that dimension, his acting is so overwhelming that it leads to a massive misunderstanding. Mistaken for a once-in-a-generation acting prodigy, Ujin is suddenly thrust into a world of media and celebrities far beyond his quiet, insignificant li",
     "language": "ko",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "121",
     "slug": "the-otherworldly-genius-method-actor",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-30057",
@@ -35143,13 +35152,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.9,
-    "totalChapters": 8,
+    "totalChapters": 216,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 8,
-      "title": "Chapter 8",
-      "views": "2K",
-      "dropTime": "Archive Vault"
+      "number": 216,
+      "title": "Chapter 216: Overflowing",
+      "dropTime": "Synced 2022-05-25"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -35166,7 +35174,8 @@ const MANGA_DATABASE = [
     "readableChapters": 226,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "akatsuki-no-yona-tsuki-no-shita-de"
+    "slug": "akatsuki-no-yona-tsuki-no-shita-de",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-87510",
@@ -35330,13 +35339,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 6,
+    "totalChapters": 763,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 6,
-      "title": "Chapter 6",
-      "views": "7K",
-      "dropTime": "Archive Vault"
+      "number": 763,
+      "title": "Chapter 763: Declaration of Humanity",
+      "dropTime": "Synced 2018-05-11"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -35353,7 +35361,8 @@ const MANGA_DATABASE = [
     "readableChapters": 761,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "one-piece-aces-storythe-manga"
+    "slug": "one-piece-aces-storythe-manga",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-118287",
@@ -35403,13 +35412,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 4,
+    "totalChapters": 131,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 4,
-      "title": "Chapter 4",
-      "views": "6K",
-      "dropTime": "Archive Vault"
+      "number": 131,
+      "title": "Chapter 131",
+      "dropTime": "Synced 2026-08-18"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -35426,7 +35434,8 @@ const MANGA_DATABASE = [
     "readableChapters": 91,
     "externalChapters": 344,
     "firstReadableCh": "1",
-    "slug": "toilet-bound-hanako-kun-vol-0"
+    "slug": "toilet-bound-hanako-kun-vol-0",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-130867",
@@ -35799,13 +35808,12 @@ const MANGA_DATABASE = [
       "Comedy"
     ],
     "rating": 3.9,
-    "totalChapters": 335,
+    "totalChapters": 338,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 335,
-      "title": "Chapter 335",
-      "views": "4K",
-      "dropTime": "Archive Vault"
+      "number": 338,
+      "title": "Chapter 338.3: Love Nona - The Man Who Reduces",
+      "dropTime": "Synced 2018-03-28"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -35822,7 +35830,8 @@ const MANGA_DATABASE = [
     "readableChapters": 346,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "cromartie-high-school"
+    "slug": "cromartie-high-school",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-31332",
@@ -35912,13 +35921,12 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 3.9,
-    "totalChapters": 17,
+    "totalChapters": 97,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 17,
-      "title": "Chapter 17",
-      "views": "7K",
-      "dropTime": "Archive Vault"
+      "number": 97,
+      "title": "Chapter 97: Since Then and From Now On",
+      "dropTime": "Synced 2026-11-09"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -35935,7 +35943,8 @@ const MANGA_DATABASE = [
     "readableChapters": 87,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "the-music-of-marie"
+    "slug": "the-music-of-marie",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-40330",
@@ -36170,13 +36179,12 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.9,
-    "totalChapters": 92,
+    "totalChapters": 114,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 92,
-      "title": "Chapter 92",
-      "views": "18K",
-      "dropTime": "Archive Vault"
+      "number": 114,
+      "title": "Chapter 114: Twitter Extra - Halloween Special",
+      "dropTime": "Synced 2021-11-01"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -36193,7 +36201,8 @@ const MANGA_DATABASE = [
     "readableChapters": 93,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "it-takes-two-tomorrow-too"
+    "slug": "it-takes-two-tomorrow-too",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-112579",
@@ -36424,13 +36433,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 10,
+    "totalChapters": 15,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 10,
-      "title": "Chapter 10",
-      "views": "1K",
-      "dropTime": "Archive Vault"
+      "number": 15,
+      "title": "Chapter 15",
+      "dropTime": "Synced 2026-09-29"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -36447,7 +36455,8 @@ const MANGA_DATABASE = [
     "readableChapters": 16,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "agents-of-the-four-seasons-dance-of-spring"
+    "slug": "agents-of-the-four-seasons-dance-of-spring",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-131587",
@@ -36590,12 +36599,12 @@ const MANGA_DATABASE = [
     "artist": "T.I",
     "synopsis": "For as long as he can remember, Woonhwi So has been the black sheep of his family and clan. Because his spirit core has been destroyed, he has no choice but to serve as a third-rate spy for the Blood Cult. One day, during his mission to find the legendary Blade Scroll, he is killed and sent 10 years into the past. When Woonhwi regains consciousness, he realizes that he has been sent back to the day he was kidnapped by the Blood Cult, and that he has gained a mysterious ability to hear the voice ",
     "language": "ko",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "112",
     "slug": "absolute-sword-sense",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "mv-al-161929",
@@ -37051,13 +37060,12 @@ const MANGA_DATABASE = [
       "Magic"
     ],
     "rating": 3.45,
-    "totalChapters": 374,
+    "totalChapters": 392,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 374,
-      "title": "Chapter 374",
-      "views": "1.4M",
-      "dropTime": "Live"
+      "number": 392,
+      "title": "Chapter 392: Final Page: Beyond Not Giving Up",
+      "dropTime": "Synced 2026-04-30"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -37073,7 +37081,8 @@ const MANGA_DATABASE = [
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 10,
-    "slug": "black-clover"
+    "slug": "black-clover",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "dragon-quest-dai",
@@ -37126,13 +37135,12 @@ const MANGA_DATABASE = [
       "Military"
     ],
     "rating": 3.6,
-    "totalChapters": 93,
+    "totalChapters": 103,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 93,
-      "title": "Chapter 93",
-      "views": "350K",
-      "dropTime": "Synced 2026-12-12"
+      "number": 103,
+      "title": "Chapter 103.1: Holiday for a Prince",
+      "dropTime": "Synced 2024-09-09"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -37145,7 +37153,7 @@ const MANGA_DATABASE = [
     "artist": "Hiromu Arakawa",
     "synopsis": "Prince Arslan of Pars survives a devastating military defeat that leaves his kingdom in flames. He must grow from a sheltered royal into a true leader, rallying warriors and outcasts to reclaim his throne.",
     "language": "ja",
-    "syncedAt": "2026-12-12T13:40:04.070Z",
+    "syncedAt": "2026-12-17T04:51:38.982Z",
     "readStatus": "external",
     "readableChapters": 0,
     "externalChapters": 7,
@@ -37829,13 +37837,12 @@ const MANGA_DATABASE = [
       "Post-Apocalyptic"
     ],
     "rating": 2.1,
-    "totalChapters": 22,
+    "totalChapters": 237,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 22,
-      "title": "Chapter 22",
-      "views": "600K",
-      "dropTime": "Complete"
+      "number": 237,
+      "title": "Chapter 237",
+      "dropTime": "Synced 2026-12-06"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -37852,7 +37859,8 @@ const MANGA_DATABASE = [
     "readableChapters": 142,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "i-am-a-hero"
+    "slug": "i-am-a-hero",
+    "syncedAt": "2026-12-17T04:51:38.982Z"
   },
   {
     "id": "galaxy-express-999",
