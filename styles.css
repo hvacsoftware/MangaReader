@@ -28,24 +28,24 @@
 }
 
 [data-theme="dark"] {
-  --bg-page: #090d16;
-  --bg-surface: #111827;
-  --bg-surface-2: #1e293b;
-  --bg-surface-3: #334155;
-  --bg-glass: rgba(17, 24, 39, 0.9);
-  --text-primary: #f1f5f9;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
-  --border-subtle: #1e293b;
-  --border-strong: #334155;
-  --accent-terracotta: #ea580c;
-  --accent-terracotta-hover: #c2410c;
-  --accent-cyan: #22d3ee;
-  --accent-crimson: #f43f5e;
-  --accent-gold: #fbbf24;
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
-  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.65);
+  --bg-page: #f6f7f9;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #f1f5f9;
+  --bg-surface-3: #e2e8f0;
+  --bg-glass: rgba(255, 255, 255, 0.9);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --accent-terracotta: #c2410c;
+  --accent-terracotta-hover: #9a3412;
+  --accent-cyan: #0891b2;
+  --accent-crimson: #e11d48;
+  --accent-gold: #eab308;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 48px rgba(15, 23, 42, 0.14);
 }
 
 *, *::before, *::after {
@@ -449,7 +449,7 @@ html[data-view="series"] #landingGatewaySection {
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: #0d111a;
+  background: #fefce8;
   padding: 44px 16px 48px;
 }
 .landing-poster-strips {
@@ -2658,11 +2658,15 @@ html[data-view="series"] #landingGatewaySection {
   .series-hero-card { grid-template-columns: 1fr; }
   .studio-grid-form,
   .reading-flow-picker { grid-template-columns: 1fr; }
-  .reader-top-bar { padding: 6px 10px; gap: 6px; }
-  .reader-manga-heading { max-width: 110px; }
-  .reader-chapter-dropdown { max-width: 100px; }
+  .reader-top-bar { padding: 4px 6px; gap: 4px; flex-wrap: wrap; height: auto; min-height: 48px; }
+  .reader-breadcrumbs { gap: 3px; }
+  .reader-manga-heading { max-width: 90px; font-size: 0.78rem; }
+  .reader-chapter-dropdown { max-width: 85px; font-size: 0.74rem; padding: 3px 4px; }
+  .reader-theme-select { font-size: 0.74rem; padding: 3px 4px; max-width: 65px; }
+  .reader-comments-btn { padding: 3px 6px; font-size: 0.72rem; }
   .reader-breadcrumb-page,
   .reader-breadcrumb-page-sep { display: none; }
+  .modal-card { padding: 14px; max-height: 94vh; border-radius: var(--radius-md); }
 }
 
 @media (prefers-reduced-motion: reduce) {
