@@ -9416,12 +9416,12 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 60,
+    "totalChapters": 61,
     "releaseDay": "Mon",
     "latestChapter": {
-      "number": 60,
-      "title": "Chapter 60",
-      "dropTime": "Synced 2026-12-10"
+      "number": 61,
+      "title": "Chapter 61",
+      "dropTime": "Synced 2026-12-17"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -9435,11 +9435,11 @@ const MANGA_DATABASE = [
     "synopsis": "Plain, boring, and friendless Nukumizu Kazuhiko has witnessed something completely baffling: popular girl Yanami Anna was friend-zoned by her childhood friend and crush! In fact, all the popular girls around him are getting similarly rejected by the boys they like. Without realizing it, Kazuhiko becomes entangled in the relationship drama where all the leading heroines are losing out on love! Can he keep their spirits up and help them find happiness?  (Source: Seven Seas Entertainment)",
     "language": "ja",
     "readStatus": "partial",
-    "readableChapters": 3,
+    "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "58",
     "slug": "too-many-losing-heroines",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T20:27:34.250Z"
   },
   {
     "id": "mv-al-143720",
@@ -13555,12 +13555,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 136,
+    "totalChapters": 137,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 136,
-      "title": "Chapter 136",
-      "dropTime": "Synced 2026-12-10"
+      "number": 137,
+      "title": "Chapter 137",
+      "dropTime": "Synced 2026-12-17"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -13574,11 +13574,11 @@ const MANGA_DATABASE = [
     "synopsis": "Ed Rothstaylor is a third-rate villain in a game, disowned by his family and kicked out of the dormitory for his misdeeds. One day, our main character wakes up as this very Ed, and realizes he must earn a scholarship so he can graduate and be set for life. Now living in the woods, he resolves to keep away from the protagonists, but four of the female leads just won't leave him alone. Not only that, his presence starts to change the timeline and events of the game! Can Ed help the story progress ",
     "language": "ko",
     "readStatus": "readable",
-    "readableChapters": 31,
+    "readableChapters": 32,
     "externalChapters": 0,
     "firstReadableCh": "17",
     "slug": "the-extras-academy-survival-guide",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T20:27:34.250Z"
   },
   {
     "id": "mv-al-31414",

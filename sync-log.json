@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T16:30:11.930Z",
+  "timestamp": "2026-12-17T20:27:34.250Z",
   "mode": "hot",
   "totalCatalogSize": 1030,
   "scopedEntries": 403,
@@ -10,7 +10,7 @@
   "distributionEngine": "AniList-GraphQL+MangaDex-Delta-v5",
   "titlesAdded": 0,
   "chaptersUpdated": 2,
-  "readableUpdated": 3,
+  "readableUpdated": 2,
   "metadataUpdated": 5,
   "changedSlugs": [
     "one-piece",
@@ -18,8 +18,7 @@
     "higurashi-no-naku-koro-ni-dai-1-wa-onikakushi-hen",
     "secretly-strong-and-searching-for-my-daddy",
     "ano-koro-no-aoi-hoshi",
-    "fatestrange-fake",
-    "sss-class-revival-hunter",
-    "jojo-no-kimyou-na-bouken-the-jojolands"
+    "too-many-losing-heroines",
+    "the-extras-academy-survival-guide"
   ]
 }
