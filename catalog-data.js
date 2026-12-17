@@ -7262,13 +7262,12 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.2,
-    "totalChapters": 18,
+    "totalChapters": 20,
     "releaseDay": "Fri",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "4K",
-      "dropTime": "Live"
+      "number": 20,
+      "title": "Chapter 20",
+      "dropTime": "Synced 2026-12-17"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -7282,10 +7281,11 @@ const MANGA_DATABASE = [
     "synopsis": "The False Grail War begins…  It has been several years since the conclusion of the Fifth Holy Grail War. Now the stage has been set for a brand-new battle in Snowfield, a city in the western United States. But this iteration of the war is built on lies. Mages and Heroic Spirits gather upon a false stage. And though they grow increasingly aware that something is amiss, they play their roles all the same. Truth and fiction no longer matter, for these competitors fight not for the Grail, but to see",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 18,
+    "readableChapters": 22,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "fatestrange-fake"
+    "slug": "fatestrange-fake",
+    "syncedAt": "2026-12-17T16:30:11.930Z"
   },
   {
     "id": "mv-al-86890",
@@ -10010,12 +10010,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 162,
+    "totalChapters": 163,
     "releaseDay": "Tue",
     "latestChapter": {
-      "number": 162,
-      "title": "Chapter 162",
-      "dropTime": "Synced 2026-12-03"
+      "number": 163,
+      "title": "Chapter 163",
+      "dropTime": "Synced 2026-12-17"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -10029,11 +10029,11 @@ const MANGA_DATABASE = [
     "synopsis": "In the mysterious, RPG dungeon-like Tower, Confucius Kim lives a mundane existence, envying all the star hunters. One day, his wish for more is granted with a legendary skill to copy others’ abilities… at the cost of his life. Before he can make sense of it, he’s killed by the #1 hunter, the Flame Emperor! But this activates his skill and now he’s copied a new one, the ability to travel back in time upon death. How will Confucius use these skills to outplay the competition and rise to the top?  ",
     "language": "ko",
     "readStatus": "readable",
-    "readableChapters": 12,
+    "readableChapters": 13,
     "externalChapters": 0,
     "firstReadableCh": "151",
     "slug": "sss-class-revival-hunter",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-17T16:30:11.930Z"
   },
   {
     "id": "mv-al-143079",
@@ -13015,10 +13015,11 @@ const MANGA_DATABASE = [
     "synopsis": "The stage is set on a volcanic island in the Pacific Ocean, Hawaii. Jodio Joestar, a young boy living on Oahu Island, harbors the ambition to become a great millionaire. The clue to his goal lies in reaching the pinnacle of the mechanisms of this world. What means will he choose to achieve his objective?",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 42,
+    "readableChapters": 43,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "jojo-no-kimyou-na-bouken-the-jojolands"
+    "slug": "jojo-no-kimyou-na-bouken-the-jojolands",
+    "syncedAt": "2026-12-17T16:30:11.930Z"
   },
   {
     "id": "mv-al-138711",
