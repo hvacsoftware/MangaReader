@@ -1,62 +1,107 @@
+const assert = require('assert');
 const fs = require('fs');
-const html = fs.readFileSync('E:/Manga/index.html', 'utf8');
-const js = fs.readFileSync('E:/Manga/app.js', 'utf8');
-const css = fs.readFileSync('E:/Manga/styles.css', 'utf8');
-const db = fs.readFileSync('E:/Manga/db.js', 'utf8');
-const worker = fs.readFileSync('E:/Manga/search-worker.js', 'utf8');
-const sw = fs.readFileSync('E:/Manga/sw.js', 'utf8');
+const path = require('path');
+const { loadCatalog, slugify } = require('./scripts/catalog-io');
 
-console.log('=== 1. CODEBASE WEIGHT & PERFORMANCE FOOTPRINT ===');
-console.log('HTML Document:       ', (html.length / 1024).toFixed(2), 'KB (Gzip est: ~5.8 KB)');
-console.log('CSS Stylesheet:      ', (css.length / 1024).toFixed(2), 'KB (Gzip est: ~6.2 KB)');
-console.log('Core Application JS: ', (js.length / 1024).toFixed(2), 'KB (Gzip est: ~9.5 KB)');
-console.log('IndexedDB Engine:    ', (db.length / 1024).toFixed(2), 'KB');
+const ROOT = __dirname;
+const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8');
+
+const html = read('index.html');
+const catalogSrc = read('catalog-data.js');
+const js = read('app.js');
+const css = read('styles.css');
+const dbJs = read('db.js');
+const worker = read('search-worker.js');
+const sw = read('sw.js');
+const serverJs = read('server.js');
+
+console.log('=== 1. CODEBASE WEIGHT & ASSET INVENTORY ===');
+console.log('HTML Document:       ', (html.length / 1024).toFixed(2), 'KB');
+console.log('CSS Stylesheet:      ', (css.length / 1024).toFixed(2), 'KB');
+console.log('Core Application JS: ', (js.length / 1024).toFixed(2), 'KB');
+console.log('Catalog Data JS:     ', (catalogSrc.length / 1024).toFixed(2), 'KB');
+console.log('IndexedDB Engine:    ', (dbJs.length / 1024).toFixed(2), 'KB');
 console.log('Search Web Worker:   ', (worker.length / 1024).toFixed(2), 'KB');
 console.log('Service Worker:      ', (sw.length / 1024).toFixed(2), 'KB');
-const totalRaw = (html.length + css.length + js.length + db.length + worker.length + sw.length) / 1024;
-console.log('TOTAL ASSET BUNDLE:  ', totalRaw.toFixed(2), 'KB (Under 100KB budget!)');
+console.log('Express Server JS:   ', (serverJs.length / 1024).toFixed(2), 'KB');
 
-console.log('\n=== 2. SEMANTIC HEADING & CONTENT HIERARCHY ===');
-const h1s = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/gi) || []).map(h => h.replace(/<[^>]+>/g, '').trim());
-const h2s = (html.match(/<h2[^>]*>([\s\S]*?)<\/h2>/gi) || []).map(h => h.replace(/<[^>]+>/g, '').trim());
-const h3s = (html.match(/<h3[^>]*>([\s\S]*?)<\/h3>/gi) || []).map(h => h.replace(/<[^>]+>/g, '').trim());
-console.log('H1 count (Must be exactly 1):', h1s.length, '->', h1s);
-console.log('H2 section headings:         ', h2s.length, '->', h2s);
-console.log('H3 sub-headings:             ', h3s.length, '->', h3s);
+let failures = 0;
+function check(label, cond, detail = '') {
+  if (cond) {
+    console.log(`[PASS] ${label}${detail ? ` — ${detail}` : ''}`);
+  } else {
+    console.error(`[FAIL] ${label}${detail ? ` — ${detail}` : ''}`);
+    failures++;
+  }
+}
 
-console.log('\n=== 3. ACCESSIBILITY (a11y) AUDIT ===');
-const skipLink = html.includes('class="skip-link"');
-const ariaLabels = (html.match(/aria-label="[^"]*"/g) || []).length;
-const roles = (html.match(/role="[^"]*"/g) || []).length;
-const liveRegions = (html.match(/aria-live="[^"]*"/g) || []).length;
-console.log('Skip-to-content link:   ', skipLink ? 'PASS' : 'FAIL');
-console.log('aria-label instances:   ', ariaLabels);
-console.log('ARIA roles defined:     ', roles);
-console.log('Live regions (announcer):', liveRegions);
+console.log('\n=== 2. SEMANTIC HTML, UX & ACCESSIBILITY ===');
+const h1s = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/gi) || []).map((h) => h.replace(/<[^>]+>/g, '').trim());
+check('Single <h1> on index.html', h1s.length === 1, `count=${h1s.length}`);
+check('Skip-to-content link present', html.includes('class="skip-link"'));
+check('No intrusive continue-reading banners', !html.includes('id="continueReadingBanner"') && !html.includes('id="continueReadingBar"'));
+check('aria-labels >= 10', (html.match(/aria-label="[^"]*"/g) || []).length >= 10);
 
-console.log('\n=== 4. SEO & SOCIAL GRAPH AUDIT ===');
-const title = (html.match(/<title>(.*?)<\/title>/) || [])[1];
+console.log('\n=== 3. SEO, SITEMAPS & SOCIAL GRAPH ===');
+const title = (html.match(/<title>(.*?)<\/title>/) || [])[1] || '';
 const desc = (html.match(/<meta name="description" content="(.*?)"/i) || [])[1] || '';
-const canonical = html.includes('rel="canonical"');
-const ogCount = (html.match(/property="og:/g) || []).length;
-const twitterCount = (html.match(/name="twitter:/g) || []).length;
-console.log('Page Title:             ', title, `(${title.length} chars)`);
-console.log('Meta Description:       ', desc, `(${desc.length} chars - optimal 150-160)`);
-console.log('Canonical tag present:  ', canonical ? 'PASS' : 'FAIL');
-console.log('Open Graph tags count:  ', ogCount);
-console.log('Twitter Card tags count:', twitterCount);
+check('Page title set', title.length > 10 && title.length <= 75, `${title.length} chars`);
+check('Meta description <= 160 chars', desc.length >= 50 && desc.length <= 160, `${desc.length} chars`);
+check('Canonical link present', html.includes('rel="canonical"'));
+check('Open Graph tags >= 4', (html.match(/property="og:/g) || []).length >= 4);
+check('Twitter card tags >= 3', (html.match(/name="twitter:/g) || []).length >= 3);
+check('Static og-managaa.png present', fs.existsSync(path.join(ROOT, 'og-managaa.png')));
+check('Static sitemap.xml present', fs.existsSync(path.join(ROOT, 'sitemap.xml')));
+check('Static sitemap-index.xml present', fs.existsSync(path.join(ROOT, 'sitemap-index.xml')));
+check('Static directory.html present', fs.existsSync(path.join(ROOT, 'directory.html')));
 
-console.log('\n=== 5. STRUCTURED DATA SCHEMA AUDIT ===');
 const jsonLdMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+let jsonLdValid = false;
 if (jsonLdMatch) {
   try {
     const parsed = JSON.parse(jsonLdMatch[1]);
-    console.log('JSON-LD Syntax:          VALID JSON');
-    console.log('Context:                ', parsed['@context']);
-    console.log('Schema Graph Nodes:     ', parsed['@graph'].map(n => n['@type']));
-  } catch (e) {
-    console.error('JSON-LD Syntax:        INVALID JSON', e.message);
-  }
-} else {
-  console.log('JSON-LD:                 NOT FOUND');
+    jsonLdValid = Boolean(parsed['@context'] && Array.isArray(parsed['@graph']));
+  } catch {}
 }
+check('Valid JSON-LD @graph on index.html', jsonLdValid);
+
+console.log('\n=== 4. CATALOG DEDUPLICATION & STATIC MANGA PAGES ===');
+const { db } = loadCatalog();
+const idSet = new Set();
+const slugSet = new Set();
+let dupIds = 0;
+let dupSlugs = 0;
+db.forEach((m) => {
+  if (!m.id || idSet.has(m.id)) dupIds++;
+  else idSet.add(m.id);
+  const s = m.slug || slugify(m.title);
+  if (!s || slugSet.has(s)) dupSlugs++;
+  else slugSet.add(s);
+});
+check('Catalog loaded & non-empty', db.length > 500, `${db.length} titles`);
+check('Zero duplicate catalog IDs', dupIds === 0, `dups=${dupIds}`);
+check('Zero duplicate catalog slugs', dupSlugs === 0, `dups=${dupSlugs}`);
+
+const mangaDir = path.join(ROOT, 'manga');
+const htmlFiles = fs.existsSync(mangaDir)
+  ? fs.readdirSync(mangaDir).filter((f) => f.endsWith('.html'))
+  : [];
+check('Generated manga/*.html matches catalog count', htmlFiles.length === db.length, `${htmlFiles.length}/${db.length}`);
+
+let overlongDesc = 0;
+let badSeriesH1 = 0;
+for (const file of htmlFiles) {
+  const pageHtml = fs.readFileSync(path.join(mangaDir, file), 'utf8');
+  const dm = pageHtml.match(/<meta name="description" content="([^"]*)"/i);
+  if (dm && dm[1].length > 160) overlongDesc++;
+  const h1Matches = pageHtml.match(/<h1\b/gi) || [];
+  if (h1Matches.length !== 1 || pageHtml.includes('id="landingGatewaySection"')) badSeriesH1++;
+}
+check('All manga/*.html meta descriptions <= 160 chars', overlongDesc === 0, `overlong=${overlongDesc}`);
+check('All manga/*.html have single <h1> and series view', badSeriesH1 === 0, `bad=${badSeriesH1}`);
+
+if (failures > 0) {
+  console.error(`\n[AUDIT FAILED] ${failures} check(s) failed.`);
+  process.exit(1);
+}
+console.log('\n[AUDIT PASSED] All checks green.');

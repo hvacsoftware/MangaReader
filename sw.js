@@ -1,5 +1,5 @@
-const CACHE_NAME = 'managaa-shell-v2';
-const NETWORK_FIRST_PATHS = ['/', '/index.html', '/app.js', '/styles.css', '/additions.css', '/db.js'];
+const CACHE_NAME = 'managaa-shell-v6';
+const NETWORK_FIRST_PATHS = ['/', '/home', '/index.html', '/app.js', '/catalog-data.js', '/styles.css', '/db.js'];
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

@@ -1,4 +1,5 @@
 const express = require('express');
+const compression = require('compression');
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
@@ -9,6 +10,7 @@ const PORT = Number(process.env.PORT) || 3000;
 const HOST = '0.0.0.0';
 const ROOT_DIR = __dirname;
 
+app.use(compression({ threshold: 1024 }));
 app.use(express.json({ limit: '2mb' }));
 
 // Defensive headers compatible with AI Studio iframe preview
@@ -28,27 +30,21 @@ app.use((req, res, next) => {
   next();
 });
 
-// Load catalog metadata from app.js + open-access-chapters.json into memory
-function slugify(text) {
-  return String(text || '')
-    .toLowerCase()
-    .trim()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^\w\s-]/g, '')
-    .replace(/[\s_-]+/g, '-')
-    .replace(/^-+|-+$/g, '');
-}
+const { loadCatalog, getCatalogPath, slugify } = require('./scripts/catalog-io');
 
-function loadCatalog() {
+let CATALOG = [];
+let CATALOG_BY_ID = new Map();
+let CATALOG_BY_SLUG = new Map();
+let catalogMtimeMs = 0;
+let lastCatalogStatAt = 0;
+
+function rebuildCatalogIndex() {
   try {
-    const appJs = fs.readFileSync(path.join(ROOT_DIR, 'app.js'), 'utf8');
-    const match = appJs.match(/const MANGA_DATABASE = (\[[\s\S]*?\n\]);/);
-    if (!match) return [];
-    const list = vm.runInNewContext(match[1]);
-    if (!Array.isArray(list)) return [];
+    const filePath = getCatalogPath();
+    const stat = fs.statSync(filePath);
+    const { db } = loadCatalog(filePath);
     const seen = new Set();
-    return list.map((m) => {
+    const normalized = db.map((m) => {
       let s = m.slug || slugify(m.title) || String(m.id || '').toLowerCase();
       if (seen.has(s)) {
         const suffix = String(m.id || '').replace(/^mv-(?:al-)?/, '');
@@ -57,10 +53,42 @@ function loadCatalog() {
       seen.add(s);
       return { ...m, slug: s };
     });
+
+    const byId = new Map();
+    const bySlug = new Map();
+    normalized.forEach((m, idx) => {
+      if (m.id) byId.set(String(m.id), m);
+      if (m.slug) bySlug.set(String(m.slug), m);
+      byId.set(String(idx + 1), m);
+    });
+
+    CATALOG = normalized;
+    CATALOG_BY_ID = byId;
+    CATALOG_BY_SLUG = bySlug;
+    catalogMtimeMs = stat.mtimeMs;
   } catch (err) {
-    console.warn('[Server] Failed to parse MANGA_DATABASE from app.js:', err.message);
-    return [];
+    console.warn('[Server] Failed to parse MANGA_DATABASE:', err.message);
   }
+}
+
+function getFreshCatalog() {
+  const now = Date.now();
+  if (now - lastCatalogStatAt > 5000) {
+    lastCatalogStatAt = now;
+    try {
+      const mtime = fs.statSync(getCatalogPath()).mtimeMs;
+      if (mtime !== catalogMtimeMs) {
+        rebuildCatalogIndex();
+      }
+    } catch {}
+  }
+  return CATALOG;
+}
+
+function findCatalogEntry(key) {
+  getFreshCatalog();
+  const k = String(key || '').trim();
+  return CATALOG_BY_SLUG.get(k) || CATALOG_BY_ID.get(k) || null;
 }
 
 function loadOpenAccessChapters() {
@@ -72,7 +100,7 @@ function loadOpenAccessChapters() {
   }
 }
 
-const CATALOG = loadCatalog();
+rebuildCatalogIndex();
 const OPEN_ACCESS_CHAPTERS = loadOpenAccessChapters();
 
 // In-memory state stubs (replaces MySQL database from PHP backend)
@@ -156,6 +184,10 @@ function toApiMangaShape(m, idx) {
     is_featured: Boolean(m.isFeatured),
     rating: m.rating || 4.5,
     total_chapters: m.totalChapters || 1,
+    readable_chapters: m.readableChapters ?? 0,
+    external_chapters: m.externalChapters ?? 0,
+    read_status: m.readStatus || null,
+    first_readable_ch: m.firstReadableCh || null,
     is_commercially_verified: m.openAccess ? 1 : 0,
   };
 }
@@ -166,13 +198,60 @@ function toApiMangaShape(m, idx) {
 const api = express.Router();
 
 api.get('/health', (req, res) => {
+  const catalog = getFreshCatalog();
   res.json({
     status: 'healthy',
-    service: 'MangaVerse Content Automation Engine (MCAE)',
-    db: 'in-memory',
-    manga_count: CATALOG.length,
+    service: 'Managaa Catalog & Chapter Delivery Engine',
+    db: 'catalog-data+hot-reload',
+    manga_count: catalog.length,
     timestamp: new Date().toISOString(),
-    version: '2.0.0',
+    version: '2.1.0',
+  });
+});
+
+api.get('/sync-status', (req, res) => {
+  res.setHeader('Cache-Control', 'no-cache');
+  const catalog = getFreshCatalog();
+  let syncLog = null;
+  try {
+    const p = path.join(ROOT_DIR, 'sync-log.json');
+    if (fs.existsSync(p)) {
+      syncLog = JSON.parse(fs.readFileSync(p, 'utf8'));
+    }
+  } catch {}
+  res.json({
+    success: true,
+    catalog_count: catalog.length,
+    sync_log: syncLog,
+  });
+});
+
+api.get('/latest-updates', (req, res) => {
+  res.setHeader('Cache-Control', 'public, max-age=120');
+  const limit = Math.min(Math.max(1, parseInt(req.query.limit || '24', 10) || 24), 100);
+  const readableOnly = req.query.readable === '1' || req.query.readable === 'true';
+  const catalog = getFreshCatalog();
+
+  let list = catalog.slice();
+  if (readableOnly) {
+    list = list.filter((m) => (Number(m.readableChapters) || 0) > 0 || m.readStatus === 'open-access');
+  }
+
+  list.sort((a, b) => {
+    const aSync = a.syncedAt ? Date.parse(a.syncedAt) || 0 : 0;
+    const bSync = b.syncedAt ? Date.parse(b.syncedAt) || 0 : 0;
+    if (bSync !== aSync) return bSync - aSync;
+    const aLive = a.releaseDay && a.releaseDay !== 'Archive' ? 1 : 0;
+    const bLive = b.releaseDay && b.releaseDay !== 'Archive' ? 1 : 0;
+    if (bLive !== aLive) return bLive - aLive;
+    return (Number(b.readableChapters) || 0) - (Number(a.readableChapters) || 0);
+  });
+
+  const items = list.slice(0, limit).map(toApiMangaShape);
+  res.json({
+    success: true,
+    count: items.length,
+    updates: items,
   });
 });
 
@@ -180,12 +259,14 @@ api.get('/openapi.json', (req, res) => {
   res.json({
     openapi: '3.0.3',
     info: {
-      title: 'MangaVerse REST API',
-      version: '2.0.0',
-      description: 'Official API contract for MangaVerse web & mobile platforms.',
+      title: 'Managaa REST API',
+      version: '2.1.0',
+      description: 'Official API contract for Managaa web & mobile platforms.',
     },
     paths: {
       '/v1/health': { get: { summary: 'System health probe' } },
+      '/v1/sync-status': { get: { summary: 'Latest catalog sync telemetry' } },
+      '/v1/latest-updates': { get: { summary: 'Most recently updated series & chapter drops' } },
       '/v1/manga': { get: { summary: 'Catalog query' } },
       '/v1/manga/{slug}/chapters': { get: { summary: 'Chapter list for series' } },
       '/v1/genres': { get: { summary: 'Genre list' } },
@@ -200,7 +281,7 @@ api.get('/openapi.json', (req, res) => {
 
 api.get('/genres', (req, res) => {
   const genreSet = new Set();
-  CATALOG.forEach((m) => (m.genres || []).forEach((g) => genreSet.add(g)));
+  getFreshCatalog().forEach((m) => (m.genres || []).forEach((g) => genreSet.add(g)));
   const genres = Array.from(genreSet)
     .sort((a, b) => a.localeCompare(b))
     .map((name) => ({ slug: slugify(name), name }));
@@ -226,7 +307,7 @@ api.get('/manga', (req, res) => {
   const type = String(req.query.type || '').trim();
   const genre = String(req.query.genre || '').trim().toLowerCase();
 
-  let list = CATALOG;
+  let list = getFreshCatalog();
   if (search) {
     list = list.filter(
       (m) =>
@@ -466,7 +547,7 @@ async function fetchLiveSeriesDetails(manga) {
 
 api.get('/manga/:id/details', async (req, res) => {
   const key = decodeURIComponent(req.params.id || '').trim();
-  const manga = CATALOG.find((m, idx) => m.id === key || m.slug === key || String(idx + 1) === key);
+  const manga = findCatalogEntry(key);
   if (!manga) {
     return res.status(404).json({ success: false, error: 'Manga not found' });
   }
@@ -476,7 +557,7 @@ api.get('/manga/:id/details', async (req, res) => {
 
 api.get('/manga/:id/chapters', async (req, res) => {
   const key = decodeURIComponent(req.params.id || '').trim();
-  const manga = CATALOG.find((m, idx) => m.id === key || m.slug === key || String(idx + 1) === key);
+  const manga = findCatalogEntry(key);
   if (!manga) {
     return res.status(404).json({ success: false, error: 'Manga not found' });
   }
@@ -512,22 +593,13 @@ api.get('/manga/:id/chapters', async (req, res) => {
     }
   }
 
-  const total = Math.max(1, Number(manga.totalChapters) || 1);
-  const chapters = Array.from({ length: total }, (_, i) => ({
-    id: `catalog-ch-${i + 1}`,
-    chapter_number: String(i + 1),
-    chapter_title: `Chapter ${i + 1}`,
-    volume_number: String(Math.ceil((i + 1) / 15)),
-    language_code: 'en',
-    publish_at: null,
-    status: 'published',
-    page_count: 0,
-    external_chapter_id: null,
-    external_url: null,
-    source: 'catalog',
-  }));
-
-  res.json({ success: true, manga_id: manga.slug || manga.id, source: 'catalog', chapters });
+  return res.json({
+    success: true,
+    manga_id: manga.slug || manga.id,
+    source: 'catalog-empty',
+    total_catalog_chapters: Number(manga.totalChapters) || 0,
+    chapters: [],
+  });
 });
 
 api.post('/auth/register', (req, res) => {
@@ -569,7 +641,7 @@ api.post('/user/progress', (req, res) => {
   const slug = String(req.body?.slug || '').trim();
   const chapter = Number(req.body?.chapter_number || 1);
   const page = Math.max(1, parseInt(req.body?.page_number || '1', 10) || 1);
-  const manga = CATALOG.find((m) => m.slug === slug || m.id === slug);
+  const manga = findCatalogEntry(slug);
   if (!manga) return res.status(404).json({ success: false, error: 'Manga not found' });
 
   if (!readingProgressByUser.has(uid)) readingProgressByUser.set(uid, new Map());
@@ -588,7 +660,7 @@ api.get('/user/bookmarks', (req, res) => {
   if (uid === null) return;
   const set = bookmarksByUser.get(uid) || new Set();
   const bookmarks = Array.from(set)
-    .map((slug) => CATALOG.find((m) => m.slug === slug || m.id === slug))
+    .map((slug) => findCatalogEntry(slug))
     .filter(Boolean)
     .map((m) => ({ slug: m.slug, title: m.title, cover_url: m.coverUrl || null }));
   res.json({ success: true, bookmarks });
@@ -598,7 +670,7 @@ api.post('/user/bookmarks', (req, res) => {
   const uid = requireAuthUserId(req, res);
   if (uid === null) return;
   const slug = String(req.body?.slug || '').trim();
-  const manga = CATALOG.find((m) => m.slug === slug || m.id === slug);
+  const manga = findCatalogEntry(slug);
   if (!manga) return res.status(404).json({ success: false, error: 'Manga not found' });
 
   if (!bookmarksByUser.has(uid)) bookmarksByUser.set(uid, new Set());
@@ -691,8 +763,14 @@ api.get('/proxy/image', async (req, res) => {
       return res.status(415).json({ error: 'Unsupported media type' });
     }
     const buf = Buffer.from(await upstream.arrayBuffer());
+    const isContentHashedPage = /\/(?:data|data-saver)\/[a-f0-9]+\//i.test(parsed.pathname);
     res.setHeader('Content-Type', ct);
-    res.setHeader('Cache-Control', 'public, max-age=86400');
+    res.setHeader(
+      'Cache-Control',
+      isContentHashedPage
+        ? 'public, max-age=31536000, immutable'
+        : 'public, max-age=604800, stale-while-revalidate=86400'
+    );
     res.send(buf);
   } catch {
     res.status(502).json({ error: 'Image proxy timeout' });
@@ -742,22 +820,41 @@ app.get('/manga/:slug', (req, res) => {
 });
 
 app.get('/sitemap.xml', (req, res) => {
+  res.setHeader('Cache-Control', 'public, max-age=3600');
   const staticPath = path.join(ROOT_DIR, 'sitemap.xml');
   if (fs.existsSync(staticPath)) return res.sendFile(staticPath);
   const baseUrl = 'https://www.managaa.website';
   const staticPaths = ['/', '/about', '/contact', '/dmca', '/directory', '/privacy', '/terms'];
   const urls = [
     ...staticPaths.map((p) => `<url><loc>${baseUrl}${p}</loc></url>`),
-    ...CATALOG.map((m) => `<url><loc>${baseUrl}/manga/${encodeURIComponent(m.slug)}</loc></url>`),
+    ...getFreshCatalog().map((m) => `<url><loc>${baseUrl}/manga/${encodeURIComponent(m.slug)}</loc></url>`),
   ];
   res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>`);
 });
 
-// Serve static assets from root
-app.use(express.static(ROOT_DIR, { extensions: ['html'] }));
+app.get('/sitemap-index.xml', (req, res) => {
+  res.setHeader('Cache-Control', 'public, max-age=3600');
+  const staticPath = path.join(ROOT_DIR, 'sitemap-index.xml');
+  if (fs.existsSync(staticPath)) return res.sendFile(staticPath);
+  res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>https://www.managaa.website/sitemap.xml</loc></sitemap>\n</sitemapindex>`);
+});
 
-// SPA fallback for deep-linked chapter/series routes
-app.get(['/manga/*', '/series/*', '/format/*', '/genre/*'], (req, res) => {
+// Serve static assets from root with strong caching for JS/CSS/images and revalidation for HTML
+app.use(express.static(ROOT_DIR, {
+  extensions: ['html'],
+  setHeaders: (res, filePath) => {
+    if (filePath.endsWith('.html')) {
+      res.setHeader('Cache-Control', 'no-cache');
+    } else if (/\.(png|jpg|jpeg|webp|svg|ico|woff2)$/i.test(filePath)) {
+      res.setHeader('Cache-Control', 'public, max-age=604800');
+    } else if (/\.(js|css|json|xml)$/i.test(filePath)) {
+      res.setHeader('Cache-Control', 'public, max-age=3600');
+    }
+  },
+}));
+
+// SPA fallback for directory & deep-linked chapter/series routes
+app.get(['/home', '/manga/*', '/series/*', '/format/*', '/genre/*'], (req, res) => {
   res.sendFile(path.join(ROOT_DIR, 'index.html'));
 });
 

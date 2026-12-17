@@ -1,10 +1,21 @@
-name: Automated AniList Catalog Sync & Static Rebuild
+name: Automated Catalog Sync & Static Rebuild
 
 on:
   schedule:
-    # Runs daily at 04:15 UTC to refresh AniList metadata, regenerate pages & sitemaps
+    # Fast delta sync every 4 hours for ongoing series, featured items & MangaDex drops
+    - cron: '0 */4 * * *'
+    # Daily full reconciliation across the entire catalog at 04:15 UTC
     - cron: '15 4 * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Sync scope (hot = ongoing/featured, full = entire catalog)'
+        required: false
+        default: 'hot'
+        type: choice
+        options:
+          - hot
+          - full
 
 permissions:
   contents: write
@@ -23,28 +34,35 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Sync catalog metadata from AniList GraphQL API
-        run: node manga-bot.js
+      - name: Determine sync mode
+        id: sync_mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "15 4 * * *" ]; then
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=hot" >> "$GITHUB_OUTPUT"
+          fi
 
-      - name: Sync verified Public Domain & CC-BY open-access editions
-        run: node scripts/import-public-domain.js
+      - name: Sync catalog metadata & chapter deltas (AniList + MangaDex)
+        run: node manga-bot.js --mode=${{ steps.sync_mode.outputs.mode }}
 
       - name: Regenerate static series pages, HTML directory, and sitemaps
         run: |
-          node scripts/generate-manga-pages.js --all
+          node scripts/generate-manga-pages.js
           node scripts/generate-html-directory.js
-          node scripts/generate-static-sitemap.js
 
-      - name: Run IEEE 1012 Master Verification Gate
-        run: node test-all.js
+      - name: Run Verification & SEO Audit Gate
+        run: node audit-runner.js
 
       - name: Commit and push updated catalog assets
         run: |
           git config --global user.name "managaa-sync[bot]"
           git config --global user.email "managaa-sync[bot]@users.noreply.github.com"
-          git add app.js sync-log.json data/ directory.html sitemap.xml sitemap-index.xml sitemaps/ manga/
+          git add catalog-data.js sync-log.json data/ directory.html sitemap.xml sitemap-index.xml manga/
           if ! git diff --staged --quiet; then
-            git commit -m "chore(sync): update AniList catalog metadata and rebuild sitemaps [skip ci]"
+            git commit -m "chore(sync): update catalog metadata & chapters (${{ steps.sync_mode.outputs.mode }}) [skip ci]"
             git push
           else
             echo "No catalog changes to commit."

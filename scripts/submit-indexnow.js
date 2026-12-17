@@ -1,91 +1,92 @@
-#!/usr/bin/env node
 /**
- * submit-indexnow.js — Ping Bing + Yandex IndexNow with Managaa URLs
- * Usage:
- *   node scripts/submit-indexnow.js                            (all URLs)
- *   node scripts/submit-indexnow.js --changed-from=sync-log.json (changed URLs only)
+ * IndexNow Submission Script for Managaa
+ * Submits changed /manga/:slug URLs from sync-log.json plus core entrypoints
+ * so search engines (Bing, Yandex, Seznam, Naver) re-crawl fresh chapters immediately.
  */
-
-const https = require('https');
 const fs = require('fs');
 const path = require('path');
 
-const BASE_URL = 'https://www.managaa.website';
-const KEY = 'a3eb2e9182608f942ad7c40e4624c75a';
-const KEY_LOCATION = `${BASE_URL}/${KEY}.txt`;
+const ROOT_DIR = path.resolve(__dirname, '..');
+const SITE_HOST = 'www.managaa.website';
+const SITE_ORIGIN = `https://${SITE_HOST}`;
+const INDEXNOW_KEY = 'a3eb2e9182608f942ad7c40e4624c75a';
+const KEY_LOCATION = `${SITE_ORIGIN}/${INDEXNOW_KEY}.txt`;
+const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/indexnow';
 
-const STATIC_URLS = [
-  `${BASE_URL}/`,
-  `${BASE_URL}/directory`,
-  `${BASE_URL}/about`,
-  `${BASE_URL}/contact`,
-  `${BASE_URL}/privacy`,
-  `${BASE_URL}/terms`,
-  `${BASE_URL}/dmca`,
-];
-
-const changedArg = process.argv.find((a) => a.startsWith('--changed-from='));
-let urlList = [];
-
-if (changedArg) {
-  const logFile = path.resolve(__dirname, '..', changedArg.split('=')[1]);
-  if (fs.existsSync(logFile)) {
-    const log = JSON.parse(fs.readFileSync(logFile, 'utf8'));
-    const slugs = Array.isArray(log.changedSlugs) ? log.changedSlugs : [];
-    if (slugs.length === 0) {
-      console.log('No changed slugs reported in sync-log.json; skipping IndexNow ping.');
-      process.exit(0);
-    }
-    urlList = [`${BASE_URL}/`, `${BASE_URL}/directory`, ...slugs.map((s) => `${BASE_URL}/manga/${encodeURIComponent(s)}`)];
-  } else {
-    console.log(`Log file not found (${logFile}); skipping changed-only IndexNow ping.`);
-    process.exit(0);
-  }
-} else {
-  const mangaDir = path.join(__dirname, '..', 'manga');
-  const mangaUrls = fs.readdirSync(mangaDir)
-    .filter((f) => f.endsWith('.html'))
-    .map((f) => `${BASE_URL}/manga/${f.replace('.html', '')}`);
-  urlList = [...STATIC_URLS, ...mangaUrls];
+function parseArgValue(prefix, fallback) {
+  const hit = process.argv.find((a) => a.startsWith(prefix));
+  return hit ? hit.slice(prefix.length) : fallback;
 }
 
-console.log(`Submitting ${urlList.length} URLs to IndexNow…`);
+async function main() {
+  const dryRun = process.argv.includes('--dry-run');
+  const logRel = parseArgValue('--changed-from=', 'sync-log.json');
+  const logPath = path.isAbsolute(logRel) ? logRel : path.join(ROOT_DIR, logRel);
 
-const payload = JSON.stringify({
-  host: 'www.managaa.website',
-  key: KEY,
-  keyLocation: KEY_LOCATION,
-  urlList,
-});
+  if (!fs.existsSync(logPath)) {
+    console.log(`[IndexNow] No sync log found at ${logPath}; nothing to submit.`);
+    return;
+  }
 
-const options = {
-  hostname: 'api.indexnow.org',
-  port: 443,
-  path: '/indexnow',
-  method: 'POST',
-  headers: {
-    'Content-Type': 'application/json; charset=utf-8',
-    'Content-Length': Buffer.byteLength(payload),
-  },
-};
+  let log;
+  try {
+    log = JSON.parse(fs.readFileSync(logPath, 'utf8'));
+  } catch (err) {
+    console.warn(`[IndexNow] Could not parse ${logPath}: ${err.message}`);
+    return;
+  }
 
-const req = https.request(options, (res) => {
-  console.log(`IndexNow response: ${res.statusCode} ${res.statusMessage}`);
-  res.on('data', (d) => {
-    if (d.toString().trim()) process.stdout.write(d);
-  });
-  res.on('end', () => {
-    if (res.statusCode === 200 || res.statusCode === 202) {
-      console.log('\n✅ IndexNow submission accepted — Bing/Yandex will crawl shortly.');
+  const changedSlugs = Array.isArray(log.changedSlugs) ? log.changedSlugs.filter(Boolean) : [];
+  if (changedSlugs.length === 0) {
+    console.log('[IndexNow] 0 changed series in sync-log.json; skipping submission.');
+    return;
+  }
+
+  const urlSet = new Set([
+    `${SITE_ORIGIN}/`,
+    `${SITE_ORIGIN}/directory`,
+  ]);
+  for (const slug of changedSlugs) {
+    urlSet.add(`${SITE_ORIGIN}/manga/${encodeURIComponent(slug)}`);
+  }
+
+  const urlList = Array.from(urlSet).slice(0, 10000);
+  const payload = {
+    host: SITE_HOST,
+    key: INDEXNOW_KEY,
+    keyLocation: KEY_LOCATION,
+    urlList,
+  };
+
+  console.log(`[IndexNow] Prepared ${urlList.length} URL(s) from ${changedSlugs.length} changed series.`);
+  if (dryRun) {
+    console.log('[IndexNow] Dry run sample:', urlList.slice(0, 5));
+    return;
+  }
+
+  const ctrl = new AbortController();
+  const tid = setTimeout(() => ctrl.abort(), 12000);
+  try {
+    const res = await fetch(INDEXNOW_ENDPOINT, {
+      method: 'POST',
+      signal: ctrl.signal,
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8',
+        'User-Agent': 'Managaa-IndexNow/1.0 (https://www.managaa.website)',
+      },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok || res.status === 202) {
+      console.log(`[IndexNow] Accepted HTTP ${res.status} for ${urlList.length} URL(s).`);
     } else {
-      console.error(`\n❌ Unexpected status ${res.statusCode}. Check key location: ${KEY_LOCATION}`);
+      const txt = await res.text().catch(() => '');
+      console.warn(`[IndexNow] Non-OK HTTP ${res.status}: ${txt.slice(0, 200)}`);
     }
-  });
-});
+  } catch (err) {
+    console.warn(`[IndexNow] Submission skipped due to network error: ${err.message}`);
+  } finally {
+    clearTimeout(tid);
+  }
+}
 
-req.on('error', (e) => {
-  console.warn('IndexNow request skipped or unreachable:', e.message);
-});
-
-req.write(payload);
-req.end();
+main();

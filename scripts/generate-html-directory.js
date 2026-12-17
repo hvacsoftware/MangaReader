@@ -1,20 +1,8 @@
 const fs = require('fs');
 const path = require('path');
-const vm = require('vm');
+const { ROOT_DIR, loadCatalog, slugify } = require('./catalog-io');
 
-const ROOT = path.resolve(__dirname, '..');
-const APP_JS = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
-
-function slugify(text) {
-  return String(text || '')
-    .toLowerCase()
-    .trim()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^\w\s-]/g, '')
-    .replace(/[\s_-]+/g, '-')
-    .replace(/^-+|-+$/g, '');
-}
+const ROOT = ROOT_DIR;
 
 function escapeHtml(str) {
   return String(str || '')
@@ -25,9 +13,7 @@ function escapeHtml(str) {
 }
 
 function loadDatabase() {
-  const match = APP_JS.match(/const MANGA_DATABASE = (\[[\s\S]*?\n\]);/);
-  if (!match) throw new Error('Could not find MANGA_DATABASE in app.js');
-  const raw = vm.runInNewContext(match[1]);
+  const { db: raw } = loadCatalog();
   const seen = new Set();
   return raw.map((m) => {
     let s = m.slug || slugify(m.title) || String(m.id || '').toLowerCase();
@@ -45,7 +31,10 @@ function renderList(items) {
     .slice()
     .sort((a, b) => String(a.title).localeCompare(String(b.title)))
     .map((m) => {
-      const ch = m.totalChapters ? ` • ${m.totalChapters} ch` : '';
+      const readable = Number(m.readableChapters) || 0;
+      const ch = readable > 0
+        ? ` • ${readable} readable / ${m.totalChapters || readable} ch`
+        : (m.totalChapters ? ` • ${m.totalChapters} ch` : '');
       return `          <li><a href="/manga/${encodeURIComponent(m.slug)}">${escapeHtml(m.title)}</a> <span style="opacity:.7;font-size:.85em;">(${escapeHtml(m.demographic || 'Unknown')}${ch})</span></li>`;
     })
     .join('\n');
@@ -61,6 +50,9 @@ function main() {
   const html = `<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
+  <script>
+    (function(){try{var t=localStorage.getItem('mv_theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Manga &amp; Webtoon Directory A–Z (${total} Series) | Managaa</title>
@@ -77,8 +69,8 @@ function main() {
   <header class="header-glass">
     <div class="container header-container">
       <a href="/" class="brand-wrapper" aria-label="Managaa Home">
-        <svg class="brand-icon-svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="#c2410c"/><path d="M26 74 V28 L50 54 L74 28 V74" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <div class="brand-title-group"><span class="brand-name">Managaa</span><div class="brand-sub">Manga Reader</div></div>
+        <svg class="brand-icon-svg" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="20" fill="#c2410c"/><path d="M26 74 V28 L50 54 L74 28 V74" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand-name">Managaa</span>
       </a>
       <nav class="desktop-nav" aria-label="Main Navigation">
         <a href="/" class="nav-item-btn">Home</a>

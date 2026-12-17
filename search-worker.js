@@ -17,10 +17,21 @@ self.onmessage = function (event) {
     const type = payload?.type || 'All';
     const demographic = payload?.demographic || 'All';
     const sort = payload?.sort || 'popularity';
+    const readability = payload?.readability || 'all';
     const includedTags = Array.isArray(payload?.includedTags) ? payload.includedTags : [];
     const excludedTags = Array.isArray(payload?.excludedTags) ? payload.excludedTags : [];
 
     let results = DATABASE.filter((m) => {
+      if (readability === 'readable') {
+        const isReadable =
+          m.openAccess ||
+          m.readStatus === 'open-access' ||
+          m.readStatus === 'readable' ||
+          m.readStatus === 'partial' ||
+          (Number(m.readableChapters) || 0) > 0;
+        if (!isReadable) return false;
+      }
+
       if (q) {
         const titleMatch = (m.title || '').toLowerCase().includes(q);
         const altMatch = (m.altTitle || '').toLowerCase().includes(q);
