@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:08:45.325Z",
+  "updatedAt": "2026-12-18T20:25:42.411Z",
   "summary": {
     "open-access": 4,
     "readable": 611,
@@ -574,7 +574,7 @@
       "title": "The Moon on a Rainy Night",
       "mangadexId": "c8a0426d-539b-4f6a-9537-fbccf4962529",
       "readStatus": "readable",
-      "readableChapters": 28,
+      "readableChapters": 29,
       "externalChapters": 0,
       "totalFeed": 33,
       "firstReadableCh": "33"
@@ -1094,10 +1094,10 @@
       "title": "One-Punch Man",
       "mangadexId": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3",
       "readStatus": "readable",
-      "readableChapters": 379,
+      "readableChapters": 256,
       "externalChapters": 0,
       "totalFeed": 1938,
-      "firstReadableCh": "38.2"
+      "firstReadableCh": "98"
     },
     "mv-eb2d1a45": {
       "id": "mv-eb2d1a45",
@@ -2108,7 +2108,7 @@
       "title": "After School Lessons for Unripe Apples",
       "mangadexId": "3ddd480b-c2ad-4a1e-be79-7105c7df0d47",
       "readStatus": "partial",
-      "readableChapters": 6,
+      "readableChapters": 3,
       "externalChapters": 0,
       "totalFeed": 6,
       "firstReadableCh": "3"
@@ -2906,10 +2906,10 @@
       "title": "Detective Conan",
       "mangadexId": "7f30dfc3-0b80-4dcc-a3b9-0cd746fac005",
       "readStatus": "readable",
-      "readableChapters": 1110,
+      "readableChapters": 616,
       "externalChapters": 0,
       "totalFeed": 1558,
-      "firstReadableCh": "58"
+      "firstReadableCh": "552"
     },
     "mv-al-86406": {
       "id": "mv-al-86406",
@@ -5210,7 +5210,7 @@
       "title": "Days with My Stepsister",
       "mangadexId": "b90aae00-1fc5-4b24-92ae-08dcbac1fc6d",
       "readStatus": "readable",
-      "readableChapters": 53,
+      "readableChapters": 54,
       "externalChapters": 0,
       "totalFeed": 55,
       "firstReadableCh": "1"
@@ -5456,10 +5456,10 @@
       "title": "Chiikawa: Nanka Chiisakute Kawaii Yatsu",
       "mangadexId": "d104c1c3-5d20-484d-9f36-24f149a6c889",
       "readStatus": "readable",
-      "readableChapters": 1247,
+      "readableChapters": 1000,
       "externalChapters": 0,
       "totalFeed": 1247,
-      "firstReadableCh": "1"
+      "firstReadableCh": "249"
     },
     "mv-al-78025": {
       "id": "mv-al-78025",
@@ -5660,7 +5660,7 @@
       "title": "The Ancient Magus' Bride",
       "mangadexId": "195023bf-cf9a-4772-94ef-09dd6eddea84",
       "readStatus": "readable",
-      "readableChapters": 117,
+      "readableChapters": 118,
       "externalChapters": 0,
       "totalFeed": 127,
       "firstReadableCh": "1"
@@ -7508,7 +7508,7 @@
       "title": "X",
       "mangadexId": "65208a20-4253-42c8-b0e7-56524bbe795b",
       "readStatus": "readable",
-      "readableChapters": 415,
+      "readableChapters": 416,
       "externalChapters": 0,
       "totalFeed": 546,
       "firstReadableCh": "0"
@@ -9122,7 +9122,7 @@
       "title": "Yowamushi Pedal",
       "mangadexId": "003e7fbf-f047-4783-a7df-1533a2a653d4",
       "readStatus": "readable",
-      "readableChapters": 732,
+      "readableChapters": 733,
       "externalChapters": 0,
       "totalFeed": 752,
       "firstReadableCh": "0"
