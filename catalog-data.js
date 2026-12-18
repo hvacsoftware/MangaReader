@@ -13998,13 +13998,12 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 701,
+    "totalChapters": 949,
     "releaseDay": "Sat",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "28K",
-      "dropTime": "Live"
+      "number": 949,
+      "title": "Chapter 949",
+      "dropTime": "Synced 2026-12-17"
     },
     "isSimulpub": true,
     "isFeatured": false,
@@ -14018,10 +14017,11 @@ const MANGA_DATABASE = [
     "synopsis": "As the Demon King, Yifan Zhuo uses his knowledge and power, collected over millennia, to defeat all foes, until the day he is betrayed. With his last breath, the demon king manages to reincarnate... but into the body of a puny young servant! To Yifan's dismay, the servant has a spirit bond with his mistress, Lady Luo. Yifan, now known as Fan, finds himself inexplicably drawn to Lady Luo and links his fate to her family. With Lady Luo at his side, will he regain his place as the Demon King?  (Sou",
     "language": "zh",
     "readStatus": "readable",
-    "readableChapters": 473,
+    "readableChapters": 474,
     "externalChapters": 1,
     "firstReadableCh": "1",
-    "slug": "the-devil-butler"
+    "slug": "the-devil-butler",
+    "syncedAt": "2026-12-18T00:34:54.135Z"
   },
   {
     "id": "mv-al-142320",
