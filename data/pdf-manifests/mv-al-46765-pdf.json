@@ -1,10 +1,146 @@
 {
   "mangaId": "mv-al-46765",
+  "slug": "kingdom",
   "title": "Kingdom",
   "author": "Yasuhisa Hara",
   "totalChapters": 815,
+  "readableChapters": 22,
   "mangadexId": "e8d4a5e5-29fb-42b1-90e0-a9a3a91ecfa9",
   "pdfReady": true,
-  "generatedAt": "2026-12-17T17:10:57.007Z",
-  "format": "PDF-Vector-Ref"
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1",
+      "pages": 64,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2: A Fertile Land",
+      "pages": 57,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3: The Hill Of The Generals",
+      "pages": 57,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4: Division Vs. Division Exercise",
+      "pages": 63,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5: When it Rains (Part 1)",
+      "pages": 50,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6: When it rains (Part 2)",
+      "pages": 54,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7: Enfangila Brigade",
+      "pages": 61,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Chapter 8: It Was Almost Like Yearning Love",
+      "pages": 65,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Chapter 9: The Fierce Boars",
+      "pages": 50,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Chapter 10: The War Plan",
+      "pages": 57,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Chapter 11: The Point Of No Return",
+      "pages": 61,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Chapter 12: The Accursed 12 Days",
+      "pages": 59,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Chapter 13: The Century Star",
+      "pages": 57,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "14",
+      "title": "Chapter 14: Launch Point",
+      "pages": 67,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Chapter 15: The Red-Eyed Vanguard",
+      "pages": 55,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "16",
+      "title": "Chapter 16: The Battle of Moria",
+      "pages": 63,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "17.1",
+      "title": "Chapter 17.1: The Wailing Jaws P.1",
+      "pages": 32,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "17.2",
+      "title": "Chapter 17.2: The Wailing Jaws P.2",
+      "pages": 43,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "18",
+      "title": "Chapter 18: The battle for Falmaria",
+      "pages": 44,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "19",
+      "title": "Chapter 19: the pursuit of falmaria",
+      "pages": 71,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "20",
+      "title": "Chapter 20: The Meaning of Being a King",
+      "pages": 60,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "21",
+      "title": "Chapter 21: The Meaning Of Being A king (part 2)",
+      "pages": 60,
+      "readableOnSite": true
+    }
+  ]
 }

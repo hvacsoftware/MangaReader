@@ -1,0 +1,44 @@
+{
+  "mangaId": "mv-al-98610",
+  "slug": "86eighty-six",
+  "title": "86―EIGHTY-SIX",
+  "author": "Asato Asato",
+  "totalChapters": 5,
+  "readableChapters": 5,
+  "mangadexId": "e45c1d6c-8070-4d40-b613-5b3e3dba61ea",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1: Fight! Magical Girls!",
+      "pages": 25,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2: This is \"Undertaker\"",
+      "pages": 27,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3: A Kind Heart",
+      "pages": 23,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4: The Legion and the Eighty-Six",
+      "pages": 29,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5: Beyond One's Thoughts",
+      "pages": 25,
+      "readableOnSite": true
+    }
+  ]
+}

@@ -1,10 +1,146 @@
 {
   "mangaId": "oa-little-nemo-slumberland",
+  "slug": "little-nemo-in-slumberland-1905",
   "title": "Little Nemo in Slumberland (1905–1914)",
   "author": "Winsor McCay",
   "totalChapters": 22,
+  "readableChapters": 22,
   "mangadexId": null,
   "pdfReady": true,
-  "generatedAt": "2026-12-17T17:10:57.005Z",
-  "format": "PDF-Vector-Ref"
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Part 1: Pages 1–20",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Part 2: Pages 21–40",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Part 3: Pages 41–60",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Part 4: Pages 61–80",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Part 5: Pages 81–100",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Part 6: Pages 101–120",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Part 7: Pages 121–140",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Part 8: Pages 141–160",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Part 9: Pages 161–180",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Part 10: Pages 181–200",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Part 11: Pages 201–220",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Part 12: Pages 221–240",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Part 13: Pages 241–260",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "14",
+      "title": "Part 14: Pages 261–280",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Part 15: Pages 281–300",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "16",
+      "title": "Part 16: Pages 301–320",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "17",
+      "title": "Part 17: Pages 321–340",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "18",
+      "title": "Part 18: Pages 341–360",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "19",
+      "title": "Part 19: Pages 361–380",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "20",
+      "title": "Part 20: Pages 381–400",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "21",
+      "title": "Part 21: Pages 401–420",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "22",
+      "title": "Part 22: Pages 421–421",
+      "pages": 1,
+      "readableOnSite": true
+    }
+  ]
 }

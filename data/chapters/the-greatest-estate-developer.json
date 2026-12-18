@@ -1,0 +1,58 @@
+{
+  "slug": "the-greatest-estate-developer",
+  "id": "mv-al-140407",
+  "title": "The Greatest Estate Developer",
+  "mangadexId": "d7f56ace-cd30-48b9-8b64-afeca0077fca",
+  "anilistId": 140407,
+  "officialPlatform": "WEBTOON",
+  "officialUrl": "https://www.webtoons.com/en/fantasy/the-greatest-estate-developer/list?title_no=3596",
+  "totalChapters": 223,
+  "readableChapters": 3,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T18:08:45.325Z",
+  "chapters": [
+    {
+      "id": "57d6523d-30d4-4669-af31-21d663da2afb",
+      "chapter_number": "207",
+      "chapter_title": "Chapter 207",
+      "volume_number": "14",
+      "language_code": "en",
+      "publish_at": "2025-09-04T20:20:48+00:00",
+      "status": "published",
+      "page_count": 19,
+      "external_chapter_id": "57d6523d-30d4-4669-af31-21d663da2afb",
+      "external_url": null,
+      "scanlation_group": "Kraken Manga",
+      "source": "mangadex"
+    },
+    {
+      "id": "5b33ff31-5657-44d5-ad4f-f074e85b926c",
+      "chapter_number": "210",
+      "chapter_title": "Chapter 210",
+      "volume_number": "14",
+      "language_code": "en",
+      "publish_at": "2025-09-25T20:23:55+00:00",
+      "status": "published",
+      "page_count": 30,
+      "external_chapter_id": "5b33ff31-5657-44d5-ad4f-f074e85b926c",
+      "external_url": null,
+      "scanlation_group": "TeamShadowi",
+      "source": "mangadex"
+    },
+    {
+      "id": "fff5b636-99a1-4a52-8145-faca1f8aadbd",
+      "chapter_number": "223.9",
+      "chapter_title": "Chapter 223.9: A Laborer (April Folklore)",
+      "volume_number": "15",
+      "language_code": "en",
+      "publish_at": "2026-04-01T11:17:34+00:00",
+      "status": "published",
+      "page_count": 3,
+      "external_chapter_id": "fff5b636-99a1-4a52-8145-faca1f8aadbd",
+      "external_url": null,
+      "scanlation_group": "Saucerer",
+      "source": "mangadex"
+    }
+  ]
+}

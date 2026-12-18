@@ -1,10 +1,164 @@
 {
   "mangaId": "mv-al-30657",
+  "slug": "real",
   "title": "Real",
   "author": "Takehiko Inoue",
   "totalChapters": 207,
+  "readableChapters": 275,
   "mangadexId": "366e544c-9474-4042-b767-d222fc51f001",
   "pdfReady": true,
-  "generatedAt": "2026-12-17T17:10:57.007Z",
-  "format": "PDF-Vector-Ref"
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "0",
+      "title": "Chapter 0: Prologue",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "1",
+      "title": "Chapter 1: Into Harm's Way",
+      "pages": 17,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2: Skirmish",
+      "pages": 17,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3: The Black and White Light",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4: Revenge",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6: Touching Liu Dao Lie",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7: Spilling Blood",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Chapter 8: Prophecy of Blood",
+      "pages": 17,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Chapter 9",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Chapter 10",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Chapter 11: Injustice",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Chapter 12: Encountering the First Lady",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Chapter 13: The Second Genius",
+      "pages": 17,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "14",
+      "title": "Chapter 14: Unable to Move",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Chapter 15: The Ley Line test",
+      "pages": 17,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "16",
+      "title": "Chapter 16: Genius vs Genius",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "17",
+      "title": "Chapter 17: Seeing the Hall",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "18",
+      "title": "Chapter 18: Golden Elixir",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "19",
+      "title": "Chapter 19: Cliff of Iron Spikes",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "20",
+      "title": "Chapter 20: Jun Ruo Lan's Ability",
+      "pages": 17,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "21",
+      "title": "Chapter 21: Deadly Shockwave",
+      "pages": 17,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "22",
+      "title": "Chapter 22: A Royal's Idea",
+      "pages": 17,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "23",
+      "title": "Chapter 23: Raking in the Big Bucks",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "24",
+      "title": "Chapter 24: Outer Disciples",
+      "pages": 16,
+      "readableOnSite": true
+    }
+  ]
 }

@@ -1,10 +1,164 @@
 {
   "mangaId": "mv-al-30051",
+  "slug": "slam-dunk",
   "title": "Slam Dunk",
   "author": "Takehiko Inoue",
   "totalChapters": 276,
+  "readableChapters": 277,
   "mangadexId": "319df2e2-e6a6-4e3a-a31c-68539c140a84",
   "pdfReady": true,
-  "generatedAt": "2026-12-17T17:10:57.006Z",
-  "format": "PDF-Vector-Ref"
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1: Sakuragi-kun",
+      "pages": 35,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2: Rukawa Kaede!",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3: Blood",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4: Gori",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5: For Love, I Will Win For Sure!",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6: Jam!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7: I am Basketballman",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Chapter 8: Sakuragi Joins!",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Chapter 9: Basics Are Important!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Chapter 10: The Afternoon Without Patience",
+      "pages": 25,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10.5",
+      "title": "Chapter 10.5: Hanamichi's Song of Broken Hearts",
+      "pages": 3,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Chapter 11: White Hair Buddha",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Chapter 12: Challenge With Real Power",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Chapter 13: Sky-Walker",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "14",
+      "title": "Chapter 14: New Power Generation",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Chapter 15: One Rainy Day",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "16",
+      "title": "Chapter 16: Skillful Guy",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "17",
+      "title": "Chapter 17: Judo Man",
+      "pages": 24,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "18",
+      "title": "Chapter 18: What I Am",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "19",
+      "title": "Chapter 19: Good Gorilla Humour",
+      "pages": 27,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "20",
+      "title": "Chapter 20: The Challenging Commoner's Shot",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "21",
+      "title": "Chapter 21: That Kind of Feeling",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "22",
+      "title": "Chapter 22: Have to be Cautious!!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "23",
+      "title": "Chapter 23: Not The Average Guy",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "24",
+      "title": "Chapter 24: The Day Before Tomorrow",
+      "pages": 17,
+      "readableOnSite": true
+    }
+  ]
 }

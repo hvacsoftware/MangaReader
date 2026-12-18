@@ -1,10 +1,32 @@
 {
   "mangaId": "oa-hokusai-albums",
+  "slug": "hokusai-gashiki-and-ekagami-albums",
   "title": "Hokusai Gashiki & Ekagami Woodblock Albums",
   "author": "Katsushika Hokusai",
   "totalChapters": 3,
+  "readableChapters": 3,
   "mangadexId": null,
   "pdfReady": true,
-  "generatedAt": "2026-12-17T17:10:57.006Z",
-  "format": "PDF-Vector-Ref"
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Album 1: Hokusai Gashiki (1819)",
+      "pages": 26,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Album 2: Hokusai Ekagami (1858)",
+      "pages": 31,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Album 3: Hokusai Shashin Gafu (1814)",
+      "pages": 19,
+      "readableOnSite": true
+    }
+  ]
 }

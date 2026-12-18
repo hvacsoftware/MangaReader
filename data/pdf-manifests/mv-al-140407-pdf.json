@@ -1,10 +1,32 @@
 {
   "mangaId": "mv-al-140407",
+  "slug": "the-greatest-estate-developer",
   "title": "The Greatest Estate Developer",
-  "author": "Baek-Gyeong Mun",
+  "author": "Hyeon-Min Lee",
   "totalChapters": 223,
+  "readableChapters": 3,
   "mangadexId": "d7f56ace-cd30-48b9-8b64-afeca0077fca",
   "pdfReady": true,
-  "generatedAt": "2026-12-17T17:10:57.006Z",
-  "format": "PDF-Vector-Ref"
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "207",
+      "title": "Chapter 207",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "210",
+      "title": "Chapter 210",
+      "pages": 30,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "223.9",
+      "title": "Chapter 223.9: A Laborer (April Folklore)",
+      "pages": 3,
+      "readableOnSite": true
+    }
+  ]
 }

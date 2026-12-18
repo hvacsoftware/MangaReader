@@ -1,0 +1,164 @@
+{
+  "mangaId": "gantz",
+  "slug": "gantz",
+  "title": "Gantz",
+  "author": "Hiroya Oku",
+  "totalChapters": 383,
+  "readableChapters": 94,
+  "mangadexId": "c37d93a8-9c50-49b3-bd71-143937f4288e",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1",
+      "pages": 42,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3: The Time Draws Near as the Ball Sings",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4: The Sign of Battle",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5: A Glimpse into Hell",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6: Awakening",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7: Sword Fight",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Chapter 8: Footsteps",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Chapter 9: Like a Monstrous Mountain",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Chapter 10: Coordinated Attack",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Chapter 11: Demon Brothers",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Chapter 12: 2 Vs. 2",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Chapter 13: A Bad Feeling",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "14",
+      "title": "Chapter 14: Turning Swallow Strike",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Chapter 15: Amputation",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "16",
+      "title": "Chapter 16: Instant Defeat",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "17",
+      "title": "Chapter 17: The Dark Steel Legion",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "18",
+      "title": "Chapter 18: Trampling Equipment",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "19",
+      "title": "Chapter 19: Points Contest",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "20",
+      "title": "Chapter 20: Respective Daybreaks",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "21",
+      "title": "Chapter 21: Gambling",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "22",
+      "title": "Chapter 22: Newcomers",
+      "pages": 25,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "23",
+      "title": "Chapter 23: Cleanup After a Major Fire",
+      "pages": 26,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "24",
+      "title": "Chapter 24: A Lot of Deaths",
+      "pages": 26,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "25",
+      "title": "Chapter 25: Nio Statue",
+      "pages": 26,
+      "readableOnSite": true
+    }
+  ]
+}

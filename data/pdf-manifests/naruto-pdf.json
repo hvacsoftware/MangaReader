@@ -1,0 +1,164 @@
+{
+  "mangaId": "naruto",
+  "slug": "naruto",
+  "title": "Naruto",
+  "author": "Masashi Kishimoto",
+  "totalChapters": 700,
+  "readableChapters": 38,
+  "mangadexId": "a787b10a-02d0-46c0-8236-0d01d69ad4a3",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1: Uzumaki Naruto!!",
+      "pages": 58,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2: Konohamaru!!",
+      "pages": 23,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3: Sasuke Uchiha!!",
+      "pages": 25,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4: Kakashi Hatake!!",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5: Unpreparedness is One's Greatest Enemy!!",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6: Only for Sasuke…!!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7: Kakashi's Conclusion",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Chapter 8: And That's Why You're Disqualified!!",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Chapter 9: The Worst Client",
+      "pages": 24,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Chapter 10: The Second Critter",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Chapter 11: Disembarking…!!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Chapter 12: This is the End!!",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Chapter 13: I'm a Ninja!!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Chapter 15: The Sharingan Revived!!",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "16",
+      "title": "Chapter 16: Who are You?!",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "17",
+      "title": "Chapter 17: Preparing for Battle!!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "18",
+      "title": "Chapter 18: The Training Commences",
+      "pages": 23,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "19",
+      "title": "Chapter 19: A Symbol of Courage",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "20",
+      "title": "Chapter 20: The Country that Had a Hero…!!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "21",
+      "title": "Chapter 21: Encounter in the Forest…!!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "22",
+      "title": "Chapter 22: A Rival Appears!!",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "23",
+      "title": "Chapter 23: Two Assaults…!!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "24",
+      "title": "Chapter 24: Speed!!",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "25",
+      "title": "Chapter 25: For the Sake of Dreams…!!",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "27",
+      "title": "Chapter 27: Awakening…!!",
+      "pages": 19,
+      "readableOnSite": true
+    }
+  ]
+}

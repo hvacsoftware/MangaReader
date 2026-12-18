@@ -1,10 +1,13 @@
 {
   "mangaId": "mv-al-64053",
+  "slug": "umineko-when-they-cry-episode-8-twilight-of-the-golden-witch",
   "title": "Umineko When They Cry Episode 8: Twilight of the Golden Witch",
   "author": "Ryukishi07",
   "totalChapters": 42,
+  "readableChapters": 0,
   "mangadexId": "0d31587d-cec8-4bb6-89dd-cb0e4dde5b14",
-  "pdfReady": true,
-  "generatedAt": "2026-12-17T17:10:57.006Z",
-  "format": "PDF-Vector-Ref"
+  "pdfReady": false,
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": []
 }

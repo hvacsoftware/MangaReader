@@ -1,0 +1,50 @@
+{
+  "mangaId": "mv-e896c48c",
+  "slug": "chainsaw-man",
+  "title": "Chainsaw Man",
+  "author": "Tatsuki Fujimoto",
+  "totalChapters": 232,
+  "readableChapters": 6,
+  "mangadexId": "e896c48c-3150-437d-ba57-d8567eb399ae",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1: Dog And Chainsaw",
+      "pages": 57,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2: The Place Where Pochita Is",
+      "pages": 25,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3: Arrival in Tokyo",
+      "pages": 23,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4: Power",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5: A WAY TO TOUCH SOME BOOBS",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6: Setting to Work",
+      "pages": 19,
+      "readableOnSite": true
+    }
+  ]
+}

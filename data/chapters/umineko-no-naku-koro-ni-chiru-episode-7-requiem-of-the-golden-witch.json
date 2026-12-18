@@ -1,0 +1,30 @@
+{
+  "slug": "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch",
+  "id": "mv-al-146747",
+  "title": "Umineko no Naku Koro ni Chiru Episode 7: Requiem of the Golden Witch",
+  "mangadexId": "cee1a059-dc4e-42d6-b96a-fa0253b7accd",
+  "anilistId": 146747,
+  "officialPlatform": null,
+  "officialUrl": null,
+  "totalChapters": 1,
+  "readableChapters": 1,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T18:08:45.325Z",
+  "chapters": [
+    {
+      "id": "4f8b6bab-6fc0-41d1-a4a9-ba10a977983a",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1: Lời hứa",
+      "volume_number": "1",
+      "language_code": "vi",
+      "publish_at": "2026-05-18T00:06:52+00:00",
+      "status": "published",
+      "page_count": 46,
+      "external_chapter_id": "4f8b6bab-6fc0-41d1-a4a9-ba10a977983a",
+      "external_url": null,
+      "scanlation_group": "All For Manga Group",
+      "source": "mangadex"
+    }
+  ]
+}

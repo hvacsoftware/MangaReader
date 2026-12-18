@@ -1,10 +1,164 @@
 {
   "mangaId": "oa-pepper-and-carrot",
+  "slug": "pepper-and-carrot",
   "title": "Pepper&Carrot",
   "author": "David Revoy",
   "totalChapters": 39,
+  "readableChapters": 39,
   "mangadexId": null,
   "pdfReady": true,
-  "generatedAt": "2026-12-17T17:10:57.006Z",
-  "format": "PDF-Vector-Ref"
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Episode 1: Potion of Flight",
+      "pages": 5,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Episode 2: Rainbow potions",
+      "pages": 7,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Episode 3: The secret ingredients",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Episode 4: Stroke of genius",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Episode 5: Special holiday episode",
+      "pages": 6,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Episode 6: The Potion Contest",
+      "pages": 11,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Episode 7: The Wish",
+      "pages": 7,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Episode 8: Pepper s Birthday Party",
+      "pages": 8,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Episode 9: The Remedy",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Episode 10: Summer Special",
+      "pages": 7,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Episode 11: The Witches of Chaosah",
+      "pages": 8,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Episode 12: Autumn Clearout",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Episode 13: The Pyjama Party",
+      "pages": 8,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "14",
+      "title": "Episode 14: The Dragon s Tooth",
+      "pages": 8,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Episode 15: The Crystal Ball",
+      "pages": 10,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "16",
+      "title": "Episode 16: The Sage of the Mountain",
+      "pages": 8,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "17",
+      "title": "Episode 17: A Fresh Start",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "18",
+      "title": "Episode 18: The Encounter",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "19",
+      "title": "Episode 19: Pollution",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "20",
+      "title": "Episode 20: The Picnic",
+      "pages": 8,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "21",
+      "title": "Episode 21: The Magic Contest",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "22",
+      "title": "Episode 22: The Voting System",
+      "pages": 12,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "23",
+      "title": "Episode 23: Take a Chance",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "24",
+      "title": "Episode 24: The Unity Tree",
+      "pages": 9,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "25",
+      "title": "Episode 25: There are no Shortcuts",
+      "pages": 11,
+      "readableOnSite": true
+    }
+  ]
 }

@@ -1,10 +1,164 @@
 {
   "mangaId": "mv-al-30013",
+  "slug": "one-piece",
   "title": "One Piece",
   "author": "Eiichirou Oda",
   "totalChapters": 1130,
+  "readableChapters": 761,
   "mangadexId": "a2c1d849-af05-4bbc-b2a7-866ebb10331f",
   "pdfReady": true,
-  "generatedAt": "2026-12-17T17:10:57.006Z",
-  "format": "PDF-Vector-Ref"
+  "generatedAt": "2026-12-18T18:08:45.325Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1: ROMANCE DAWN -Dawn of Adventure-",
+      "pages": 55,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2: That Boy \"The Straw Hat Wearing Luffy\"",
+      "pages": 25,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3: Pirate Hunter Zoro Enters",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4: Marine Captain \"Axe Arm Morgan\"",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5: The Pirate King and The Great Swordsman",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6: The First Crew Member",
+      "pages": 23,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7: Friends",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Chapter 8: Nami Enters",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Chapter 9: Evil Woman",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Chapter 10: The Incident at the Bar",
+      "pages": 24,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Chapter 11: Flee",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Chapter 12: The Dog",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Chapter 13: Treasure",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "14",
+      "title": "Chapter 14: Reckless!!",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Chapter 15: GONG",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "16",
+      "title": "Chapter 16: VERSUS!! The Buggy Pirate Crew",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "17",
+      "title": "Chapter 17: Difference in Skill",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "18",
+      "title": "Chapter 18: Buggy, \"The Clown Pirate\"",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "19",
+      "title": "Chapter 19: Devil Fruit",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "20",
+      "title": "Chapter 20: A Thief's Philosophy",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "21",
+      "title": "Chapter 21: Village",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "22",
+      "title": "Chapter 22: You Are a Rare and Precious Animal Too",
+      "pages": 30,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "23",
+      "title": "Chapter 23: Captain Usopp Enters",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "24",
+      "title": "Chapter 24: Things That You Can't Lie About",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "25",
+      "title": "Chapter 25: 800 Lies",
+      "pages": 20,
+      "readableOnSite": true
+    }
+  ]
 }
