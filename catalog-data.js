@@ -18930,10 +18930,11 @@ const MANGA_DATABASE = [
     "synopsis": "After his father remarries, Yuuta suddenly finds himself with a new stepsister: Saki, the greatest beauty at school. Neither of them is sure how to act around the other at first, but the two gradually grow more comfortable living together. Slowly, cautiously, patiently, two strangers become more. So begins an unlikely love story.   (Source: Yen Press)",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 53,
+    "readableChapters": 54,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "days-with-my-stepsister"
+    "slug": "days-with-my-stepsister",
+    "syncedAt": "2026-12-18T16:26:23.524Z"
   },
   {
     "id": "mv-al-126559",
@@ -20676,10 +20677,11 @@ const MANGA_DATABASE = [
     "synopsis": "Hatori Chise has lived most of her short 15-year life full of neglect and abuse, and devoid of love. With no familial warmth, she's had more than her share of troubles and pitfalls. Just when it seems like life can't get any worse, she's now being sold at a slave auction! When a cloaked man, with the head of a beast' skull and wielding strange powers, purchases her, Chise’s life will never be the same again.  The man is a a sorcerer of great power, a kindly magus who frees Chise and then makes a",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 117,
+    "readableChapters": 118,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "the-ancient-magus-bride"
+    "slug": "the-ancient-magus-bride",
+    "syncedAt": "2026-12-18T16:26:23.524Z"
   },
   {
     "id": "mv-al-99757",
