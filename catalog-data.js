@@ -7540,11 +7540,11 @@ const MANGA_DATABASE = [
     "synopsis": "Mi-Ae is just a normal middle school girl trying to survive school. She likes reading comics, the pop group “The Fire Boys”, and karaoke. One day, a boy she used to know transfers to her school and begins to stir up trouble. No matter what she does, it seems he just doesn’t appreciate her efforts to get to know him. What’s up with that?  (Source: WEBTOONS)",
     "language": "ko",
     "readStatus": "partial",
-    "readableChapters": 6,
+    "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "3",
     "slug": "after-school-lessons-for-unripe-apples",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T12:35:37.537Z"
   },
   {
     "id": "mv-al-159441",
@@ -32964,10 +32964,11 @@ const MANGA_DATABASE = [
     "synopsis": "For the love of all things otaku--anime, video games, figures, you name it! Power-pedaling Sakamichi Onoda has long been conquering the steepest slopes and regularly making the ninety-kilometer round-trip to Akihabara on a mommy bike!! But when his bike commute to his new high school lands him in a confrontation with the serious first-year road racer Imaizumi, Onoda has a major showdown on his hands! Can this meek geek really out-pedal the future ace of the school road-racing team?!  (Source: Ye",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 732,
+    "readableChapters": 733,
     "externalChapters": 0,
     "firstReadableCh": "0",
-    "slug": "yowamushi-pedal"
+    "slug": "yowamushi-pedal",
+    "syncedAt": "2026-12-18T12:35:37.537Z"
   },
   {
     "id": "mv-al-53898",
