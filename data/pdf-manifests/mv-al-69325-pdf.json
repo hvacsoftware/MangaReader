@@ -1,0 +1,20 @@
+{
+  "mangaId": "mv-al-69325",
+  "slug": "erased",
+  "title": "Erased",
+  "author": "Kei Sanbe",
+  "totalChapters": 49,
+  "readableChapters": 1,
+  "mangadexId": "d9c0ae71-ae8d-47ec-b336-5dde7e3c7006",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1",
+      "pages": 41,
+      "readableOnSite": true
+    }
+  ]
+}

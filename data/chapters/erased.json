@@ -1,0 +1,30 @@
+{
+  "slug": "erased",
+  "id": "mv-al-69325",
+  "title": "Erased",
+  "mangadexId": "d9c0ae71-ae8d-47ec-b336-5dde7e3c7006",
+  "anilistId": 69325,
+  "officialPlatform": "Yen Press",
+  "officialUrl": "https://yenpress.com/series/erased",
+  "totalChapters": 49,
+  "readableChapters": 1,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "a7b8a038-8aba-42e0-844c-605899d2f079",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2025-10-18T18:41:39+00:00",
+      "status": "published",
+      "page_count": 41,
+      "external_chapter_id": "a7b8a038-8aba-42e0-844c-605899d2f079",
+      "external_url": null,
+      "scanlation_group": "Huffly Parfait Scans",
+      "source": "mangadex"
+    }
+  ]
+}

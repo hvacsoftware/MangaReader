@@ -1,0 +1,27 @@
+{
+  "syncedAt": "2026-12-18T04:38:43.318Z",
+  "totalUrlsInGscBatch": 92,
+  "canonicalSeriesSynced": 1,
+  "legacyRedirects": {
+    "hokusai-manga-the-sketchbooks-of-hokusai": "/manga/hokusai-manga-sketchbooks",
+    "tokyo-ghoul-63327": "/manga/tokyo-ghoul"
+  },
+  "summary": {
+    "withSyncedChapters": 1,
+    "readableOnSite": 0,
+    "externalOnly": 1,
+    "officialCatalogOnly": 0
+  },
+  "items": [
+    {
+      "index": 1,
+      "slug": "tokyo-ghoul",
+      "title": "Tokyo Ghoul",
+      "source": "mangadex",
+      "syncedChapters": 5,
+      "readableOnSite": 0,
+      "externalLinks": 5,
+      "officialPlatform": "MANGA Plus"
+    }
+  ]
+}

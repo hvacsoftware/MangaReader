@@ -1,0 +1,44 @@
+{
+  "mangaId": "mv-59f47645",
+  "slug": "tokyo-ghoul",
+  "title": "Tokyo Ghoul",
+  "author": "Sui Ishida",
+  "totalChapters": 179,
+  "readableChapters": 0,
+  "mangadexId": "6a1d1cb1-ecd5-40d9-89ff-9d88e40b136b",
+  "pdfReady": false,
+  "generatedAt": "2026-12-18T04:38:43.318Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1: Tragedy",
+      "pages": 0,
+      "readableOnSite": false
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2: Oddity",
+      "pages": 0,
+      "readableOnSite": false
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3: Worst",
+      "pages": 0,
+      "readableOnSite": false
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4: Coffee",
+      "pages": 0,
+      "readableOnSite": false
+    },
+    {
+      "chapter": "143",
+      "title": "Chapter 143: [Memorial]",
+      "pages": 0,
+      "readableOnSite": false
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "mangaId": "oa-hokusai-manga",
+  "slug": "hokusai-manga-sketchbooks",
+  "title": "Hokusai Manga (The Sketchbooks of Hokusai)",
+  "author": "Katsushika Hokusai",
+  "totalChapters": 7,
+  "readableChapters": 7,
+  "mangadexId": null,
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Volume 1: Sketchbooks of Hokusai",
+      "pages": 60,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Volume 2: Figures & Folklore",
+      "pages": 68,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Volume 3: Customs & Everyday Life",
+      "pages": 66,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Volume 7: Landscapes & Elements",
+      "pages": 66,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Volume 9: Historical Heroes",
+      "pages": 68,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Volume 10: Legends & Magic",
+      "pages": 62,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Volume 13: Flora, Fauna & Warriors",
+      "pages": 66,
+      "readableOnSite": true
+    }
+  ]
+}

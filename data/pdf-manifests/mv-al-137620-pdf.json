@@ -1,0 +1,26 @@
+{
+  "mangaId": "mv-al-137620",
+  "slug": "bleach-special-one-shot",
+  "title": "Bleach: Special One-Shot",
+  "author": "Tite Kubo",
+  "totalChapters": 2,
+  "readableChapters": 1,
+  "mangadexId": "ae899d60-2703-4f72-86a2-a6b962bd4826",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1: 獄頤鳴鳴篇",
+      "pages": 1,
+      "readableOnSite": false
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2",
+      "pages": 72,
+      "readableOnSite": true
+    }
+  ]
+}

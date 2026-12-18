@@ -1,0 +1,56 @@
+{
+  "mangaId": "mv-al-173934",
+  "slug": "ascendance-of-a-bookworm-hannelores-fifth-year-at-the-royal-academy",
+  "title": "Ascendance of a Bookworm: Hannelore’s Fifth Year at the Royal Academy",
+  "author": "Miya Kazuki",
+  "totalChapters": 7,
+  "readableChapters": 7,
+  "mangadexId": "84db59ae-0555-4de1-9f5c-a80c779729d1",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1",
+      "pages": 29,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2",
+      "pages": 30,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3",
+      "pages": 28,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4",
+      "pages": 35,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5",
+      "pages": 31,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6",
+      "pages": 25,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7",
+      "pages": 23,
+      "readableOnSite": true
+    }
+  ]
+}

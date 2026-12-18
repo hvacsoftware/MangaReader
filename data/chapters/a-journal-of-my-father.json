@@ -1,0 +1,30 @@
+{
+  "slug": "a-journal-of-my-father",
+  "id": "mv-al-40179",
+  "title": "A Journal Of My Father",
+  "mangadexId": "55f04818-b37c-4022-8d20-b936b62301f9",
+  "anilistId": 40179,
+  "officialPlatform": "Official Site",
+  "officialUrl": "http://www.ponentmon.com/comic-books-english/taniguchi/father/index.html",
+  "totalChapters": 12,
+  "readableChapters": 1,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "382cc571-a3db-4ce2-9f37-ab3095accb58",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2026-02-05T15:34:30+00:00",
+      "status": "published",
+      "page_count": 57,
+      "external_chapter_id": "382cc571-a3db-4ce2-9f37-ab3095accb58",
+      "external_url": null,
+      "scanlation_group": "Abysscans",
+      "source": "mangadex"
+    }
+  ]
+}

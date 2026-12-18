@@ -1,0 +1,58 @@
+{
+  "slug": "on-the-way-to-meet-mom",
+  "id": "mv-al-187189",
+  "title": "On the Way to Meet Mom",
+  "mangadexId": "8b8102da-c875-4dae-a79c-c62e817ff3f5",
+  "anilistId": 187189,
+  "officialPlatform": "Yen Press",
+  "officialUrl": "https://yenpress.com/series/on-the-way-to-meet-mom",
+  "totalChapters": 53,
+  "readableChapters": 3,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "ed6a5491-d1bf-40be-bbc5-8be5cc222f90",
+      "chapter_number": "21",
+      "chapter_title": "Chapter 21",
+      "volume_number": "2",
+      "language_code": "en",
+      "publish_at": "2025-03-22T15:23:23+00:00",
+      "status": "published",
+      "page_count": 16,
+      "external_chapter_id": "ed6a5491-d1bf-40be-bbc5-8be5cc222f90",
+      "external_url": null,
+      "scanlation_group": "exe scans",
+      "source": "mangadex"
+    },
+    {
+      "id": "4a319c0d-e3a3-4ecc-bc00-7d883519d6f4",
+      "chapter_number": "25",
+      "chapter_title": "Chapter 25",
+      "volume_number": "2",
+      "language_code": "en",
+      "publish_at": "2025-04-15T11:10:46+00:00",
+      "status": "published",
+      "page_count": 12,
+      "external_chapter_id": "4a319c0d-e3a3-4ecc-bc00-7d883519d6f4",
+      "external_url": null,
+      "scanlation_group": null,
+      "source": "mangadex"
+    },
+    {
+      "id": "db2d982b-d7f9-456d-8bbe-1c6906ee893e",
+      "chapter_number": "25.5",
+      "chapter_title": "Chapter 25.5",
+      "volume_number": "2",
+      "language_code": "en",
+      "publish_at": "2025-04-21T14:27:17+00:00",
+      "status": "published",
+      "page_count": 1,
+      "external_chapter_id": "db2d982b-d7f9-456d-8bbe-1c6906ee893e",
+      "external_url": null,
+      "scanlation_group": null,
+      "source": "mangadex"
+    }
+  ]
+}

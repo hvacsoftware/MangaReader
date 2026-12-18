@@ -456,55 +456,67 @@ async function fetchApiChapters(mangaId) {
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
-  // 1. Render initial editorial widgets & catalog immediately (non-blocking first paint)
-  initTokyoSyncClock();
-  renderTagChips();
-  initHomeEditorialWidgets();
-  renderCatalog();
-  updateCatalogResultsCount();
+  // 1. Render editorial widgets & catalog only when directory section is present in DOM (fast boot on /manga/*.html)
+  const hasDirSection = Boolean(document.getElementById("directorySection"));
+  if (hasDirSection) {
+    initTokyoSyncClock();
+    renderTagChips();
+    initHomeEditorialWidgets();
+    renderCatalog();
+    updateCatalogResultsCount();
+  }
   setupEventListeners();
 
-  // Set initial breadcrumb: Home > Directory
-  updateBreadcrumb([
-    { label: "Managaa", action: "window.scrollTo({top:0,behavior:'smooth'})" },
-    { label: "Manga Directory" }
-  ]);
-
-  // 2. Initialize Web Worker Search Engine immediately
-  try {
-    AppState.searchWorker = new Worker("/search-worker.js");
-    AppState.searchWorker.postMessage({
-      action: "INIT_DATABASE",
-      payload: MANGA_DATABASE
-    });
-
-    AppState.searchWorker.onmessage = (e) => {
-      if (e.data.action === "FILTER_RESULTS") {
-        let results = e.data.results;
-        if (AppState.activeDailySchedule && AppState.activeDailySchedule !== "All") {
-          let target = AppState.activeDailySchedule;
-          if (target === "Today") {
-            const days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-            target = days[new Date().getDay()];
-          }
-          if (target === "Archive") {
-            results = results.filter(m => m.releaseDay === "Archive");
-          } else {
-            results = results.filter(m => m.releaseDay === target);
-          }
-        }
-        AppState.filteredManga = results;
-        AppState.catalogPage = 1;
-        renderCatalog();
-        updateCatalogResultsCount();
-      }
-    };
-  } catch (err) {
-    console.warn("Worker not supported on local file protocol, using main thread fallback.");
+  // Set initial breadcrumb only when not on SSR series page
+  if (!/^\/(manga|series)\//.test(window.location?.pathname || "")) {
+    updateBreadcrumb([
+      { label: "Managaa", action: "window.scrollTo({top:0,behavior:'smooth'})" },
+      { label: "Manga Directory" }
+    ]);
   }
 
-  // 3. Dispatch deep links immediately after catalog index is ready
+  // 2. Dispatch deep links immediately after catalog index is ready
   handleInitialRoute();
+
+  // 3. Initialize Web Worker Search Engine lazily during browser idle time so initial paint & INP stay instant
+  const initSearchWorkerLazy = () => {
+    try {
+      AppState.searchWorker = new Worker("/search-worker.js");
+      AppState.searchWorker.postMessage({
+        action: "INIT_DATABASE",
+        payload: MANGA_DATABASE
+      });
+
+      AppState.searchWorker.onmessage = (e) => {
+        if (e.data.action === "FILTER_RESULTS") {
+          let results = e.data.results;
+          if (AppState.activeDailySchedule && AppState.activeDailySchedule !== "All") {
+            let target = AppState.activeDailySchedule;
+            if (target === "Today") {
+              const days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+              target = days[new Date().getDay()];
+            }
+            if (target === "Archive") {
+              results = results.filter(m => m.releaseDay === "Archive");
+            } else {
+              results = results.filter(m => m.releaseDay === target);
+            }
+          }
+          AppState.filteredManga = results;
+          AppState.catalogPage = 1;
+          renderCatalog();
+          updateCatalogResultsCount();
+        }
+      };
+    } catch (err) {
+      console.warn("Worker not supported on local file protocol, using main thread fallback.");
+    }
+  };
+  if (typeof requestIdleCallback === "function") {
+    requestIdleCallback(initSearchWorkerLazy, { timeout: 1200 });
+  } else {
+    setTimeout(initSearchWorkerLazy, 150);
+  }
 
   // 4. Register PWA Service Worker
   if ("serviceWorker" in navigator) {
@@ -557,11 +569,11 @@ function handleInitialRoute() {
     return;
   }
 
-  // 1a. Clean SEO Reader URL: /manga/:slug/chapter-:num (or /chapter/:num or /:num)
-  const readerPathMatch = (window.location.pathname || "").match(/^\/(manga|series)\/([^/]+)\/(?:chapter-?|ch-?|)(\d+)/i);
+  // 1a. Clean SEO Reader URL: /manga/:slug/chapter-:num (supports decimals like 61.5)
+  const readerPathMatch = (window.location.pathname || "").match(/^\/(manga|series)\/([^/]+)\/(?:chapter-?|ch-?|)(\d+(?:\.\d+)?)/i);
   if (readerPathMatch) {
     const slugFromPath = decodeURIComponent(readerPathMatch[2]).trim();
-    const chNum = parseInt(readerPathMatch[3], 10) || 1;
+    const chNum = readerPathMatch[3] || "1";
     const manga = getMangaById(slugFromPath);
     if (manga) {
       openMangaDetails(manga.id);
@@ -1751,6 +1763,13 @@ function resolveOfficialPublisher(manga) {
       anilistUrl
     };
   }
+  if (manga.officialUrl) {
+    return {
+      publisherName: manga.officialPlatform || 'Official Publisher',
+      publisherUrl: manga.officialUrl,
+      anilistUrl
+    };
+  }
 
   const KODANSHA_IDS = new Set(["mv-al-87395","mv-al-118371","mv-al-98263","mv-al-86569","mv-al-107237","attack-on-titan","mv-al-86099","mv-al-94490","mv-al-53390","mv-al-86355","mv-al-169272","mv-al-33575","mv-al-86399","mv-al-101311","mv-al-30401","mv-al-106130","mv-al-54692","mv-al-122063","mv-al-86279","mv-al-105332","mv-al-99757","mv-al-135083","mv-al-47904","mv-al-97830","mv-al-43897","mv-al-41243","mv-al-85199","mv-al-99346","mv-al-125116","fairy-tail","heroic-legend-of-arslan","tokyo-revengers"]);
   const MANGAUP_IDS = new Set(["mv-al-54875","mv-al-98741","mv-al-42854","mv-al-59211","mv-al-108946","mv-al-106176","mv-al-138928","mv-al-114531","mv-al-105865","mv-al-106531","mv-al-40010"]);
@@ -2838,10 +2857,10 @@ function openMangaDetails(mangaId) {
   const serSec = document.getElementById("seriesSection");
 
   // If dedicated series section exists in DOM, switch to full-page view
-  if (dirSec && serSec) {
+  if (serSec) {
     document.documentElement.setAttribute("data-view", "series");
     if (landSec) landSec.style.display = "none";
-    dirSec.style.display = "none";
+    if (dirSec) dirSec.style.display = "none";
     serSec.style.display = "block";
     swapHeadingTag("landingMainH1", "h2");
     swapHeadingTag("catalogMainH1", "h2");
@@ -2893,12 +2912,16 @@ function showLandingGateway(pushPath = true) {
   const landSec = document.getElementById("landingGatewaySection");
   const dirSec = document.getElementById("directorySection");
   const serSec = document.getElementById("seriesSection");
+  if (!landSec) {
+    window.location.href = "/";
+    return;
+  }
   if (serSec) {
     serSec.style.display = "none";
     serSec.innerHTML = "";
   }
   if (dirSec) dirSec.style.display = "none";
-  if (landSec) landSec.style.display = "block";
+  landSec.style.display = "block";
   document.documentElement.setAttribute("data-view", "landing");
   swapHeadingTag("catalogMainH1", "h2");
   swapHeadingTag("landingMainH1", "h1");
@@ -2917,12 +2940,16 @@ function showCatalogView(pushPath = true) {
   const landSec = document.getElementById("landingGatewaySection");
   const dirSec = document.getElementById("directorySection");
   const serSec = document.getElementById("seriesSection");
+  if (!dirSec) {
+    window.location.href = "/home";
+    return;
+  }
   if (serSec) {
     serSec.style.display = "none";
     serSec.innerHTML = "";
   }
   if (landSec) landSec.style.display = "none";
-  if (dirSec) dirSec.style.display = "block";
+  dirSec.style.display = "block";
   document.documentElement.setAttribute("data-view", "directory");
   swapHeadingTag("landingMainH1", "h2");
   swapHeadingTag("catalogMainH1", "h1");
@@ -2950,6 +2977,10 @@ function enterMangaDirectory() {
 }
 
 function enterDirectoryToSection(sectionId) {
+  if (!document.getElementById("directorySection")) {
+    window.location.href = `/home#${encodeURIComponent(sectionId)}`;
+    return;
+  }
   showCatalogView(true);
   setTimeout(() => {
     document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" });
@@ -3096,7 +3127,7 @@ function renderSeriesPage(manga) {
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
             Start Reading Ch. ${escapeHtml(String(startCh))}
           </button>` : `
-          <a id="seriesPrimaryReadBtn" class="btn-primary-glow btn-series-start" href="${publisherUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;">
+          <a id="seriesPrimaryReadBtn" class="btn-primary-glow btn-series-start" href="${publisherUrl}" target="_blank" rel="noopener noreferrer nofollow" style="text-decoration:none;display:inline-flex;align-items:center;">
             Read on ${escapeHtml(publisherName)} ↗
           </a>`}
 
@@ -3184,20 +3215,20 @@ function renderSeriesPage(manga) {
       <ul>
         <li><strong>Format &amp; Demographic:</strong> ${escapeHtml(manga.type)} • ${escapeHtml(manga.demographic)}</li>
         <li><strong>Release Status:</strong> ${isOngoing ? "Ongoing Weekly Serialization" : "Completed Series Archive"}</li>
-        <li><strong>Official Publisher Platform:</strong> <a href="${publisherUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(publisherName)} ↗</a></li>
+        <li><strong>Official Publisher Platform:</strong> <a href="${publisherUrl}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(publisherName)} ↗</a></li>
         <li><strong>Reader Rating:</strong> ★ ${manga.rating} / 5 across ${resolvedTotalCh} chapters</li>
         <li><strong>Genres &amp; Themes:</strong> ${manga.genres.map(g => escapeHtml(g)).join(", ")}</li>
       </ul>
 
       <h3>How to Follow ${safeTitle} Legally &amp; Track Progress</h3>
       <ol>
-        <li>Open the <a href="${publisherUrl}" target="_blank" rel="noopener noreferrer">official ${escapeHtml(publisherName)} release page</a> to support the creators with licensed chapters.</li>
+        <li>Open the <a href="${publisherUrl}" target="_blank" rel="noopener noreferrer nofollow">official ${escapeHtml(publisherName)} release page</a> to support the creators with licensed chapters.</li>
         <li>Save <strong>${safeTitle}</strong> to your personal Managaa shelf to keep track of read chapters offline in your browser.</li>
-        <li>Explore curated recommendations and genre tags below to discover similar serialized stories.${anilistUrl ? ` Cross-reference full publication metadata on <a href="${anilistUrl}" target="_blank" rel="noopener noreferrer">AniList ↗</a>.` : ""}</li>
+        <li>Explore curated recommendations and genre tags below to discover similar serialized stories.${anilistUrl ? ` Cross-reference full publication metadata on <a href="${anilistUrl}" target="_blank" rel="noopener noreferrer nofollow">AniList ↗</a>.` : ""}</li>
       </ol>
 
       <div class="series-cta-row" style="margin-top:12px;">
-        <a class="btn-primary-glow" href="${publisherUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:inline-flex; align-items:center;">Read on ${escapeHtml(publisherName)} ↗</a>
+        <a class="btn-primary-glow" href="${publisherUrl}" target="_blank" rel="noopener noreferrer nofollow" style="text-decoration:none; display:inline-flex; align-items:center;">Read on ${escapeHtml(publisherName)} ↗</a>
         ${hasOnSiteReads
           ? `<button type="button" class="btn-shelf-trigger" onclick="openReader('${manga.id}', '${escapeHtml(String(startCh))}')">Open Chapter Reader</button>`
           : `<button type="button" class="btn-shelf-trigger" onclick="setMangaShelf('${manga.id}', 'reading')">Track in My Shelf</button>`}
@@ -3377,8 +3408,8 @@ async function _fetchAndRenderSeriesChapters(manga) {
           Managaa does not host copyrighted pages for <strong>${escapeHtml(manga.title)}</strong> because publisher rights restrict third-party chapter feeds (${Number(manga.totalChapters) || 0} chapters indexed in catalog).
         </p>
         <div style="display:flex; flex-wrap:wrap; gap:10px;">
-          <a class="btn-primary-glow" href="${publisherUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:inline-flex; align-items:center;">Read Officially on ${escapeHtml(publisherName)} ↗</a>
-          ${anilistUrl ? `<a class="btn-shelf-trigger" href="${anilistUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:inline-flex; align-items:center;">View AniList Entry ↗</a>` : ""}
+          <a class="btn-primary-glow" href="${publisherUrl}" target="_blank" rel="noopener noreferrer nofollow" style="text-decoration:none; display:inline-flex; align-items:center;">Read Officially on ${escapeHtml(publisherName)} ↗</a>
+          ${anilistUrl ? `<a class="btn-shelf-trigger" href="${anilistUrl}" target="_blank" rel="noopener noreferrer nofollow" style="text-decoration:none; display:inline-flex; align-items:center;">View AniList Entry ↗</a>` : ""}
         </div>
       </div>
     `;
@@ -3620,8 +3651,8 @@ if (typeof window !== "undefined" && typeof window.addEventListener === "functio
       if (manga) {
         const dirSec = document.getElementById("directorySection");
         const serSec = document.getElementById("seriesSection");
-        if (dirSec && serSec) {
-          dirSec.style.display = "none";
+        if (serSec) {
+          if (dirSec) dirSec.style.display = "none";
           serSec.style.display = "block";
           renderSeriesPage(manga);
           updateSeriesSEOMeta(manga);
@@ -3643,13 +3674,13 @@ if (typeof window !== "undefined" && typeof window.addEventListener === "functio
     const pathname = window.location ? window.location.pathname : "";
 
     // 1. Reader route: /manga/:slug/chapter-:num
-    const readerMatch = pathname.match(/^\/(manga|series)\/([^/]+)\/(?:chapter-?|ch-?|)(\d+)/i);
+    const readerMatch = pathname.match(/^\/(manga|series)\/([^/]+)\/(?:chapter-?|ch-?|)(\d+(?:\.\d+)?)/i);
     if (readerMatch) {
       const slug = decodeURIComponent(readerMatch[2]).trim();
-      const chNum = parseInt(readerMatch[3], 10) || 1;
+      const chNum = readerMatch[3] || "1";
       const manga = getMangaById(slug);
       if (manga) {
-        if (!AppState.activeReader.isOpen || AppState.activeReader.manga?.id !== manga.id || AppState.activeReader.chapterNumber !== chNum) {
+        if (!AppState.activeReader.isOpen || AppState.activeReader.manga?.id !== manga.id || String(AppState.activeReader.chapterNumber) !== String(chNum)) {
           openReader(manga.id, chNum);
         }
         return;
@@ -3671,8 +3702,8 @@ if (typeof window !== "undefined" && typeof window.addEventListener === "functio
       if (manga) {
         const dirSec = document.getElementById("directorySection");
         const serSec = document.getElementById("seriesSection");
-        if (dirSec && serSec) {
-          dirSec.style.display = "none";
+        if (serSec) {
+          if (dirSec) dirSec.style.display = "none";
           serSec.style.display = "block";
           renderSeriesPage(manga);
           updateSeriesSEOMeta(manga);
@@ -5234,12 +5265,8 @@ function renderLandingGateway() {
     .sort((a, b) => parseFloat(b.rating || 0) - parseFloat(a.rating || 0))
     .slice(0, 12);
 
-  if (stripsHost && topPicks.length > 0) {
-    stripsHost.innerHTML = topPicks.map(m => `
-      <div class="landing-poster-strip">
-        <img src="${m.coverUrl}" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer"/>
-      </div>
-    `).join("");
+  if (stripsHost) {
+    stripsHost.innerHTML = "";
   }
 
   if (quickHost) {

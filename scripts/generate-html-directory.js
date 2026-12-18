@@ -51,7 +51,7 @@ function main() {
 <html lang="en" data-theme="light">
 <head>
   <script>
-    (function(){try{var t=localStorage.getItem('mv_theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+    (function(){try{localStorage.setItem('mv_theme','light');document.documentElement.setAttribute('data-theme','light');}catch(e){}})();
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -62,8 +62,29 @@ function main() {
   <link rel="alternate" hreflang="en" href="https://www.managaa.website/directory">
   <link rel="alternate" hreflang="x-default" href="https://www.managaa.website/directory">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.managaa.website/sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Managaa">
+  <meta property="og:title" content="Manga &amp; Webtoon Directory A–Z (${total} Series) | Managaa">
+  <meta property="og:description" content="Complete A-Z HTML directory of all ${total} curated manga, manhwa, manhua, and webtoon series available to explore and read free on Managaa.">
+  <meta property="og:url" content="https://www.managaa.website/directory">
+  <meta property="og:image" content="https://www.managaa.website/og-managaa.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Manga &amp; Webtoon Directory A–Z (${total} Series) | Managaa">
+  <meta name="twitter:description" content="Complete A-Z HTML directory of all ${total} curated manga, manhwa, manhua, and webtoon series available to explore and read free on Managaa.">
+  <meta name="twitter:image" content="https://www.managaa.website/og-managaa.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Complete A-Z Manga, Manhwa & Webtoon Directory (${total} Series)",
+    "url": "https://www.managaa.website/directory",
+    "inLanguage": "en",
+    "isPartOf": { "@id": "https://www.managaa.website/#website" },
+    "numberOfItems": ${total}
+  }
+  </script>
   <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=8">
 </head>
 <body>
   <header class="header-glass">
@@ -74,6 +95,7 @@ function main() {
       </a>
       <nav class="desktop-nav" aria-label="Main Navigation">
         <a href="/" class="nav-item-btn">Home</a>
+        <a href="/home" class="nav-item-btn">Browse Hub</a>
         <a href="/directory" class="nav-item-btn active">Directory A–Z</a>
         <a href="/about" class="nav-item-btn">About</a>
         <a href="/contact" class="nav-item-btn">Contact</a>
@@ -107,6 +129,20 @@ ${renderList(manhuaList)}
       </section>
     </article>
   </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div><b>Managaa</b> • Online Manga &amp; Webtoon Reader</div>
+      <div class="footer-legal-links">
+        <a href="/">Home</a> <span>•</span>
+        <a href="/about">About</a> <span>•</span>
+        <a href="/contact">Contact</a> <span>•</span>
+        <a href="/privacy">Privacy Policy</a> <span>•</span>
+        <a href="/terms">Terms of Service</a> <span>•</span>
+        <a href="/dmca">DMCA</a> <span>•</span>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
 `;

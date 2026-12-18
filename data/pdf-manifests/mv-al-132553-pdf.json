@@ -1,0 +1,116 @@
+{
+  "mangaId": "mv-al-132553",
+  "slug": "famiresu-iko",
+  "title": "Famiresu Iko.",
+  "author": "Yama Wayama",
+  "totalChapters": 23,
+  "readableChapters": 17,
+  "mangadexId": "1515d3bb-f8d3-4154-9423-e15f9e3088be",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "0",
+      "title": "Chapter 0",
+      "pages": 15,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "1",
+      "title": "Chapter 1",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7",
+      "pages": 14,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Chapter 8",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Chapter 9",
+      "pages": 25,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Chapter 10",
+      "pages": 24,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10.5",
+      "title": "Chapter 10.5: Extra",
+      "pages": 15,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Chapter 11",
+      "pages": 14,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Chapter 12",
+      "pages": 14,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Chapter 13",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "14",
+      "title": "Chapter 14",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Chapter 15",
+      "pages": 16,
+      "readableOnSite": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "mangaId": "mv-al-187189",
+  "slug": "on-the-way-to-meet-mom",
+  "title": "On the Way to Meet Mom",
+  "author": "Gomyang",
+  "totalChapters": 53,
+  "readableChapters": 3,
+  "mangadexId": "8b8102da-c875-4dae-a79c-c62e817ff3f5",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "21",
+      "title": "Chapter 21",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "25",
+      "title": "Chapter 25",
+      "pages": 12,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "25.5",
+      "title": "Chapter 25.5",
+      "pages": 1,
+      "readableOnSite": true
+    }
+  ]
+}

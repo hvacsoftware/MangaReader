@@ -1,0 +1,30 @@
+{
+  "slug": "double",
+  "id": "mv-al-106789",
+  "title": "Double",
+  "mangadexId": "113d8f0c-4687-4e1f-a0b6-54665cde5929",
+  "anilistId": 106789,
+  "officialPlatform": "INKR",
+  "officialUrl": "https://inkr.com/title/965-double",
+  "totalChapters": 1,
+  "readableChapters": 1,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "5b6a1c5a-6d10-460d-941c-58545035dfc8",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2026-11-27T12:16:57+00:00",
+      "status": "published",
+      "page_count": 61,
+      "external_chapter_id": "5b6a1c5a-6d10-460d-941c-58545035dfc8",
+      "external_url": null,
+      "scanlation_group": "Koishita Hito wa Project",
+      "source": "mangadex"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "mangaId": "mv-al-40179",
+  "slug": "a-journal-of-my-father",
+  "title": "A Journal Of My Father",
+  "author": "Jirou Taniguchi",
+  "totalChapters": 12,
+  "readableChapters": 1,
+  "mangadexId": "55f04818-b37c-4022-8d20-b936b62301f9",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1",
+      "pages": 57,
+      "readableOnSite": true
+    }
+  ]
+}

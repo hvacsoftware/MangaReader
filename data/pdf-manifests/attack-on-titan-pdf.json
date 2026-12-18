@@ -1,0 +1,20 @@
+{
+  "mangaId": "attack-on-titan",
+  "slug": "attack-on-titan",
+  "title": "Attack on Titan",
+  "author": "Hajime Isayama",
+  "totalChapters": 141,
+  "readableChapters": 0,
+  "mangadexId": "304ceac3-8cdb-4fe7-acf7-2b6ff7a60613",
+  "pdfReady": false,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1: To You, 2000 Years From Now",
+      "pages": 0,
+      "readableOnSite": false
+    }
+  ]
+}

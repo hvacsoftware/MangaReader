@@ -1,0 +1,164 @@
+{
+  "mangaId": "i-am-a-hero",
+  "slug": "i-am-a-hero",
+  "title": "I Am a Hero",
+  "author": "Akira Sorano",
+  "totalChapters": 237,
+  "readableChapters": 142,
+  "mangadexId": "ff5ef336-72d7-45a2-bc69-c2ae8fbfeec8",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1: Κεφάλαιο 1",
+      "pages": 45,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "97",
+      "title": "Chapter 97",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "98",
+      "title": "Chapter 98",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "99",
+      "title": "Chapter 99",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "100",
+      "title": "Chapter 100",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "101",
+      "title": "Chapter 101",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "102",
+      "title": "Chapter 102",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "103",
+      "title": "Chapter 103",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "104",
+      "title": "Chapter 104",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "105",
+      "title": "Chapter 105",
+      "pages": 23,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "106",
+      "title": "Chapter 106",
+      "pages": 21,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "107",
+      "title": "Chapter 107",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "108",
+      "title": "Chapter 108",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "109",
+      "title": "Chapter 109",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "110",
+      "title": "Chapter 110",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "111",
+      "title": "Chapter 111",
+      "pages": 17,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "112",
+      "title": "Chapter 112",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "113",
+      "title": "Chapter 113",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "114",
+      "title": "Chapter 114",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "115",
+      "title": "Chapter 115",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "116",
+      "title": "Chapter 116",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "117",
+      "title": "Chapter 117",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "118",
+      "title": "Chapter 118",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "119",
+      "title": "Chapter 119",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "120",
+      "title": "Chapter 120",
+      "pages": 19,
+      "readableOnSite": true
+    }
+  ]
+}

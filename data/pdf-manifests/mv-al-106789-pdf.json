@@ -1,0 +1,20 @@
+{
+  "mangaId": "mv-al-106789",
+  "slug": "double",
+  "title": "Double",
+  "author": "Ayako Noda",
+  "totalChapters": 1,
+  "readableChapters": 1,
+  "mangadexId": "113d8f0c-4687-4e1f-a0b6-54665cde5929",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1",
+      "pages": 61,
+      "readableOnSite": true
+    }
+  ]
+}

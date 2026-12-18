@@ -1,0 +1,58 @@
+{
+  "slug": "tokyo-revengers",
+  "id": "tokyo-revengers",
+  "title": "Tokyo Revengers",
+  "mangadexId": "59b36734-f2d6-46d7-97c0-06cfd2380852",
+  "anilistId": 116589,
+  "officialPlatform": null,
+  "officialUrl": null,
+  "totalChapters": 278,
+  "readableChapters": 0,
+  "externalChapters": 3,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "924e55ef-ae03-490e-b0f3-cff6c23df085",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1: Reborn",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2024-09-09T08:39:41+00:00",
+      "status": "published",
+      "page_count": 0,
+      "external_chapter_id": "924e55ef-ae03-490e-b0f3-cff6c23df085",
+      "external_url": "https://kmanga.kodansha.com/title/10075/episode/311605",
+      "scanlation_group": "K MANGA",
+      "source": "mangadex"
+    },
+    {
+      "id": "9beea800-7f49-44cd-a5e3-4fab8358b3bf",
+      "chapter_number": "2",
+      "chapter_title": "Chapter 2: Resist",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2024-09-09T08:39:48+00:00",
+      "status": "published",
+      "page_count": 0,
+      "external_chapter_id": "9beea800-7f49-44cd-a5e3-4fab8358b3bf",
+      "external_url": "https://kmanga.kodansha.com/title/10075/episode/311606",
+      "scanlation_group": "K MANGA",
+      "source": "mangadex"
+    },
+    {
+      "id": "015738f8-2039-420f-8d84-101c50506734",
+      "chapter_number": "3",
+      "chapter_title": "Chapter 3: Resolve",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2024-09-09T08:39:57+00:00",
+      "status": "published",
+      "page_count": 0,
+      "external_chapter_id": "015738f8-2039-420f-8d84-101c50506734",
+      "external_url": "https://kmanga.kodansha.com/title/10075/episode/311607",
+      "scanlation_group": "K MANGA",
+      "source": "mangadex"
+    }
+  ]
+}

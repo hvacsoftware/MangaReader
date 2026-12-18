@@ -1,0 +1,58 @@
+{
+  "slug": "bungo-stray-dogs-osamu-dazai-and-the-dark-era",
+  "id": "mv-al-123117",
+  "title": "Bungo Stray Dogs: Osamu Dazai and The Dark Era",
+  "mangadexId": "3fba42cf-2ad6-4c30-a7ab-46cb8149208a",
+  "anilistId": 123117,
+  "officialPlatform": null,
+  "officialUrl": null,
+  "totalChapters": 129,
+  "readableChapters": 3,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "b0bab7ab-20b7-468f-bef2-885e15a48702",
+      "chapter_number": "127",
+      "chapter_title": "Chapter 127: Parting Does Not Sound a Bell",
+      "volume_number": "9",
+      "language_code": "en",
+      "publish_at": "2025-12-04T05:36:39+00:00",
+      "status": "published",
+      "page_count": 34,
+      "external_chapter_id": "b0bab7ab-20b7-468f-bef2-885e15a48702",
+      "external_url": null,
+      "scanlation_group": "the swaggoneers",
+      "source": "mangadex"
+    },
+    {
+      "id": "6d82d385-6d8f-4fcf-bcdc-ccf34b86ecbb",
+      "chapter_number": "128",
+      "chapter_title": "Chapter 128: “A Farewell Won’t..”",
+      "volume_number": "9",
+      "language_code": "en",
+      "publish_at": "2026-01-04T21:35:01+00:00",
+      "status": "published",
+      "page_count": 32,
+      "external_chapter_id": "6d82d385-6d8f-4fcf-bcdc-ccf34b86ecbb",
+      "external_url": null,
+      "scanlation_group": "Bungo stray dogs fr ",
+      "source": "mangadex"
+    },
+    {
+      "id": "e54fe396-04e7-4f99-812e-56dc1ad8d839",
+      "chapter_number": "129",
+      "chapter_title": "Chapter 129: “Farewell”",
+      "volume_number": "28",
+      "language_code": "en",
+      "publish_at": "2026-02-03T22:17:49+00:00",
+      "status": "published",
+      "page_count": 24,
+      "external_chapter_id": "e54fe396-04e7-4f99-812e-56dc1ad8d839",
+      "external_url": null,
+      "scanlation_group": "BungouFR",
+      "source": "mangadex"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "mangaId": "mv-al-30642",
+  "slug": "vinland-saga",
+  "title": "Vinland Saga",
+  "author": "Makoto Yukimura",
+  "totalChapters": 224,
+  "readableChapters": 3,
+  "mangadexId": "5d1fc77e-706a-4fc5-bea8-486c9be0145d",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "218",
+      "title": "Chapter 218: Viagem de Mil anos, Parte 27",
+      "pages": 29,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "219",
+      "title": "Chapter 219: Una y otra vez",
+      "pages": 27,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "220",
+      "title": "Chapter 220: A algún lugar lejos de aquí",
+      "pages": 28,
+      "readableOnSite": true
+    }
+  ]
+}

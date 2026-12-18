@@ -1,0 +1,58 @@
+{
+  "slug": "vinland-saga",
+  "id": "mv-al-30642",
+  "title": "Vinland Saga",
+  "mangadexId": "5d1fc77e-706a-4fc5-bea8-486c9be0145d",
+  "anilistId": 30642,
+  "officialPlatform": "Kodansha USA",
+  "officialUrl": "https://kodansha.us/series/vinland-saga/",
+  "totalChapters": 224,
+  "readableChapters": 3,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "a0615620-b01f-4124-85c8-93a7ba68f327",
+      "chapter_number": "218",
+      "chapter_title": "Chapter 218: Viagem de Mil anos, Parte 27",
+      "volume_number": "15",
+      "language_code": "pt-br",
+      "publish_at": "2025-03-29T16:38:01+00:00",
+      "status": "published",
+      "page_count": 29,
+      "external_chapter_id": "a0615620-b01f-4124-85c8-93a7ba68f327",
+      "external_url": null,
+      "scanlation_group": "Morro dos Scans",
+      "source": "mangadex"
+    },
+    {
+      "id": "6e05a932-c898-4cb4-94db-6f1edda7e841",
+      "chapter_number": "219",
+      "chapter_title": "Chapter 219: Una y otra vez",
+      "volume_number": "15",
+      "language_code": "es-la",
+      "publish_at": "2025-05-28T05:25:37+00:00",
+      "status": "published",
+      "page_count": 27,
+      "external_chapter_id": "6e05a932-c898-4cb4-94db-6f1edda7e841",
+      "external_url": null,
+      "scanlation_group": "Obras Perdidas",
+      "source": "mangadex"
+    },
+    {
+      "id": "a08013d4-dd33-48f2-8d4f-08010045f931",
+      "chapter_number": "220",
+      "chapter_title": "Chapter 220: A algún lugar lejos de aquí",
+      "volume_number": "15",
+      "language_code": "es-la",
+      "publish_at": "2025-07-28T02:19:53+00:00",
+      "status": "published",
+      "page_count": 28,
+      "external_chapter_id": "a08013d4-dd33-48f2-8d4f-08010045f931",
+      "external_url": null,
+      "scanlation_group": "Obras Perdidas",
+      "source": "mangadex"
+    }
+  ]
+}

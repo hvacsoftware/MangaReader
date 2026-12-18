@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T16:26:23.524Z",
+  "timestamp": "2026-12-17T08:40:23.586Z",
   "mode": "hot",
   "totalCatalogSize": 1030,
   "scopedEntries": 403,
@@ -10,7 +10,7 @@
   "distributionEngine": "AniList-GraphQL+MangaDex-Delta-v5",
   "titlesAdded": 0,
   "chaptersUpdated": 0,
-  "readableUpdated": 2,
+  "readableUpdated": 3,
   "metadataUpdated": 5,
   "changedSlugs": [
     "one-piece",
@@ -18,7 +18,8 @@
     "higurashi-no-naku-koro-ni-dai-1-wa-onikakushi-hen",
     "secretly-strong-and-searching-for-my-daddy",
     "ano-koro-no-aoi-hoshi",
-    "days-with-my-stepsister",
-    "the-ancient-magus-bride"
+    "one-punch-man",
+    "detective-conan",
+    "chiikawa-nanka-chiisakute-kawaii-yatsu"
   ]
 }

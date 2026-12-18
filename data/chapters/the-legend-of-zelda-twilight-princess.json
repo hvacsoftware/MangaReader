@@ -1,0 +1,44 @@
+{
+  "slug": "the-legend-of-zelda-twilight-princess",
+  "id": "mv-al-96842",
+  "title": "The Legend of Zelda: Twilight Princess",
+  "mangadexId": "8fe35785-803d-461d-abad-73cf2f81ca4b",
+  "anilistId": 96842,
+  "officialPlatform": "VIZ",
+  "officialUrl": "https://www.viz.com/manga-books/manga/legend-of-zelda-twilight-princess/all",
+  "totalChapters": 58,
+  "readableChapters": 2,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "b653fce3-b134-48b0-b70d-ba1b44bd7a04",
+      "chapter_number": "38",
+      "chapter_title": "Chapter 38: UM CONVITE PRO RENASCIMENTO",
+      "volume_number": "3",
+      "language_code": "pt-br",
+      "publish_at": "2025-04-26T20:26:36+00:00",
+      "status": "published",
+      "page_count": 57,
+      "external_chapter_id": "b653fce3-b134-48b0-b70d-ba1b44bd7a04",
+      "external_url": null,
+      "scanlation_group": "A Rejeição Da Coroa",
+      "source": "mangadex"
+    },
+    {
+      "id": "c09eca5a-0a06-4701-b48d-66245d2196d7",
+      "chapter_number": "39",
+      "chapter_title": "Chapter 39: PARTINDO NOVAMENTE EM UMA JORNADA",
+      "volume_number": "3",
+      "language_code": "pt-br",
+      "publish_at": "2025-05-07T21:30:39+00:00",
+      "status": "published",
+      "page_count": 41,
+      "external_chapter_id": "c09eca5a-0a06-4701-b48d-66245d2196d7",
+      "external_url": null,
+      "scanlation_group": "A Rejeição Da Coroa",
+      "source": "mangadex"
+    }
+  ]
+}

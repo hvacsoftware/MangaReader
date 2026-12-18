@@ -1,0 +1,32 @@
+{
+  "mangaId": "mv-al-123117",
+  "slug": "bungo-stray-dogs-osamu-dazai-and-the-dark-era",
+  "title": "Bungo Stray Dogs: Osamu Dazai and The Dark Era",
+  "author": "Kafka Asagiri",
+  "totalChapters": 129,
+  "readableChapters": 3,
+  "mangadexId": "3fba42cf-2ad6-4c30-a7ab-46cb8149208a",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "127",
+      "title": "Chapter 127: Parting Does Not Sound a Bell",
+      "pages": 34,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "128",
+      "title": "Chapter 128: “A Farewell Won’t..”",
+      "pages": 32,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "129",
+      "title": "Chapter 129: “Farewell”",
+      "pages": 24,
+      "readableOnSite": true
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
   <script>
-    (function(){try{var t=localStorage.getItem('mv_theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);var p=window.location.pathname||'/';var q=Boolean(window.location.search);var h=window.location.hash||'';var v=(p==='/'&&!q&&(!h||h==='#top'||h==='#landing'))?'landing':(/^\/(manga|series)\//.test(p)?'series':'directory');document.documentElement.setAttribute('data-view',v);}catch(e){}})();
+    (function(){try{localStorage.setItem('mv_theme','light');document.documentElement.setAttribute('data-theme','light');var p=window.location.pathname||'/';var q=Boolean(window.location.search);var h=window.location.hash||'';var v=(p==='/'&&!q&&(!h||h==='#top'||h==='#landing'))?'landing':(/^\/(manga|series)\//.test(p)?'series':'directory');document.documentElement.setAttribute('data-view',v);}catch(e){}})();
   </script>
   <!-- Google tag (gtag.js) - Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1M8VVLRKC8"></script>
@@ -20,11 +20,13 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://s4.anilist.co" crossorigin>
+  <link rel="dns-prefetch" href="https://api.mangadex.org">
 
   <!-- ===================== PRIMARY SEO ===================== -->
-  <title>blanc — Guide &amp; Chapters | Managaa</title>
-  <meta name="description" content="Read blanc (Manga) guide, 58 chapters &amp; official links on Managaa. Rocker Hikaru and studious Rihito met and fell in love when they were high school...">
-  <meta name="keywords" content="Managaa, read manga free, manga simulpub, MangaPlus updates, MangaPlaza special, anime-planet power filter, villainess manga, solo leveling, shonen jump, webtoons online">
+  <title>blanc — Chapters &amp; Guide | Managaa</title>
+  <meta name="description" content="Read blanc (Manga) chapters, guide (58 chapters) &amp; official links on Managaa. Rocker Hikaru and studious Rihito met and fell in love when they were...">
+  <meta name="keywords" content="Managaa, read manga online free, read manhwa free, webtoons online, manga directory, shonen manga, seinen manga, offline manga reader">
   <meta name="author" content="Managaa Global">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="google-site-verification" content="wlkzWJS96e_KQI0fbUcckJWW9ugCvfnxeewp5QWSWW8">
@@ -46,15 +48,13 @@
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
 
   <!-- ===================== OPEN GRAPH ===================== -->
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="book">
   <meta property="og:site_name" content="Managaa">
-  <meta property="og:title" content="blanc — Guide &amp; Chapters | Managaa">
-  <meta property="og:description" content="Read blanc (Manga) guide, 58 chapters &amp; official links on Managaa. Rocker Hikaru and studious Rihito met and fell in love when they were high school...">
+  <meta property="og:title" content="blanc — Chapters &amp; Guide | Managaa">
+  <meta property="og:description" content="Read blanc (Manga) chapters, guide (58 chapters) &amp; official links on Managaa. Rocker Hikaru and studious Rihito met and fell in love when they were...">
   <meta property="og:url" content="https://www.managaa.website/manga/blanc">
   <meta property="og:image" content="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103192-HO1EnnHabgCN.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Managaa — Read Manga, Manhwa & Webtoons Online Free">
+  <meta property="og:image:alt" content="blanc (Manga) — Managaa">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="en_GB">
   <meta property="og:locale:alternate" content="en_AU">
@@ -65,10 +65,10 @@
   <!-- ===================== TWITTER CARD ===================== -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ManagaaApp">
-  <meta name="twitter:title" content="blanc — Guide &amp; Chapters | Managaa">
-  <meta name="twitter:description" content="Read blanc (Manga) guide, 58 chapters &amp; official links on Managaa. Rocker Hikaru and studious Rihito met and fell in love when they were high school...">
+  <meta name="twitter:title" content="blanc — Chapters &amp; Guide | Managaa">
+  <meta name="twitter:description" content="Read blanc (Manga) chapters, guide (58 chapters) &amp; official links on Managaa. Rocker Hikaru and studious Rihito met and fell in love when they were...">
   <meta name="twitter:image" content="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103192-HO1EnnHabgCN.jpg">
-  <meta name="twitter:image:alt" content="Managaa — Read Manga Online Free">
+  <meta name="twitter:image:alt" content="blanc (Manga) — Managaa">
 
   <!-- ===================== JSON-LD STRUCTURED DATA ===================== -->
   <script id="dynamic-series-jsonld" type="application/ld+json">
@@ -81,14 +81,26 @@
       "name": "blanc",
       "alternateName": "blanc",
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103192-HO1EnnHabgCN.jpg",
-      "description": "Read blanc (Manga) guide, 58 chapters & official links on Managaa. Rocker Hikaru and studious Rihito met and fell in love when they were high school...",
+      "description": "Read blanc (Manga) chapters, guide (58 chapters) & official links on Managaa. Rocker Hikaru and studious Rihito met and fell in love when they were...",
       "author": {
         "@type": "Person",
         "name": "Asumiko Nakamura"
       },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MangaPlus / Shueisha"
+      },
       "genre": "Drama",
+      "keywords": "Drama, Romance, Slice of Life",
+      "bookFormat": "https://schema.org/GraphicNovel",
       "numberOfPages": 58,
       "inLanguage": "en",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-17",
+      "sameAs": [
+        "https://anilist.co/manga/103192",
+        "https://mangaplus.shueisha.co.jp/search/result?keyword=blanc"
+      ],
       "url": "https://www.managaa.website/manga/blanc"
     },
     {
@@ -118,29 +130,38 @@
     {
       "@type": "FAQPage",
       "@id": "https://www.managaa.website/manga/blanc#faq",
+      "inLanguage": "en",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "How many chapters does blanc have?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "blanc currently lists 58 chapters on Managaa."
+            "text": "blanc lists 58 indexed chapters on Managaa alongside verified links to MangaPlus / Shueisha."
           }
         },
         {
           "@type": "Question",
-          "name": "Who is the author of blanc?",
+          "name": "Who is the author and illustrator of blanc?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "blanc is written by Asumiko Nakamura."
+            "text": "blanc is written and illustrated by Asumiko Nakamura."
           }
         },
         {
           "@type": "Question",
-          "name": "What genre is blanc?",
+          "name": "What genres and demographic fit blanc?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "blanc is a Unknown Manga featuring Drama, Romance, Slice of Life."
+            "text": "blanc is a Unknown Manga featuring Drama, Romance, Slice of Life, best read in Right-to-Left (RTL) Japanese Manga & Vertical Scroll."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I read blanc officially or save chapters offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Readers can open 83 synced chapters of blanc directly in Managaa's 4-mode offline-ready reader (including PDF chapter manifests) and read authorized editions on MangaPlus / Shueisha."
           }
         }
       ]
@@ -155,7 +176,7 @@
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
 
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=9">
 </head>
 <body>
 
@@ -223,312 +244,89 @@
     <!-- ======================================================================
          SECTION 0: LANDING GATEWAY BANNER (Root "/" AnimeKAI-style Entrance)
          ====================================================================== -->
-    <section id="directorySection" class="section-block" aria-label="Manga Directory" style="display:none;">
-      <!-- Featured Hero Spotlight Carousel (Managaa Editorial Showcase) -->
-      <div id="homeHeroSpotlight" class="home-hero-spotlight" aria-label="Featured Series Spotlight"></div>
-
-      <!-- Compact Share Strip -->
-      <div id="homeShareStrip" class="home-share-strip">
-        <div class="share-strip-left">
-          <span class="share-strip-badge">MANAGAA</span>
-          <span>Love Managaa? Share our fast, ad-safe 1,030-title manga directory with friends!</span>
-        </div>
-        <div class="share-strip-actions">
-          <button type="button" class="share-mini-btn copy" onclick="copySiteShareLink()">Copy Link</button>
-          <a class="share-mini-btn x" href="https://twitter.com/intent/tweet?text=Read%20and%20track%201%2C030%20manga%20%26%20manhwa%20free%20on%20Managaa&url=https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on X">𝕏 Share</a>
-          <a class="share-mini-btn reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.managaa.website%2F&title=Managaa%20-%20Open-Access%20%26%20Official%20Manga%20Directory" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit">Reddit</a>
-          <a class="share-mini-btn wa" href="https://api.whatsapp.com/send?text=Check%20out%20Managaa%20https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp">WhatsApp</a>
-        </div>
-      </div>
-
-      <!-- AniKai-Style Horizontal Ranked Trending Now Carousel -->
-      <section id="trendingNowSection" class="trending-now-section" aria-label="Trending Now">
-        <!-- Rendered via JS: renderTrendingNowCarousel() -->
-      </section>
-
-      <!-- 2-Column Main Editorial Layout (Catalog Left + Ranked/Schedule/Genres Right) -->
-      <div class="home-two-col-layout">
-        <div class="home-main-col">
-      <div class="section-header-row">
-        <div class="section-title-wrap">
-          <div class="section-title-line">
-            <h2 id="catalogMainH1" class="section-title">Read Manga, Manhwa &amp; Webtoons Online Free</h2>
-          </div>
-          <p class="section-subtitle">
-            Read manga online free across 1,000+ manga, manhwa, and webtoon titles. Filter by genre, demographic, and format, or search by title and author.
-          </p>
-        </div>
-      </div>
-
-      <!-- WEBTOON Style Daily Release Ribbon -->
-      <nav id="dailyReleaseRibbon" class="daily-release-ribbon" aria-label="Daily Release Schedule">
-        <div class="daily-ribbon-scroll">
-          <button class="day-tab-btn active" data-day="All" onclick="selectDailySchedule('All')">ALL</button>
-          <button class="day-tab-btn" data-day="Today" onclick="selectDailySchedule('Today')" id="dayTabToday">
-            TODAY <span class="today-dot"></span>
-          </button>
-          <button class="day-tab-btn" data-day="Mon" onclick="selectDailySchedule('Mon')">MON</button>
-          <button class="day-tab-btn" data-day="Tue" onclick="selectDailySchedule('Tue')">TUE</button>
-          <button class="day-tab-btn" data-day="Wed" onclick="selectDailySchedule('Wed')">WED</button>
-          <button class="day-tab-btn" data-day="Thu" onclick="selectDailySchedule('Thu')">THU</button>
-          <button class="day-tab-btn" data-day="Fri" onclick="selectDailySchedule('Fri')">FRI</button>
-          <button class="day-tab-btn" data-day="Sat" onclick="selectDailySchedule('Sat')">SAT</button>
-          <button class="day-tab-btn" data-day="Sun" onclick="selectDailySchedule('Sun')">SUN</button>
-          <button class="day-tab-btn" data-day="Archive" onclick="selectDailySchedule('Archive')">COMPLETED</button>
-        </div>
+    <section id="seriesSection" class="section-block series-view-section" style="display:block;" aria-label="blanc Details">
+      <nav class="series-ssr-breadcrumb" aria-label="Series Breadcrumb">
+        <a href="/">Managaa</a>
+        <span aria-hidden="true">/</span>
+        <a href="/directory">Directory</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">blanc</span>
       </nav>
-
-      <!-- Compact Filter Dashboard -->
-      <div class="filter-dashboard compact-toolbar">
-        <!-- Hidden input for JS compatibility with directory search handlers -->
-        <input type="hidden" id="dirSearchInput" value=""/>
-        <button id="clearDirSearchBtn" style="display:none;" onclick="clearDirSearch()" aria-label="Clear"></button>
-
-        <div class="filter-row-inline">
-          <!-- Format Select -->
-          <div class="filter-cell">
-            <span class="filter-cell-label">FORMAT</span>
-            <select id="formatSelect" class="select-dropdown compact-select" aria-label="Filter by format">
-              <option value="All">All Formats</option>
-              <option value="Manga">Manga (Japan)</option>
-              <option value="Manhwa">Manhwa (Korea)</option>
-              <option value="Manhua">Manhua (China)</option>
-            </select>
-          </div>
-
-          <!-- Demographic Select -->
-          <div class="filter-cell">
-            <span class="filter-cell-label">DEMOGRAPHIC</span>
-            <select id="demoSelect" class="select-dropdown compact-select" aria-label="Filter by demographic">
-              <option value="All">All Demographics</option>
-              <option value="Shōnen">Shōnen</option>
-              <option value="Seinen">Seinen</option>
-              <option value="Shōjo">Shōjo</option>
-              <option value="Josei">Josei</option>
-            </select>
-          </div>
-
-          <!-- Sorting Select -->
-          <div class="filter-cell">
-            <span class="filter-cell-label">SORT</span>
-            <select id="sortSelect" class="select-dropdown compact-select" aria-label="Sort catalog">
-              <option value="popularity">Popularity</option>
-              <option value="rating">Highest Rating</option>
-              <option value="newest">Latest Drop</option>
-              <option value="chapters">Most Chapters</option>
-              <option value="alphabetical">A - Z</option>
-            </select>
-          </div>
-
-          <!-- Tags Drawer Toggle Button -->
-          <div class="filter-cell filter-toggle-cell">
-            <span class="filter-cell-label">GENRES</span>
-            <button id="toggleTagsBtn" class="btn-tags-toggle" onclick="toggleTagsDrawer()" type="button" aria-expanded="false">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
-              <span>Filters</span>
-              <span id="activeTagsBadge" class="filter-badge" style="display:none;">0</span>
-              <span class="toggle-arrow">▾</span>
-            </button>
-          </div>
-
-          <!-- Reset Button -->
-          <div class="filter-cell filter-reset-cell">
-            <span class="filter-cell-label">&nbsp;</span>
-            <button class="btn-reset-filters" onclick="resetAllFilters()" type="button" title="Reset all filters">Reset</button>
-          </div>
-        </div>
-
-        <!-- Collapsible 3-State Tag Algebra Drawer -->
-        <div id="tagFilterDrawer" class="tag-algebra-drawer collapsed">
-          <div class="tag-legend-bar">
-            <span><b>Tag Filter:</b> Click 1x to <span style="color:var(--accent-terracotta);">Include (+)</span> • Click 2x to <span style="color:#dc2626;">Exclude (-)</span> • Click 3x to Reset</span>
-            <button style="background:transparent; border:none; color:var(--accent-terracotta); font-weight:600; cursor:pointer;" onclick="resetAllFilters()">Reset Filters</button>
-          </div>
-          <div class="tags-scroll-wrap" id="tagsContainer">
-            <!-- Tags rendered via JavaScript -->
-          </div>
-        </div>
-      </div>
-
-      <!-- Catalog Results Head Bar -->
-      <div class="catalog-head-bar">
-        <div class="catalog-counter">
-          Showing <b id="catalogResultsCount">1,030</b> titles in catalog
-        </div>
-        <div class="catalog-readmode-tabs" role="group" aria-label="Quick Catalog View">
-          <button type="button" class="readmode-tab active" data-quick="all" onclick="setQuickCatalogFilter('all', this)">All</button>
-          <button type="button" class="readmode-tab" data-quick="readable" onclick="setQuickCatalogFilter('readable', this)">Free On-Site</button>
-          <button type="button" class="readmode-tab" data-quick="Manga" onclick="setQuickCatalogFilter('Manga', this)">Manga</button>
-          <button type="button" class="readmode-tab" data-quick="Manhwa" onclick="setQuickCatalogFilter('Manhwa', this)">Manhwa</button>
-          <button type="button" class="readmode-tab" data-quick="Manhua" onclick="setQuickCatalogFilter('Manhua', this)">Manhua</button>
-        </div>
-      </div>
-
-      <!-- Manga Catalog Grid -->
-      <div class="catalog-grid" id="catalogGrid">
-        <!-- Rendered via JavaScript -->
-      </div>
-
-      <!-- Catalog Pagination Controls -->
-      <div class="catalog-load-section">
-        <button class="btn-load-more" id="btnLoadMore" onclick="loadMoreCatalogTitles()" style="display:none;">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
-          Load More
-        </button>
-        <div id="catalogMatchNotice" class="catalog-match-notice" style="display:none;"></div>
-        <div id="catalogPager"></div>
-      </div>
-
-      <!-- 3-Column Discovery Strips (Open-Access & New | Ongoing Drops | Completed Classics) -->
-      <section id="discoveryTriSection" class="discovery-tri-section" aria-label="Curated Discovery Lists">
-        <div id="discoveryTriGrid" class="discovery-tri-grid">
-          <!-- Rendered via JS -->
-        </div>
-      </section>
-        </div><!-- /.home-main-col -->
-
-        <!-- Right Sidebar: Top Ranked + Estimated Schedule + Quick Genres -->
-        <aside class="home-sidebar-col" aria-label="Ranked, Schedule and Genres Sidebar">
-          <div id="sidebarTrendingCard" class="sidebar-panel-card">
-            <div class="sidebar-panel-head">
-              <h2 class="sidebar-panel-title">Top Ranked</h2>
-              <div class="sidebar-tabs" id="trendingFormatTabs" role="tablist" aria-label="Filter Ranked Format">
-                <button type="button" class="sidebar-tab active" onclick="setSidebarTrendingTab('all', this)">All</button>
-                <button type="button" class="sidebar-tab" onclick="setSidebarTrendingTab('Manga', this)">Manga</button>
-                <button type="button" class="sidebar-tab" onclick="setSidebarTrendingTab('Manhwa', this)">Manhwa</button>
-              </div>
-            </div>
-            <div id="sidebarTrendingList" class="sidebar-trending-list">
-              <!-- Rendered via JS -->
-            </div>
-          </div>
-
-          <div id="sidebarScheduleCard" class="sidebar-panel-card">
-            <div class="sidebar-panel-head">
-              <h2 class="sidebar-panel-title">Release Schedule</h2>
-              <span id="tokyoLiveClock" class="schedule-jst-clock" title="Japan Standard Time (JST)">JST 00:00:00</span>
-            </div>
-            <div id="sidebarScheduleDays" class="sidebar-schedule-days" role="tablist" aria-label="Weekly Release Days">
-              <!-- Rendered via JS -->
-            </div>
-            <div id="sidebarScheduleList" class="sidebar-schedule-list">
-              <!-- Rendered via JS -->
-            </div>
-          </div>
-
-          <div id="sidebarGenresCard" class="sidebar-panel-card">
-            <div class="sidebar-panel-head">
-              <h2 class="sidebar-panel-title">Quick Genres</h2>
-              <button type="button" class="discovery-col-more" onclick="toggleTagsDrawer()">All Tags ›</button>
-            </div>
-            <div id="sidebarGenresGrid" class="sidebar-genres-grid">
-              <!-- Rendered via JS: renderSidebarGenres() -->
-            </div>
-          </div>
-        </aside>
-      </div><!-- /.home-two-col-layout -->
-
-      <!-- A-Z Quick Jump Directory Strip -->
-      <section id="azQuickStrip" class="az-quick-strip" aria-label="A to Z Manga Directory">
-        <!-- Rendered via JS -->
-      </section>
-
-      <!-- Editorial SEO Content Guide (Intro, H2/H3 Body, Lists, External Citations, Conclusion & CTA) -->
-      <article id="seoContentGuide" class="series-seo-guide home-seo-guide" aria-label="About Managaa">
-        <h2>Why Read Manga Online Free on Managaa?</h2>
-        <p>
-          Managaa is built for fans who want to <strong>read open-access manga and track official series</strong> without slow page loads, cluttered pop-ups, or broken chapter links. With <strong>1,030 curated manga, manhwa, and webtoon series</strong>, our directory pairs instant client-side search with Tokyo-synchronized simulpub schedules and offline browser storage.
-        </p>
-
-        <h3>Popular Series Directory</h3>
-        <p class="popular-links-row" style="line-height:1.8;">
-          <a href="/manga/pepper-and-carrot">Pepper&amp;Carrot (Open-Access)</a> •
-          <a href="/manga/berserk">Berserk</a> •
-          <a href="/manga/one-piece">One Piece</a> •
-          <a href="/manga/solo-leveling">Solo Leveling</a> •
-          <a href="/manga/vagabond">Vagabond</a> •
-          <a href="/manga/vinland-saga">Vinland Saga</a> •
-          <a href="/manga/jujutsu-kaisen">Jujutsu Kaisen</a> •
-          <a href="/manga/chainsaw-man">Chainsaw Man</a> •
-          <a href="/manga/attack-on-titan">Attack on Titan</a> •
-          <a href="/manga/fullmetal-alchemist">Fullmetal Alchemist</a> •
-          <a href="/manga/hunter-x-hunter">Hunter x Hunter</a> •
-          <a href="/manga/kingdom">Kingdom</a> •
-          <a href="/manga/frieren-beyond-journeys-end">Frieren</a> •
-          <a href="/manga/jojos-bizarre-adventure-part-7steel-ball-run">Steel Ball Run</a> •
-          <a href="/directory"><strong>All 1,030 Series (A–Z Directory) →</strong></a>
-        </p>
-
-        <h3>Key Features for Manga, Manhwa &amp; Webtoon Readers</h3>
-        <ul>
-          <li><strong>4-Mode Adaptive Reader:</strong> Switch seamlessly between Vertical Webtoon Scroll, Right-to-Left (RTL) Japanese Manga, Double-Page Spread, and Single-Page Fit.</li>
-          <li><strong>Zero-Latency Offline Reading:</strong> Save open-access chapters straight to your device via IndexedDB so favorite series load in 0 ms even without Wi-Fi.</li>
-          <li><strong>40+ Power Tag Filters:</strong> Combine genre, demographic (Shōnen, Seinen, Shōjo, Josei), and release day filters to find your next binge in seconds.</li>
-          <li><strong>Verified Metadata &amp; Official Publishers:</strong> Series details and release metadata are synchronized from <a href="https://anilist.co" target="_blank" rel="noopener noreferrer nofollow">AniList</a> alongside direct official links to MangaPlus, VIZ Media, Kodansha, and Open-Access archives.</li>
-        </ul>
-
-        <h3>How to Start Reading in 3 Quick Steps</h3>
-        <ol>
-          <li>Use the search bar or genre tags above to pick from 1,030 manga, manhwa, and webtoon titles.</li>
-          <li>Open any series page to inspect chapter counts, synopsis, official trailers, and similar recommendations.</li>
-          <li>Click <strong>Start Chapter 1</strong> to read open-access pages on site or track chapters with official publisher links.</li>
-        </ol>
-
-        <h3>Start Exploring the Catalog</h3>
-        <p>
-          Whether you are catching up on weekly simulpub drops or discovering completed classics, Managaa keeps every chapter organized, accessible, and fast across desktop and mobile.
-        </p>
-        <div class="series-cta-row" style="margin-top:12px;">
-          <button type="button" class="btn-primary-glow" onclick="window.scrollTo({top:0,behavior:'smooth'})">Browse All 1,030 Titles</button>
-          <button type="button" class="btn-shelf-trigger" onclick="openLibraryModal()">Open My Library</button>
-          <a href="/contact" class="btn-shelf-trigger" style="text-decoration:none;">Request a Manga</a>
-        </div>
-
-        <h3>Frequently Asked Questions</h3>
-        <dl class="faq-list">
-          <dt><strong>What is Managaa and how many manga titles are available?</strong></dt>
-          <dd>Managaa indexes 1,030 curated manga, manhwa, and webtoon series across Shōnen, Seinen, Shōjo, and Josei demographics with full chapter metadata.</dd>
-          <dt><strong>Can I read manga offline on Managaa?</strong></dt>
-          <dd>Yes. Open-access and public-domain chapters can be cached locally via IndexedDB for instant offline reading across desktop and mobile.</dd>
-          <dt><strong>How does Managaa support official manga publishers?</strong></dt>
-          <dd>Licensed series from MangaPlus, VIZ Media, Kodansha K-Manga, Dark Horse, Yen Press, Comikey, and WEBTOON link directly to their official platforms.</dd>
-        </dl>
-      </article>
-    </section>
-
-    <!-- ======================================================================
-         SECTION 2: DEDICATED MANGA SERIES & OFFICIAL CHAPTER DIRECTORY
-         ====================================================================== -->
-    <section id="seriesSection" class="section-block" style="display:block;" aria-label="blanc Details">
       <div class="series-hero-card">
         <div class="series-poster-wrap">
-          <img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103192-HO1EnnHabgCN.jpg" alt="blanc Manga cover art" class="series-poster-img" width="240" height="340" decoding="async"/>
+          <img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103192-HO1EnnHabgCN.jpg" alt="blanc Manga cover art" class="series-poster-img" width="240" height="340" fetchpriority="high" decoding="async"/>
           <div class="series-poster-badge">★ 4.2 / 5 · Unknown</div>
         </div>
         <div class="series-info-pane">
-          <h1 class="series-hero-title">blanc — Manga Guide &amp; Official Releases</h1>
-          <p class="series-alt-title-line"><strong>Alt Title:</strong> blanc · <strong>Author:</strong> Asumiko Nakamura · <strong>Artist:</strong> Asumiko Nakamura · <strong>Chapters:</strong> 58</p>
-          <p class="series-synopsis-text">Rocker Hikaru and studious Rihito met and fell in love when they were high school classmates. Now, three years after graduation, Hikaru is still in their hometown trying to get his music career going while Rihito is studying in Kyoto. The two are desperate to make their long-distance relationship work, but can young love overcome adult hardships?  (Source: Seven Seas Entertainment)</p>
-          <div class="series-genres-row"><span class="genre-link-chip">Drama</span><span class="genre-link-chip">Romance</span><span class="genre-link-chip">Slice of Life</span></div>
-          <div class="series-editorial-box" style="margin-top:14px;">
-            <h2>Where to Read &amp; Series Information</h2>
-            <p>blanc is a Unknown manga written by Asumiko Nakamura. Managaa currently serves 83 readable chapters on-site (58 total indexed).</p>
-            <p><strong>Official Platform:</strong> <a href="https://mangaplus.shueisha.co.jp/search/result?keyword=blanc" target="_blank" rel="noopener noreferrer">MangaPlus / Shueisha ↗</a> · <strong>Reference Database:</strong> <a href="https://anilist.co/manga/103192" target="_blank" rel="noopener noreferrer">AniList ↗</a></p>
+          <div class="series-badge-row">
+            <span class="series-type-tag">MANGA</span>
+            <span aria-hidden="true">·</span>
+            <span class="badge-status-completed">Completed Archive</span>
+            <span aria-hidden="true">·</span>
+            <span class="series-provider-text">83 Ch. Readable On-Site</span>
           </div>
-          <div class="series-related-links" style="margin-top:12px;"><strong>Related Drama Series:</strong> <a href="/manga/hokusai-gashiki-and-ekagami-albums">Hokusai Gashiki &amp; Ekagami Woodblock Albums</a> · <a href="/manga/berserk">Berserk</a> · <a href="/manga/jojos-bizarre-adventure-part-7steel-ball-run">JoJo's Bizarre Adventure: Part 7–Steel Ball Run</a> · <a href="/manga/vagabond">Vagabond</a></div>
-          <div class="series-faq-ssr" style="margin-top:14px;">
-            <h2>Frequently Asked Questions</h2>
-            <dl>
-              <dt><strong>How many chapters does blanc have?</strong></dt>
-              <dd>blanc currently lists 58 chapters on Managaa.</dd>
-              <dt><strong>Who is the author of blanc?</strong></dt>
-              <dd>blanc is written by Asumiko Nakamura.</dd>
-              <dt><strong>What genre is blanc?</strong></dt>
-              <dd>blanc is a Unknown Manga featuring Drama, Romance, Slice of Life.</dd>
-            </dl>
+          <h1 class="series-hero-title">Read blanc Manga Online</h1>
+          <p class="series-alt-title-line"><strong>Alt Title:</strong> blanc · <strong>Author:</strong> Asumiko Nakamura · <strong>Artist:</strong> Asumiko Nakamura · <strong>Chapters:</strong> 58</p>
+          <p class="series-synopsis-text"><strong>blanc</strong> (Manga) — Rocker Hikaru and studious Rihito met and fell in love when they were high school classmates. Now, three years after graduation, Hikaru is still in their hometown trying to get his music career going while Rihito is studying in Kyoto. The two are desperate to make their long-distance relationship work, but can young love overcome adult hardships? (Source: Seven Seas Entertainment)</p>
+          <div class="series-genres-row"><a href="/directory" class="genre-link-chip" style="text-decoration:none;">Drama</a><a href="/directory" class="genre-link-chip" style="text-decoration:none;">Romance</a><a href="/directory" class="genre-link-chip" style="text-decoration:none;">Slice of Life</a></div>
+          <div class="series-cta-row">
+            <a id="seriesPrimaryReadBtn" class="btn-primary-glow" href="/manga/blanc/chapter-1" onclick="openMangaDetails('mv-al-103192'); return false;" style="text-decoration:none;">Start Reading Ch. 1</a>
+            <a class="btn-shelf-trigger" href="/home" style="text-decoration:none;">Browse Full Catalog</a>
+            <a class="btn-shelf-trigger" href="/directory" style="text-decoration:none;">A–Z Directory</a>
           </div>
         </div>
       </div>
+
+      <aside class="series-aeo-capsule" aria-label="Quick Answer Summary">
+        <span class="series-aeo-badge">Quick Answer · SEO &amp; AEO Summary</span>
+        <h2>Where to Read blanc &amp; Chapter Status</h2>
+        <p>blanc is a completed Unknown manga written by Asumiko Nakamura, with 58 total chapters (83 real chapters readable directly on Managaa starting from Chapter 1, plus official support via MangaPlus / Shueisha).</p>
+      </aside>
+
+      <div id="seriesChapterDirectorySsr" class="series-chapters-ssr-box" role="region" aria-label="blanc Chapter Directory">
+        <div class="series-chapters-ssr-head">
+          <h2>blanc Chapters &amp; Official Releases</h2>
+          <span class="series-chapters-ssr-meta">58 Indexed Chapters · Official Rights Edition</span>
+        </div>
+        <p>blanc indexes <strong>58 total chapters</strong> under MangaPlus / Shueisha. To respect creator licensing, full chapter pages are read directly on the authorized platform while Managaa tracks your release status and chapter progress.</p>
+        <p><a class="series-chapter-ssr-link" href="https://mangaplus.shueisha.co.jp/search/result?keyword=blanc" target="_blank" rel="noopener noreferrer nofollow">Read Official blanc Chapters on MangaPlus / Shueisha ↗</a></p>
+      </div>
+
+      <article class="series-ssr-guide" aria-label="Editorial Series Guide">
+        <h2>blanc Specifications &amp; Entity Facts</h2>
+        <p>Managaa provides direct browser reading for 83 synced chapters of blanc (58 chapters indexed overall) alongside official publisher links. Indexed as part of Managaa's verified 1,030-title catalog, this entity card provides canonical citation attributes, creative credits, publication format, and reading flow.</p>
+        <table class="series-specs-table">
+          <tbody>
+            <tr><th>Canonical Series Title</th><td>blanc (blanc)</td></tr>
+            <tr><th>Format &amp; Demographic</th><td>Manga · Unknown</td></tr>
+            <tr><th>Author &amp; Illustrator</th><td>Asumiko Nakamura</td></tr>
+            <tr><th>Chapters &amp; Synced Feed</th><td>58 indexed (0 real chapters synced, 83 readable on-site)</td></tr>
+            <tr><th>Release Status &amp; Score</th><td>Completed Archive · ★ 4.2 / 5</td></tr>
+            <tr><th>Reading Flow</th><td>Right-to-Left (RTL) Japanese Manga &amp; Vertical Scroll</td></tr>
+            <tr><th>Verified Reference IDs</th><td>AniList #103192 · MangaDex UUID d587a5c2…</td></tr>
+            <tr><th>Genres &amp; Themes</th><td>Drama, Romance, Slice of Life</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Where to Read blanc Officially &amp; Offline</h2>
+        <p>Every licensed work on Managaa highlights its authorized publisher so readers can support creators while managing chapter progress in one place. For offline travel reading on open-access or readable chapters, launch the Managaa 4-mode adaptive reader backed by IndexedDB local storage.</p>
+        <p><strong>Official Platform:</strong> <a href="https://mangaplus.shueisha.co.jp/search/result?keyword=blanc" target="_blank" rel="noopener noreferrer nofollow">MangaPlus / Shueisha ↗</a> · <strong>Citation Database:</strong> <a href="https://anilist.co/manga/103192" target="_blank" rel="noopener noreferrer nofollow">AniList ↗</a> · <strong>Explore More:</strong> <a href="/">Managaa Home</a> · <a href="/directory">1,030-Title Directory</a></p>
+        <div class="series-related-links"><strong>Related Drama Series:</strong> <a href="/manga/hokusai-gashiki-and-ekagami-albums">Hokusai Gashiki &amp; Ekagami Woodblock Albums</a> · <a href="/manga/berserk">Berserk</a> · <a href="/manga/jojos-bizarre-adventure-part-7steel-ball-run">JoJo's Bizarre Adventure: Part 7–Steel Ball Run</a> · <a href="/manga/vagabond">Vagabond</a></div>
+
+        <div class="series-faq-ssr">
+          <h2>Frequently Asked Questions About blanc</h2>
+          <dl>
+            <dt>How many chapters does blanc have?</dt>
+            <dd>blanc lists 58 indexed chapters on Managaa alongside verified links to MangaPlus / Shueisha.</dd>
+            <dt>Who is the author and illustrator of blanc?</dt>
+            <dd>blanc is written and illustrated by Asumiko Nakamura.</dd>
+            <dt>What genres and demographic fit blanc?</dt>
+            <dd>blanc is a Unknown Manga featuring Drama, Romance, Slice of Life, best read in Right-to-Left (RTL) Japanese Manga &amp; Vertical Scroll.</dd>
+            <dt>Where can I read blanc officially or save chapters offline?</dt>
+            <dd>Readers can open 83 synced chapters of blanc directly in Managaa's 4-mode offline-ready reader (including PDF chapter manifests) and read authorized editions on MangaPlus / Shueisha.</dd>
+          </dl>
+        </div>
+      </article>
     </section>
 
   </main>

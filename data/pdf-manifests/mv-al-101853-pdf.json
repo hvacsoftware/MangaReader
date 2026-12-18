@@ -1,0 +1,104 @@
+{
+  "mangaId": "mv-al-101853",
+  "slug": "nierautomata-long-story-short",
+  "title": "NieR:Automata: Long Story Short",
+  "author": "Jun Eishima",
+  "totalChapters": 15,
+  "readableChapters": 15,
+  "mangadexId": "39ffa3e9-2199-4cd0-b5e6-db5e7b91bd16",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "1",
+      "title": "Chapter 1",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "2",
+      "title": "Chapter 2",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "3",
+      "title": "Chapter 3",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "4",
+      "title": "Chapter 4",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6",
+      "pages": 16,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7",
+      "pages": 20,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Chapter 8",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Chapter 9",
+      "pages": 22,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "10",
+      "title": "Chapter 10",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "11",
+      "title": "Chapter 11",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "12",
+      "title": "Chapter 12",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "13",
+      "title": "Chapter 13",
+      "pages": 18,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "14",
+      "title": "Chapter 14",
+      "pages": 19,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "15",
+      "title": "Chapter 15",
+      "pages": 18,
+      "readableOnSite": true
+    }
+  ]
+}

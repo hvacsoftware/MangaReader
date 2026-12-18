@@ -1,0 +1,30 @@
+{
+  "slug": "attack-on-titan",
+  "id": "attack-on-titan",
+  "title": "Attack on Titan",
+  "mangadexId": "304ceac3-8cdb-4fe7-acf7-2b6ff7a60613",
+  "anilistId": 53390,
+  "officialPlatform": "Kodansha USA",
+  "officialUrl": "https://kodansha.us/series/attack-on-titan/",
+  "totalChapters": 141,
+  "readableChapters": 0,
+  "externalChapters": 1,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "a2e05215-4d19-401e-8526-7659b2ddcc19",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1: To You, 2000 Years From Now",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2023-12-24T19:03:32+00:00",
+      "status": "published",
+      "page_count": 0,
+      "external_chapter_id": "a2e05215-4d19-401e-8526-7659b2ddcc19",
+      "external_url": "https://kodansha.us/reader/8102",
+      "scanlation_group": "Kodansha USA",
+      "source": "mangadex"
+    }
+  ]
+}

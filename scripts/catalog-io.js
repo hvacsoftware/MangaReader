@@ -92,7 +92,7 @@ function saveCatalog(db, filePath = getCatalogPath()) {
   if (after && !after.startsWith('\n')) {
     after = '\n' + after;
   }
-  const serialized = `const MANGA_DATABASE = ${JSON.stringify(db, null, 2)};`;
+  const serialized = `const MANGA_DATABASE = ${JSON.stringify(db)};`;
   fs.writeFileSync(filePath, before + serialized + after, 'utf8');
 }
 

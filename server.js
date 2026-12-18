@@ -10,13 +10,16 @@ const PORT = Number(process.env.PORT) || 3000;
 const HOST = '0.0.0.0';
 const ROOT_DIR = __dirname;
 
-app.use(compression({ threshold: 1024 }));
+app.use(compression({ threshold: 512, level: 6 }));
 app.use(express.json({ limit: '2mb' }));
 
-// Defensive headers compatible with AI Studio iframe preview
+// Defensive & Technical SEO security headers compatible with AI Studio iframe preview
 app.use((req, res, next) => {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('X-XSS-Protection', '1; mode=block');
+  res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains; preload');
   next();
 });
 
@@ -24,8 +27,24 @@ app.use((req, res, next) => {
 app.use((req, res, next) => {
   const p = req.path;
   if (p.startsWith('/.well-known/')) return next();
-  if (/^\/(\.(env|git|htaccess)|backend\/|scripts\/)/i.test(p)) {
+  if (/^\/(\.(env|git|htaccess)|backend\/|scripts\/|docs\/)/i.test(p)) {
     return res.status(403).json({ error: 'Forbidden' });
+  }
+  // Technical SEO: 301 redirect duplicate .html extensions to clean extensionless canonical URLs
+  if (p === '/index.html') {
+    return res.redirect(301, '/');
+  }
+  if (/^\/(about|contact|dmca|directory|privacy|terms)\.html$/i.test(p)) {
+    return res.redirect(301, p.replace(/\.html$/i, '').toLowerCase());
+  }
+  if (/^\/manga\/[^/]+\.html$/i.test(p)) {
+    return res.redirect(301, p.replace(/\.html$/i, ''));
+  }
+  if (p === '/manga/hokusai-manga-the-sketchbooks-of-hokusai') {
+    return res.redirect(301, '/manga/hokusai-manga-sketchbooks');
+  }
+  if (p === '/manga/tokyo-ghoul-63327') {
+    return res.redirect(301, '/manga/tokyo-ghoul');
   }
   next();
 });
@@ -581,6 +600,23 @@ api.get('/manga/:id/chapters', async (req, res) => {
     return res.json({ success: true, manga_id: manga.slug || manga.id, source: 'open-access', chapters });
   }
 
+  try {
+    const cachedFile = path.join(ROOT_DIR, 'data', 'chapters', `${manga.slug}.json`);
+    if (fs.existsSync(cachedFile)) {
+      const cachedPayload = JSON.parse(fs.readFileSync(cachedFile, 'utf8'));
+      if (cachedPayload && Array.isArray(cachedPayload.chapters) && cachedPayload.chapters.length > 0) {
+        res.setHeader('Cache-Control', 'public, max-age=300, stale-while-revalidate=3600');
+        return res.json({
+          success: true,
+          manga_id: manga.slug || manga.id,
+          source: cachedPayload.source || 'mangadex',
+          cached_at: cachedPayload.syncedAt || null,
+          chapters: cachedPayload.chapters,
+        });
+      }
+    }
+  } catch {}
+
   if (manga.mangadexId) {
     const mdChapters = await fetchMangaDexChapters(manga.mangadexId);
     if (mdChapters.length > 0) {
@@ -598,6 +634,8 @@ api.get('/manga/:id/chapters', async (req, res) => {
     manga_id: manga.slug || manga.id,
     source: 'catalog-empty',
     total_catalog_chapters: Number(manga.totalChapters) || 0,
+    official_platform: manga.officialPlatform || null,
+    official_url: manga.officialUrl || null,
     chapters: [],
   });
 });
@@ -839,16 +877,19 @@ app.get('/sitemap-index.xml', (req, res) => {
   res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>https://www.managaa.website/sitemap.xml</loc></sitemap>\n</sitemapindex>`);
 });
 
-// Serve static assets from root with strong caching for JS/CSS/images and revalidation for HTML
+// Serve static assets from root with strong caching for JS/CSS/images and stale-while-revalidate for HTML
 app.use(express.static(ROOT_DIR, {
   extensions: ['html'],
   setHeaders: (res, filePath) => {
+    const reqUrl = res.req && res.req.originalUrl ? res.req.originalUrl : '';
     if (filePath.endsWith('.html')) {
-      res.setHeader('Cache-Control', 'no-cache');
+      res.setHeader('Cache-Control', 'public, max-age=60, stale-while-revalidate=3600');
+    } else if (/[?&]v=\d+/i.test(reqUrl)) {
+      res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
     } else if (/\.(png|jpg|jpeg|webp|svg|ico|woff2)$/i.test(filePath)) {
-      res.setHeader('Cache-Control', 'public, max-age=604800');
+      res.setHeader('Cache-Control', 'public, max-age=2592000, stale-while-revalidate=86400');
     } else if (/\.(js|css|json|xml)$/i.test(filePath)) {
-      res.setHeader('Cache-Control', 'public, max-age=3600');
+      res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
     }
   },
 }));

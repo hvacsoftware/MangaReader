@@ -299,7 +299,18 @@ async function runMangaSyncBot(options = {}) {
     ? JSON.parse(fs.readFileSync(OA_PATH, 'utf8'))
     : {};
 
-  const targetPool = mode === 'full' ? db : db.filter(isHotTarget);
+  let targetPool = mode === 'full' ? db : db.filter(isHotTarget);
+  const partArg = parseArgValue('--part=', null);
+  const totalPartsArg = parseArgValue('--total-parts=', '20');
+  if (partArg !== null) {
+    const pIdx = Math.max(1, parseInt(partArg, 10) || 1);
+    const pTotal = Math.max(1, parseInt(totalPartsArg, 10) || 20);
+    const chunkSize = Math.ceil(targetPool.length / pTotal);
+    const start = (pIdx - 1) * chunkSize;
+    const end = Math.min(targetPool.length, start + chunkSize);
+    targetPool = targetPool.slice(start, end);
+    console.log(`[Sync] Part Partition Active: Part ${pIdx} of ${pTotal} (Entries ${start} to ${end}, group size: ${targetPool.length})`);
+  }
   const cappedPool = Number.isFinite(capLimit) ? targetPool.slice(0, capLimit) : targetPool;
 
   // Stage 1: AniList GraphQL Batch Sync

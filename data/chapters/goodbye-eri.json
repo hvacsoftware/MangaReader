@@ -1,0 +1,30 @@
+{
+  "slug": "goodbye-eri",
+  "id": "mv-al-146983",
+  "title": "Goodbye, Eri",
+  "mangadexId": "c9926df8-a200-40ba-8c05-0f5b375180c9",
+  "anilistId": 146983,
+  "officialPlatform": "MANGA Plus",
+  "officialUrl": "https://mangaplus.shueisha.co.jp/titles/100188",
+  "totalChapters": 1,
+  "readableChapters": 0,
+  "externalChapters": 1,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "8b0bd054-1f8e-4e15-ba49-4bb9bd995c65",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1: Goodbye, Eri",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2026-08-26T18:43:50+00:00",
+      "status": "published",
+      "page_count": 1,
+      "external_chapter_id": "8b0bd054-1f8e-4e15-ba49-4bb9bd995c65",
+      "external_url": "https://mangaplus.shueisha.co.jp/viewer/1013145",
+      "scanlation_group": "MangaPlus",
+      "source": "mangadex"
+    }
+  ]
+}

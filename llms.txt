@@ -2,15 +2,17 @@
 
 > Online Manga, Manhwa & Webtoon Editorial Catalog, Tracker & Official Publisher Hub (https://www.managaa.website/)
 
-Managaa indexes 1,062 curated Manga (Japan), Manhwa (Korea), and Manhua (China) series across Shonen, Seinen, Shojo, and Josei demographics, with verified AniList metadata, official licensed publisher links (MangaPlus, VIZ Media, Kodansha K-Manga, Dark Horse, Yen Press, Square Enix Manga UP!, Comikey, WEBTOON), verified Public Domain / CC BY 4.0 readable editions, and offline IndexedDB progress tracking.
+Managaa indexes 1,030 curated Manga (Japan), Manhwa (Korea), and Manhua (China) series across Shōnen, Seinen, Shōjo, and Josei demographics (813 readable on-site including verified Public Domain and CC BY 4.0 editions, plus direct links to authorized official publishers: MangaPlus, VIZ Media, Kodansha K-Manga, Dark Horse, Yen Press, Comikey, and WEBTOON), with AniList/MangaDex metadata synchronization and offline IndexedDB chapter caching.
 
 ## Core Pages
-- Homepage & Directory: https://www.managaa.website/
-- Full A–Z Manga Directory (All 1,062 Series): https://www.managaa.website/directory
+- Homepage & Search Gateway: https://www.managaa.website/
+- Full Directory & Filters: https://www.managaa.website/home
+- Complete A–Z Manga Directory (1,030 Series): https://www.managaa.website/directory
 - About & Editorial Standards: https://www.managaa.website/about
 - Contact & Title Requests: https://www.managaa.website/contact
 - Privacy Policy: https://www.managaa.website/privacy
 - Terms of Service: https://www.managaa.website/terms
 - DMCA Copyright Policy: https://www.managaa.website/dmca
-- Full XML Sitemap (1,069 URLs): https://www.managaa.website/sitemap.xml
-- Segmented Sitemap Index (100-URL Category Batches): https://www.managaa.website/sitemap-index.xml
+- Full XML Sitemap (1,038 URLs): https://www.managaa.website/sitemap.xml
+- Sitemap Index: https://www.managaa.website/sitemap-index.xml
+

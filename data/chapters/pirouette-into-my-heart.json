@@ -1,0 +1,30 @@
+{
+  "slug": "pirouette-into-my-heart",
+  "id": "mv-al-113350",
+  "title": "Pirouette into My Heart",
+  "mangadexId": "6406bb90-8ec6-426f-8cde-da13e7cdca08",
+  "anilistId": 113350,
+  "officialPlatform": "Tapas",
+  "officialUrl": "https://tapas.io/series/pirouette-into-my-heart/info",
+  "totalChapters": 161,
+  "readableChapters": 1,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "bf8e631d-81af-4f07-ab1a-191fe24faba6",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2024-05-15T23:58:56+00:00",
+      "status": "published",
+      "page_count": 24,
+      "external_chapter_id": "bf8e631d-81af-4f07-ab1a-191fe24faba6",
+      "external_url": null,
+      "scanlation_group": "Kewn Scans",
+      "source": "mangadex"
+    }
+  ]
+}

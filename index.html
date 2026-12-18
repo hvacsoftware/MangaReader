@@ -2,7 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
   <script>
-    (function(){try{var t=localStorage.getItem('mv_theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)t='dark';if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);var p=window.location.pathname||'/';var q=Boolean(window.location.search);var h=window.location.hash||'';var v=(p==='/'&&!q&&(!h||h==='#top'||h==='#landing'))?'landing':(/^\/(manga|series)\//.test(p)?'series':'directory');document.documentElement.setAttribute('data-view',v);}catch(e){}})();
+    (function(){try{localStorage.setItem('mv_theme','light');document.documentElement.setAttribute('data-theme','light');var p=window.location.pathname||'/';var q=Boolean(window.location.search);var h=window.location.hash||'';var v=(p==='/'&&!q&&(!h||h==='#top'||h==='#landing'))?'landing':(/^\/(manga|series)\//.test(p)?'series':'directory');document.documentElement.setAttribute('data-view',v);}catch(e){}})();
   </script>
   <!-- Google tag (gtag.js) - Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1M8VVLRKC8"></script>
@@ -20,11 +20,13 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://s4.anilist.co" crossorigin>
+  <link rel="dns-prefetch" href="https://api.mangadex.org">
 
   <!-- ===================== PRIMARY SEO ===================== -->
   <title>Read Manga Online Free — Manhwa &amp; Webtoons | Managaa</title>
-  <meta name="description" content="Read manga online free at Managaa. Explore 1,030 curated manga, manhwa, and webtoons with release schedules, 40+ genre filters, and offline chapter reading.">
-  <meta name="keywords" content="Managaa, read manga free, manga simulpub, MangaPlus updates, MangaPlaza special, anime-planet power filter, villainess manga, solo leveling, shonen jump, webtoons online">
+  <meta name="description" content="Read manga online free on Managaa. Explore 1,030 curated manga, manhwa &amp; webtoons with release schedules, 40+ genre filters &amp; offline reading.">
+  <meta name="keywords" content="Managaa, read manga online free, read manhwa free, webtoons online, manga directory, shonen manga, seinen manga, offline manga reader">
   <meta name="author" content="Managaa Global">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="google-site-verification" content="wlkzWJS96e_KQI0fbUcckJWW9ugCvfnxeewp5QWSWW8">
@@ -48,10 +50,11 @@
   <!-- ===================== OPEN GRAPH ===================== -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Managaa">
-  <meta property="og:title" content="Managaa — The Infinite Manga Universe">
-  <meta property="og:description" content="Experience Tokyo simulpubs, 4-mode reader, grand quest campaigns, and lightning-fast tag filtering with sub-100ms reading performance.">
+  <meta property="og:title" content="Read Manga Online Free — Manhwa &amp; Webtoons | Managaa">
+  <meta property="og:description" content="Read manga online free on Managaa. Explore 1,030 curated manga, manhwa &amp; webtoons with release schedules, 40+ genre filters &amp; offline reading.">
   <meta property="og:url" content="https://www.managaa.website/">
   <meta property="og:image" content="https://www.managaa.website/og-managaa.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Managaa — Read Manga, Manhwa & Webtoons Online Free">
@@ -66,7 +69,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ManagaaApp">
   <meta name="twitter:title" content="Read Manga Online Free — Manhwa &amp; Webtoons | Managaa">
-  <meta name="twitter:description" content="Read manga online free at Managaa. Enjoy 1,000+ manga, manhwa &amp; webtoons with Tokyo simulpubs, 40+ genre filters, and instant offline chapter reading.">
+  <meta name="twitter:description" content="Read manga online free on Managaa. Explore 1,030 curated manga, manhwa &amp; webtoons with release schedules, 40+ genre filters &amp; offline reading.">
   <meta name="twitter:image" content="https://www.managaa.website/og-managaa.png">
   <meta name="twitter:image:alt" content="Managaa — Read Manga Online Free">
 
@@ -81,7 +84,7 @@
         "name": "Managaa",
         "url": "https://www.managaa.website/",
         "inLanguage": "en",
-        "description": "Infinite manga universe with real-time Tokyo simulpubs and power tag filtering.",
+        "description": "Read manga, manhwa, and webtoons online free with real-time schedules, power tag filters, and offline chapter reading.",
         "potentialAction": {
           "@type": "SearchAction",
           "target": {
@@ -96,7 +99,12 @@
         "@id": "https://www.managaa.website/#organization",
         "name": "Managaa",
         "url": "https://www.managaa.website/",
-        "logo": "https://www.managaa.website/favicon-512x512.png"
+        "logo": "https://www.managaa.website/favicon-512x512.png",
+        "email": "support@managaa.website",
+        "publishingPrinciples": "https://www.managaa.website/about",
+        "sameAs": [
+          "https://twitter.com/ManagaaApp"
+        ]
       },
       {
         "@type": "FAQPage",
@@ -131,12 +139,21 @@
       },
       {
         "@type": "ItemList",
-        "name": "Featured Series in Catalog",
+        "@id": "https://www.managaa.website/#featured-series",
+        "name": "Trending & Priority Manga Series on Managaa",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "One Piece" },
-          { "@type": "ListItem", "position": 2, "name": "Berserk" },
-          { "@type": "ListItem", "position": 3, "name": "Frieren: Beyond Journey's End" },
-          { "@type": "ListItem", "position": 4, "name": "I'm in Love with the Villainess" }
+          { "@type": "ListItem", "position": 1, "name": "The Apothecary Diaries", "url": "https://www.managaa.website/manga/the-apothecary-diaries" },
+          { "@type": "ListItem", "position": 2, "name": "The Ramparts of Ice", "url": "https://www.managaa.website/manga/the-ramparts-of-ice" },
+          { "@type": "ListItem", "position": 3, "name": "Toilet-Bound Hanako-kun", "url": "https://www.managaa.website/manga/toilet-bound-hanako-kun" },
+          { "@type": "ListItem", "position": 4, "name": "The Legend of Zelda: Twilight Princess", "url": "https://www.managaa.website/manga/the-legend-of-zelda-twilight-princess" },
+          { "@type": "ListItem", "position": 5, "name": "I'm in Love with the Villainess", "url": "https://www.managaa.website/manga/im-in-love-with-the-villainess" },
+          { "@type": "ListItem", "position": 6, "name": "Tokyo Revengers", "url": "https://www.managaa.website/manga/tokyo-revengers" },
+          { "@type": "ListItem", "position": 7, "name": "Love, That's an Understatement", "url": "https://www.managaa.website/manga/love-thats-an-understatement" },
+          { "@type": "ListItem", "position": 8, "name": "Goodbye, Eri", "url": "https://www.managaa.website/manga/goodbye-eri" },
+          { "@type": "ListItem", "position": 9, "name": "Given", "url": "https://www.managaa.website/manga/given" },
+          { "@type": "ListItem", "position": 10, "name": "Frieren: Beyond Journey's End", "url": "https://www.managaa.website/manga/frieren-beyond-journeys-end" },
+          { "@type": "ListItem", "position": 11, "name": "Berserk", "url": "https://www.managaa.website/manga/berserk" },
+          { "@type": "ListItem", "position": 12, "name": "One Piece", "url": "https://www.managaa.website/manga/one-piece" }
         ]
       }
     ]
@@ -149,7 +166,7 @@
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
 
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=9">
 </head>
 <body>
 
@@ -254,35 +271,67 @@
         </div>
         <div class="landing-share-buttons">
           <button type="button" class="landing-social-btn copy" onclick="copySiteShareLink()">Copy Link</button>
-          <a class="landing-social-btn x" href="https://twitter.com/intent/tweet?text=Read%20and%20track%201%2C030%20manga%20%26%20manhwa%20free%20on%20Managaa&url=https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer">𝕏 Post</a>
-          <a class="landing-social-btn reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.managaa.website%2F&title=Managaa%20-%20Open-Access%20%26%20Official%20Manga%20Directory" target="_blank" rel="noopener noreferrer">Reddit</a>
-          <a class="landing-social-btn wa" href="https://api.whatsapp.com/send?text=Check%20out%20Managaa%20https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="landing-social-btn x" href="https://twitter.com/intent/tweet?text=Read%20and%20track%201%2C030%20manga%20%26%20manhwa%20free%20on%20Managaa&url=https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer nofollow">𝕏 Post</a>
+          <a class="landing-social-btn reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.managaa.website%2F&title=Managaa%20-%20Open-Access%20%26%20Official%20Manga%20Directory" target="_blank" rel="noopener noreferrer nofollow">Reddit</a>
+          <a class="landing-social-btn wa" href="https://api.whatsapp.com/send?text=Check%20out%20Managaa%20https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a>
         </div>
       </div>
 
       <div class="landing-editorial-inner">
         <article class="landing-editorial-card">
-          <h1 id="landingMainH1" class="landing-seo-title">Explore manga, manhwa, and webtoons on Managaa</h1>
+          <h1 id="landingMainH1" class="landing-seo-title">Read manga, manhwa, and webtoons online free on Managaa</h1>
           <p>
-            A new story, an unforgettable character arc, or a series you return to every week: there is always something worth reading on Managaa. Our directory brings manga, manhwa, and webtoons together in one fast, clean reading hub.
+            Discover a new story, an unforgettable character arc, or a weekly chapter drop when you <strong>read manga online free</strong> on Managaa. Our fast directory brings manga, manhwa, and webtoons together in one clean, ad-light reading hub.
           </p>
           <p>
             Start with a title you already know, filter by genre or release day, or open the full directory for featured spotlights and synced chapter updates across 1,030 curated series with summaries, schedules, and chapter guides.
           </p>
 
-          <h2 class="landing-subhead">1. What is Managaa?</h2>
-          <p>
-            Managaa is built to discover and read manga cleanly at <strong>managaa.website</strong>. Every title has a dedicated series page with synopsis, genres, release status, official publisher links, and instant chapter navigation across desktop, tablet, and mobile without mandatory accounts.
-          </p>
+          <aside class="series-aeo-capsule" aria-label="Quick Answer Summary">
+            <span class="series-aeo-badge">Quick Answer · Platform Overview</span>
+            <h2 class="landing-subhead" style="margin-top:0;">What Is Managaa &amp; What Can You Read?</h2>
+            <p style="margin:0;">
+              Managaa (<strong>managaa.website</strong>) is an ad-light online manga, manhwa, and webtoon reader indexing <strong>1,030 curated series</strong>. Over 810 titles feature synced readable chapters and offline IndexedDB support in a 4-mode adaptive reader, while licensed editions link cleanly to VIZ Media, MangaPlus, Kodansha, Yen Press, and WEBTOON.
+            </p>
+          </aside>
 
-          <h2 class="landing-subhead">2. Fast Catalog Sync &amp; Chapter Discovery</h2>
+          <h2 class="landing-subhead">1. Popular Series &amp; Synced Chapter Guides</h2>
           <p>
-            Ongoing series sync continuously against AniList metadata and MangaDex chapter feeds so new chapter drops, chapter counts, and open-access episodes stay accurate without cluttered popups or slow bundles.
+            Jump straight into reader-favorite series pages with complete chapter counts, reading guides, FAQs, and official release links:
           </p>
+          <div class="landing-popular-hub">
+            <a href="/manga/the-apothecary-diaries">The Apothecary Diaries</a>
+            <a href="/manga/the-ramparts-of-ice">The Ramparts of Ice</a>
+            <a href="/manga/toilet-bound-hanako-kun">Toilet-Bound Hanako-kun</a>
+            <a href="/manga/the-legend-of-zelda-twilight-princess">Zelda: Twilight Princess</a>
+            <a href="/manga/im-in-love-with-the-villainess">I'm in Love with the Villainess</a>
+            <a href="/manga/tokyo-revengers">Tokyo Revengers</a>
+            <a href="/manga/love-thats-an-understatement">Love, That's an Understatement</a>
+            <a href="/manga/goodbye-eri">Goodbye, Eri</a>
+            <a href="/manga/given">Given</a>
+            <a href="/manga/vagabond">Vagabond</a>
+            <a href="/manga/vinland-saga">Vinland Saga</a>
+            <a href="/manga/fool-night">Fool Night</a>
+            <a href="/manga/tokyo-ghoul">Tokyo Ghoul</a>
+            <a href="/manga/bocchi-the-rock">Bocchi the Rock!</a>
+            <a href="/manga/look-back">Look Back</a>
+            <a href="/directory"><strong>All 1,030 Titles A–Z →</strong></a>
+          </div>
+
+          <h2 class="landing-subhead">2. Platform Specifications &amp; Citation Facts</h2>
+          <table class="series-specs-table">
+            <tbody>
+              <tr><th>Catalog Coverage</th><td>1,030 curated Manga, Manhwa &amp; Webtoon titles</td></tr>
+              <tr><th>Reader Modes</th><td>Vertical Webtoon Scroll, RTL Japanese Manga, Double Spread &amp; Single Fit</td></tr>
+              <tr><th>Metadata &amp; Chapter Sync</th><td>Daily AniList GraphQL + MangaDex v5 delta feeds + Open-Access archives</td></tr>
+              <tr><th>Offline &amp; PWA Support</th><td>Browser IndexedDB chapter caching + PDF chapter manifests</td></tr>
+              <tr><th>Supported Demographics</th><td>Shōnen, Seinen, Shōjo, Josei &amp; Public-Domain Classics</td></tr>
+            </tbody>
+          </table>
 
           <h2 class="landing-subhead">3. Free Open-Access Editions &amp; Official Publishers</h2>
           <p>
-            Public-domain classics and CC-BY open-access editions open directly inside our 4-mode adaptive reader (Vertical Webtoon Scroll, RTL Japanese Manga, Double-Page Spread, and Single-Page Fit) with offline IndexedDB saving, while licensed series link cleanly to official platforms like MangaPlus, VIZ Media, Kodansha, and WEBTOON.
+            Public-domain classics and CC-BY open-access editions open directly inside our 4-mode adaptive reader with offline IndexedDB saving, while licensed series link cleanly to official platforms like MangaPlus, VIZ Media, Kodansha, and WEBTOON.
           </p>
 
           <div style="margin-top:18px;">
@@ -324,9 +373,9 @@
         </div>
         <div class="share-strip-actions">
           <button type="button" class="share-mini-btn copy" onclick="copySiteShareLink()">Copy Link</button>
-          <a class="share-mini-btn x" href="https://twitter.com/intent/tweet?text=Read%20and%20track%201%2C030%20manga%20%26%20manhwa%20free%20on%20Managaa&url=https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on X">𝕏 Share</a>
-          <a class="share-mini-btn reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.managaa.website%2F&title=Managaa%20-%20Open-Access%20%26%20Official%20Manga%20Directory" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit">Reddit</a>
-          <a class="share-mini-btn wa" href="https://api.whatsapp.com/send?text=Check%20out%20Managaa%20https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp">WhatsApp</a>
+          <a class="share-mini-btn x" href="https://twitter.com/intent/tweet?text=Read%20and%20track%201%2C030%20manga%20%26%20manhwa%20free%20on%20Managaa&url=https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer nofollow" aria-label="Share on X">𝕏 Share</a>
+          <a class="share-mini-btn reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.managaa.website%2F&title=Managaa%20-%20Open-Access%20%26%20Official%20Manga%20Directory" target="_blank" rel="noopener noreferrer nofollow" aria-label="Share on Reddit">Reddit</a>
+          <a class="share-mini-btn wa" href="https://api.whatsapp.com/send?text=Check%20out%20Managaa%20https%3A%2F%2Fwww.managaa.website%2F" target="_blank" rel="noopener noreferrer nofollow" aria-label="Share on WhatsApp">WhatsApp</a>
         </div>
       </div>
 

@@ -1,0 +1,56 @@
+{
+  "mangaId": "mv-al-145592",
+  "slug": "the-disappearance-of-haruhi-suzumiya",
+  "title": "The Disappearance of Haruhi Suzumiya",
+  "author": "Nagaru Tanigawa",
+  "totalChapters": 69,
+  "readableChapters": 7,
+  "mangadexId": "14df7a34-bd44-4791-8413-8fc1a857d687",
+  "pdfReady": true,
+  "generatedAt": "2026-12-18T04:33:57.579Z",
+  "format": "PDF-Vector-Ref",
+  "sampleChapters": [
+    {
+      "chapter": "4",
+      "title": "Chapter 4: A Melancolia de Haruhi Suzumiya IV",
+      "pages": 32,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "5",
+      "title": "Chapter 5: A Melancolia de Haruhi Suzumiya V",
+      "pages": 37,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "6",
+      "title": "Chapter 6:  A Melancolia de Haruhi Suzumiya VI",
+      "pages": 43,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "7",
+      "title": "Chapter 7:  A Melancolia de Haruhi Suzumiya VII",
+      "pages": 44,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "8",
+      "title": "Chapter 8: A Melancolia de Haruhi Suzumiya VIII",
+      "pages": 44,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "9",
+      "title": "Chapter 9: A Melancolia de Haruhi Suzumiya IX",
+      "pages": 40,
+      "readableOnSite": true
+    },
+    {
+      "chapter": "69",
+      "title": "Chapter 69: As Intrigas de Haruhi Suzumiya I",
+      "pages": 36,
+      "readableOnSite": true
+    }
+  ]
+}

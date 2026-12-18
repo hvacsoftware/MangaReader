@@ -7,11 +7,12 @@
     "dev": "node server.js",
     "start": "node server.js",
     "build": "node -e \"console.log('Build check complete')\"",
-    "lint": "node --check server.js && node --check catalog-data.js && node --check app.js && node --check db.js && node --check search-worker.js && node --check sw.js && node --check manga-bot.js && node --check audit-runner.js && node --check scripts/catalog-io.js && node --check scripts/generate-manga-pages.js && node --check scripts/generate-html-directory.js && node --check scripts/audit-readable-chapters.js && node --check scripts/submit-indexnow.js",
+    "lint": "node --check server.js && node --check catalog-data.js && node --check app.js && node --check db.js && node --check search-worker.js && node --check sw.js && node --check manga-bot.js && node --check audit-runner.js && node --check scripts/catalog-io.js && node --check scripts/generate-manga-pages.js && node --check scripts/generate-html-directory.js && node --check scripts/generate-manga-pdf.js && node --check scripts/audit-readable-chapters.js && node --check scripts/seo-audit.js && node --check scripts/sync-gsc-batch.js && node --check scripts/submit-indexnow.js",
     "sync:hot": "node manga-bot.js --mode=hot",
     "sync:full": "node manga-bot.js --mode=full",
     "generate": "node scripts/generate-manga-pages.js && node scripts/generate-html-directory.js",
-    "audit": "node audit-runner.js"
+    "audit": "node audit-runner.js",
+    "audit:seo": "node scripts/seo-audit.js"
   },
   "dependencies": {
     "compression": "^1.8.2",

@@ -1,0 +1,72 @@
+{
+  "slug": "banana-fish",
+  "id": "mv-al-30756",
+  "title": "Banana Fish",
+  "mangadexId": "9a502e35-1051-4e4c-b055-5ab211954fa4",
+  "anilistId": 30756,
+  "officialPlatform": "VIZ",
+  "officialUrl": "https://www.viz.com/banana-fish",
+  "totalChapters": 110,
+  "readableChapters": 4,
+  "externalChapters": 0,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "20aff920-74a6-48ac-ac16-16090c33fcd0",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1: Uru Banana",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2020-08-26T04:03:35+00:00",
+      "status": "published",
+      "page_count": 5,
+      "external_chapter_id": "20aff920-74a6-48ac-ac16-16090c33fcd0",
+      "external_url": null,
+      "scanlation_group": null,
+      "source": "mangadex"
+    },
+    {
+      "id": "7133abda-aefb-4d15-aa22-34f0601b0eaf",
+      "chapter_number": "2",
+      "chapter_title": "Chapter 2: Private Opinion",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2020-08-19T22:15:29+00:00",
+      "status": "published",
+      "page_count": 86,
+      "external_chapter_id": "7133abda-aefb-4d15-aa22-34f0601b0eaf",
+      "external_url": null,
+      "scanlation_group": null,
+      "source": "mangadex"
+    },
+    {
+      "id": "9e818ad9-6fa8-4497-a2d3-450e4bbf4d8a",
+      "chapter_number": "3",
+      "chapter_title": "Chapter 3: Fly Boy in the Sky",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2020-08-26T04:03:00+00:00",
+      "status": "published",
+      "page_count": 51,
+      "external_chapter_id": "9e818ad9-6fa8-4497-a2d3-450e4bbf4d8a",
+      "external_url": null,
+      "scanlation_group": null,
+      "source": "mangadex"
+    },
+    {
+      "id": "4a07ea4b-caa6-4f56-8c81-38137e6d215b",
+      "chapter_number": "4",
+      "chapter_title": "Chapter 4: Artbook Angel Eyes - Cape Cod, 1985",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2019-02-25T13:28:59+00:00",
+      "status": "published",
+      "page_count": 9,
+      "external_chapter_id": "4a07ea4b-caa6-4f56-8c81-38137e6d215b",
+      "external_url": null,
+      "scanlation_group": "Asphodel's Haven",
+      "source": "mangadex"
+    }
+  ]
+}

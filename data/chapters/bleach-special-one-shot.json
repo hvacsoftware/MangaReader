@@ -1,0 +1,44 @@
+{
+  "slug": "bleach-special-one-shot",
+  "id": "mv-al-137620",
+  "title": "Bleach: Special One-Shot",
+  "mangadexId": "ae899d60-2703-4f72-86a2-a6b962bd4826",
+  "anilistId": 137620,
+  "officialPlatform": "MANGA Plus",
+  "officialUrl": "https://mangaplus.shueisha.co.jp/titles/100169",
+  "totalChapters": 2,
+  "readableChapters": 1,
+  "externalChapters": 1,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "7d105e19-3197-466c-9b53-7ad15fc1cf9f",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1: 獄頤鳴鳴篇",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2026-08-26T18:40:22+00:00",
+      "status": "published",
+      "page_count": 1,
+      "external_chapter_id": "7d105e19-3197-466c-9b53-7ad15fc1cf9f",
+      "external_url": "https://mangaplus.shueisha.co.jp/viewer/1009802",
+      "scanlation_group": "MangaPlus",
+      "source": "mangadex"
+    },
+    {
+      "id": "b06d5225-948e-4f95-be50-0b3f989d7ea7",
+      "chapter_number": "2",
+      "chapter_title": "Chapter 2",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2021-11-16T09:11:25+00:00",
+      "status": "published",
+      "page_count": 72,
+      "external_chapter_id": "b06d5225-948e-4f95-be50-0b3f989d7ea7",
+      "external_url": null,
+      "scanlation_group": "TCB Scans",
+      "source": "mangadex"
+    }
+  ]
+}

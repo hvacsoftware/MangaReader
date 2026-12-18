@@ -1,0 +1,30 @@
+{
+  "slug": "look-back",
+  "id": "mv-al-136807",
+  "title": "Look Back",
+  "mangadexId": "ba7908db-5c9e-4f78-9fc1-3b3581f752e9",
+  "anilistId": 136807,
+  "officialPlatform": "MANGA Plus",
+  "officialUrl": "https://mangaplus.shueisha.co.jp/titles/100167",
+  "totalChapters": 1,
+  "readableChapters": 0,
+  "externalChapters": 1,
+  "source": "mangadex",
+  "syncedAt": "2026-12-18T05:47:42.888Z",
+  "chapters": [
+    {
+      "id": "91e4aa92-de41-4420-8b3b-1da0ee38e62a",
+      "chapter_number": "1",
+      "chapter_title": "Chapter 1: Look Back",
+      "volume_number": "1",
+      "language_code": "en",
+      "publish_at": "2026-08-26T18:40:11+00:00",
+      "status": "published",
+      "page_count": 1,
+      "external_chapter_id": "91e4aa92-de41-4420-8b3b-1da0ee38e62a",
+      "external_url": "https://mangaplus.shueisha.co.jp/viewer/1009755",
+      "scanlation_group": "MangaPlus",
+      "source": "mangadex"
+    }
+  ]
+}

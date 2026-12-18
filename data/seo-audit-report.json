@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-18T05:47:50.873Z",
+  "scope": "Full Catalog",
+  "core": {
+    "checked": 10,
+    "issues": []
+  },
+  "series": {
+    "checked": 1030,
+    "minWords": 448,
+    "maxTitleLen": 60,
+    "maxDescLen": 153,
+    "issues": []
+  }
+}
