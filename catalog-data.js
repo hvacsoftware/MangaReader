@@ -3639,11 +3639,11 @@ const MANGA_DATABASE = [
     "synopsis": "In this new action-comedy, everything about a young man named Saitama screams \"AVERAGE,&rdquo; from his lifeless expression, to his bald head, to his unimpressive physique. However, this average-looking fellow doesn't have your average problem... He's actually a superhero that's looking for tough opponents! The problem is, every time he finds a promising candidate he beats the snot out of them in one punch. Can Saitama finally find an evil villain strong enough to challenge him? Follow Saitama through his hilarious romps as he searches for new bad guys to challenge!",
     "trailerUrl": "-Z0pey2j5To",
     "readStatus": "readable",
-    "readableChapters": 379,
+    "readableChapters": 256,
     "externalChapters": 0,
-    "firstReadableCh": "38.2",
+    "firstReadableCh": "98",
     "slug": "one-punch-man",
-    "syncedAt": "2026-12-18T04:52:14.396Z"
+    "syncedAt": "2026-12-18T08:39:50.228Z"
   },
   {
     "id": "mv-al-85850",
@@ -10402,11 +10402,11 @@ const MANGA_DATABASE = [
     "synopsis": "Precocious high school student Jimmy Kudo uses his keen powers of observation and astute intuition to solve mysteries that have left law enforcement officials baffled. Hot on the trail of a suspect, Jimmy is accosted from behind and fed a strange chemical which physically transforms him into a grade schooler! Taking on the pseudonym Conan Edogawa, he attempts to track down the people who did this to him. But until he finds a cure for his bizarre condition, Jimmy continues to help the police solv",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 1110,
+    "readableChapters": 616,
     "externalChapters": 0,
-    "firstReadableCh": "58",
+    "firstReadableCh": "552",
     "slug": "detective-conan",
-    "syncedAt": "2026-12-18T04:52:14.396Z"
+    "syncedAt": "2026-12-18T08:39:50.228Z"
   },
   {
     "id": "mv-al-33573",
@@ -19706,11 +19706,11 @@ const MANGA_DATABASE = [
     "synopsis": "The sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.  (Source: Anime News Network)  Note: The manga started being published by Nagano in their own Twitter since January, 2020. The manga got licensed by the publishing editorial Kodansha on February, 2021.",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 1247,
+    "readableChapters": 1000,
     "externalChapters": 0,
-    "firstReadableCh": "1",
+    "firstReadableCh": "249",
     "slug": "chiikawa-nanka-chiisakute-kawaii-yatsu",
-    "syncedAt": "2026-12-18T04:52:14.396Z"
+    "syncedAt": "2026-12-18T08:39:50.228Z"
   },
   {
     "id": "mv-al-140951",
