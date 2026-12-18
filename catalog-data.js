@@ -899,11 +899,11 @@ const MANGA_DATABASE = [
     "synopsis": "Nana Komatsu is a young woman who's endured an unending string of boyfriend problems. Moving to Tokyo, she's hoping to take control of her life and put all those messy misadventures behind her. She's looking for love and she's hoping to find it in the big city. Nana Osaki, on the other hand, is cool, confident and focused. She swaggers into town and proceeds to kick down the doors to Tokyo's underground punk scene. She's got a dream and won't give up until she becomes Japan's No. 1 rock'n'roll superstar. This is the story of two 20-year-old women who share the same name. Even though they come from completely different backgrounds, they somehow meet and become best friends. The world of Nana is a world exploding with sex, music, fashion, gossip and all-night parties. Note: Winner of the 48th Shogakukan Manga Award in the Shoujo Category in 2002.",
     "trailerUrl": "z6Ox5-IjAFA",
     "readStatus": "readable",
-    "readableChapters": 172,
+    "readableChapters": 173,
     "externalChapters": 0,
     "firstReadableCh": "1",
     "slug": "nana",
-    "syncedAt": "2026-12-17T04:34:14.008Z"
+    "syncedAt": "2026-12-18T04:37:10.372Z"
   },
   {
     "id": "mv-al-30026",
@@ -3924,10 +3924,11 @@ const MANGA_DATABASE = [
     "synopsis": "When a mysterious explosion killed an entire class full of high school students, the souls of everyone in class were transported into a fantasy world and reincarnated. While some students were reincarnated as princes or prodigies, others were not as blessed.   Our heroine, who...",
     "trailerUrl": "uWKJr7OnOYQ",
     "readStatus": "readable",
-    "readableChapters": 15,
+    "readableChapters": 16,
     "externalChapters": 0,
     "firstReadableCh": "74.1",
-    "slug": "kumo-desu-ga-nani-ka"
+    "slug": "kumo-desu-ga-nani-ka",
+    "syncedAt": "2026-12-18T04:37:10.372Z"
   },
   {
     "id": "mv-9d3d3403",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:34:54.135Z",
+  "updatedAt": "2026-12-18T04:37:10.372Z",
   "summary": {
     "open-access": 4,
     "readable": 619,
@@ -246,7 +246,7 @@
       "title": "Nana",
       "mangadexId": "4f7ee454-7478-40d5-9eeb-b8ae8e72600d",
       "readStatus": "readable",
-      "readableChapters": 172,
+      "readableChapters": 173,
       "externalChapters": 0,
       "totalFeed": 172,
       "firstReadableCh": "1"
@@ -1104,7 +1104,7 @@
       "title": "Kumo desu ga, Nani ka?",
       "mangadexId": "eb2d1a45-d4e7-4e32-a171-b5b029c5b0cb",
       "readStatus": "readable",
-      "readableChapters": 15,
+      "readableChapters": 16,
       "externalChapters": 0,
       "totalFeed": 16,
       "firstReadableCh": "74.1"
