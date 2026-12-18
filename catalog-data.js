@@ -3173,10 +3173,11 @@ const MANGA_DATABASE = [
     "synopsis": "This part will take place in Morioh-Cho (the same town in Part 4: Diamond is Unbreakable), but in the alternative universe in which Steel Ball Run takes place. Following the Great East Japan earthquake, Morioh has been stricken by vast earthen protrusions known by the locals as Wall Eyes. Despite investigation, professional estimations are left empty. Meanwhile, the young girl Yasuho Hirose discovers a man buried within the ground, he possesses a distinctive star-shaped birthmark together with deeply penetrating bite marks. The man, who has contracted a staple case of amnesia is taken in by a local family and given the name Jousuke Higashikata, however mysterious events cannot stop from piling one upon the other and soon that enigma known as stands emerges to complement the great cloud of confusion.",
     "trailerUrl": "hkW8l5A3nh4",
     "readStatus": "readable",
-    "readableChapters": 42,
+    "readableChapters": 43,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "jojos-bizarre-adventure-part-8jojolion"
+    "slug": "jojos-bizarre-adventure-part-8jojolion",
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-85849",
@@ -3638,11 +3639,11 @@ const MANGA_DATABASE = [
     "synopsis": "In this new action-comedy, everything about a young man named Saitama screams \"AVERAGE,&rdquo; from his lifeless expression, to his bald head, to his unimpressive physique. However, this average-looking fellow doesn't have your average problem... He's actually a superhero that's looking for tough opponents! The problem is, every time he finds a promising candidate he beats the snot out of them in one punch. Can Saitama finally find an evil villain strong enough to challenge him? Follow Saitama through his hilarious romps as he searches for new bad guys to challenge!",
     "trailerUrl": "-Z0pey2j5To",
     "readStatus": "readable",
-    "readableChapters": 255,
+    "readableChapters": 379,
     "externalChapters": 0,
-    "firstReadableCh": "98",
+    "firstReadableCh": "38.2",
     "slug": "one-punch-man",
-    "syncedAt": "2026-12-17T08:40:23.586Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-85850",
@@ -5997,12 +5998,12 @@ const MANGA_DATABASE = [
     "artist": "Kafka Asagiri",
     "synopsis": "Before he joined the Armed Detective Agency, Osamu Dazai was the youngest-ever executive with the Port Mafia, the most notorious underground crime syndicate in all of Yokohama. Three of its members-Dazai, Odasaku, and Ango-formed a camaraderie despite their vast disparities in rank. When Ango suddenly goes missing, Odasaku, a lowly Mafia grunt, receives direct orders from their boss to find him...only for Ango's trail to lead Odasaku to a mysterious, foreign criminal organization called Mimic.  ",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "127",
     "slug": "bungo-stray-dogs-osamu-dazai-and-the-dark-era",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-87383",
@@ -6598,12 +6599,12 @@ const MANGA_DATABASE = [
     "artist": "Nagaru Tanigawa",
     "synopsis": "WHAT IF YOU WOKE UP ONE MORNING, AND EVERYTHING HAD CHANGED? It’s one week before Christmas Eve, and Haruhi and the rest of the SOS Brigade are gearing up for holiday festivities. But just before the fun kicks off, Kyon, the only “normal” member, wakes up in a weird alternate dimension, one where Haruhi attends another school entirely, Nagato the time traveling robot is just an ordinary human, and Mikuru (the cute girl of Kyon’s dreams) doesn’t even recognize him—in other words, the SOS Brigade ",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
     "slug": "the-disappearance-of-haruhi-suzumiya",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-169725",
@@ -9248,12 +9249,12 @@ const MANGA_DATABASE = [
     "artist": "Nagaru Tanigawa",
     "synopsis": "Kyon, your typical high school student, has long given up his belief in the supernatural. However, upon meeting Haruhi Suzumiya, he quickly finds out that it is the supernatural that she is interested in; aliens, time travelers and espers among other things. When Haruhi laments about the lack of intriguing clubs around school, Kyon inspires Haruhi to form her own club. As a result, the SOS Brigade is formed, a club which specializes in all that is the supernatural. Much to his chagrin, Kyon, alo",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
     "slug": "the-melancholy-of-haruhi-suzumiya",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-35249",
@@ -9399,12 +9400,12 @@ const MANGA_DATABASE = [
     "artist": "Kafka Asagiri",
     "synopsis": "Over a decade before the events of the manga series, a chance encounter leads professional bodyguard Yukichi Fukuzawa to begrudgingly take an arrogant boy genius named Ranpo Edogawa under his wing. Their first job brings them to a local theater on high alert after receiving a bizarre death threat-a challenge that will require both Ranpo's brains and Fukuzawa's experience. The aftermath spurs Fukuzawa to establish the Armed Detective Agency, an organization that takes on dangerous jobs even the p",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "13",
     "slug": "bungo-stray-dogs-the-untold-origins-of-the-detective-agency",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-135276",
@@ -10401,11 +10402,11 @@ const MANGA_DATABASE = [
     "synopsis": "Precocious high school student Jimmy Kudo uses his keen powers of observation and astute intuition to solve mysteries that have left law enforcement officials baffled. Hot on the trail of a suspect, Jimmy is accosted from behind and fed a strange chemical which physically transforms him into a grade schooler! Taking on the pseudonym Conan Edogawa, he attempts to track down the people who did this to him. But until he finds a cure for his bizarre condition, Jimmy continues to help the police solv",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 616,
+    "readableChapters": 1110,
     "externalChapters": 0,
-    "firstReadableCh": "552",
+    "firstReadableCh": "58",
     "slug": "detective-conan",
-    "syncedAt": "2026-12-17T08:40:23.586Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-33573",
@@ -13538,12 +13539,12 @@ const MANGA_DATABASE = [
     "artist": "Nagaru Tanigawa",
     "synopsis": "WHERE HARUHI GOES, TROUBLE FOLLOWS!  ​The two-story lines from The Dissociation of Haruhi Suzumiya continue! A new member joins the SOS Brigade who may be more than just the eager freshman she appears to be. As the dual realities converge, the club members quickly realize that their latest recruit may have the ability to unite both timelines...and save the world in the process. Join the frenzy and fun of the phenomenal bestselling series that took the world by storm! (Source: Yen Press)  Note: I",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
     "slug": "the-surprise-of-haruhi-suzumiya",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-172619",
@@ -15131,10 +15132,11 @@ const MANGA_DATABASE = [
     "synopsis": "The story centers around three characters - Uesugi Kazuya, his twin older brother Tatsuya, and Asakura Minami. Kazuya is the darling of his town as he's talented, hardworking, and the ace pitcher for his middle school baseball team. Tatsuya is a hopeless slacker who's been living the life of giving up the spotlight to Kazuya, despite the fact that he may be more gifted than him. Minami is the beautiful childhood girlfriend and for all intents, sister from next door who treats both of them as equ",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 76,
+    "readableChapters": 80,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "touch"
+    "slug": "touch",
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-34423",
@@ -17893,12 +17895,12 @@ const MANGA_DATABASE = [
     "artist": "Kafka Asagiri",
     "synopsis": "One day, deliveryman Sakunosuke Oda finds a boy at his doorstep on the brink of death. His name is Osamu Dazai, and he is a member of the Port Mafia—the very embodiment of darkness and violence. Thus begins a peculiar living arrangement: Oda, who cares for the boy, and Dazai, who longs to die. But what will become of their newfound connection when a gang of former police officers known as the 48 attack them in search of a certain painting...?!  (Source: Yen Press)",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 3,
     "externalChapters": 0,
     "firstReadableCh": "127",
     "slug": "bungo-stray-dogs-the-day-i-took-in-dazai",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-182066",
@@ -19559,9 +19561,9 @@ const MANGA_DATABASE = [
     "artist": "Zestkyo",
     "synopsis": "Leah Hildebrandt, who is known for her good looks and popularity, has a secret she can not share with a soul. Rihit, her younger brother, runs away hoping to come back a stronger man who can support his family. Their father passes away in his absence and he still cannot be found. Leah finds herself face-to-face with the reality that she will need to act as the temporary head of her family in order to protect their position in society. So, she makes the decision to enter into a political marriage",
     "language": "ko",
-    "syncedAt": "2026-12-12T13:39:51.259Z",
+    "syncedAt": "2026-12-18T04:52:14.396Z",
     "readStatus": "readable",
-    "readableChapters": 84,
+    "readableChapters": 85,
     "externalChapters": 0,
     "firstReadableCh": "1",
     "slug": "bring-the-love"
@@ -19704,11 +19706,11 @@ const MANGA_DATABASE = [
     "synopsis": "The sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.  (Source: Anime News Network)  Note: The manga started being published by Nagano in their own Twitter since January, 2020. The manga got licensed by the publishing editorial Kodansha on February, 2021.",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 1000,
+    "readableChapters": 1247,
     "externalChapters": 0,
-    "firstReadableCh": "249",
+    "firstReadableCh": "1",
     "slug": "chiikawa-nanka-chiisakute-kawaii-yatsu",
-    "syncedAt": "2026-12-17T08:40:23.586Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-140951",
@@ -20489,10 +20491,11 @@ const MANGA_DATABASE = [
     "synopsis": "Left to himself at an early age in the slummiest parts of today&rsquo;s Japan, Kiichi learns how to survive on his own. As a teenager, how can he adapt to a society whose rules he rejects? Unless he creates his own rules&hellip; Kiichi, a raw icon of strength and integrity, stands alone against the world&rsquo;s injustice and becomes an unforgettable character.",
     "language": "ja",
     "readStatus": "partial",
-    "readableChapters": 8,
+    "readableChapters": 9,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "kiichi"
+    "slug": "kiichi",
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-47552",
@@ -21148,11 +21151,12 @@ const MANGA_DATABASE = [
     "artist": "Keita Yatera",
     "synopsis": "The near future, in a quiet seaside town. Yoshioka, who had recently lost his wife, just wants to spend the rest of his days in peace. However, Yoshioka's children, worried about their father's health, sent a housekeeping robot to help him. Yoshioka's quiet life is about to change. (Source: Manba, translated) Note: Nominated for the Tsugimanga 2020 Award in the Manga Category.",
     "language": "ja",
-    "readStatus": "partial",
-    "readableChapters": 7,
+    "readStatus": "readable",
+    "readableChapters": 10,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "ponkotsu-ponko"
+    "slug": "ponkotsu-ponko",
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-120385",
@@ -24369,11 +24373,11 @@ const MANGA_DATABASE = [
     "synopsis": "Sachi and her boyfriend Takara are a young couple in high school. They go to school together, hang out, and even engage in the more intimate side of dating. However, after a recent evening of sex, Sachi gets the feeling that something isn’t right and buys a pregnancy test. Later, in the bathroom of a family restaurant far from her home, she sees the two red lines that will change her life forever.  (Source: Seven Seas Entertainment)",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 84,
+    "readableChapters": 85,
     "externalChapters": 0,
     "firstReadableCh": "1",
     "slug": "my-girlfriends-child",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-137304",
@@ -28740,10 +28744,11 @@ const MANGA_DATABASE = [
     "synopsis": "In elementary school, the rich and spoiled Yanagi Naoto was known for excelling in both studies and sports. But then he suffered the first setback of his life when Kujou Mikoto, a girl from a poor family, transferred to his school and performed better than Naoto at every turn. Reeling from this unforgivable blow to his pride, Naoto decided that he had to make Mikoto lose at something…by making her lose her heart to him, which he could then break! Now that they’re both in college, will Naoto fina",
     "language": "ja",
     "readStatus": "partial",
-    "readableChapters": 3,
+    "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "last-game"
+    "slug": "last-game",
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-66933",
@@ -29254,12 +29259,12 @@ const MANGA_DATABASE = [
     "artist": "Nagaru Tanigawa",
     "synopsis": "HELL HATH NO FURY LIKE HARUHI SCORNED…  ​As the new school year begins, Haruhi’s cynical and sarcastic confidant Kyon, the only “normal” member of the SOS Brigade, is reunited with an old friend from Kyon’s days in junior high. Haruhi and Sasaki’s shared friendship with Kyon—and, possibly, shared abilities—causes tension between the two girls, and Kyon knows Haruhi’s dissatisfaction can have dire consequences! This chance meeting could change the future for Kyon, the SOS Brigade, and even the en",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
     "slug": "the-dissociation-of-haruhi-suzumiya",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-149332",
@@ -30327,12 +30332,12 @@ const MANGA_DATABASE = [
     "artist": "Nagaru Tanigawa",
     "synopsis": "BACK TO THE FUTURE IN ANOTHER ADVENTURE FOR THE SOS BRIGADE!  ​It’s a new year, and Haruhi Suzumiya, the powerful (and pushy) leader of the SOS Brigade is actually…content. For once, she’s not seeking out time-traveling exploits, murder mysteries, or any other wild adventures that could lead to the destruction of the entire world. Surprisingly, it’s Kyon, the most normal member of the SOS Brigade, who wants to shake things up. When Kyon discovers that something’s not right with the universe, it’",
     "language": "ja",
-    "readStatus": "readable",
+    "readStatus": "partial",
     "readableChapters": 7,
     "externalChapters": 0,
     "firstReadableCh": "4",
     "slug": "the-intrigues-of-haruhi-suzumiya",
-    "syncedAt": "2026-12-17T04:51:38.982Z"
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-146139",
@@ -30739,10 +30744,11 @@ const MANGA_DATABASE = [
     "synopsis": "He’s perennially unemployed, his ex-girlfriend has moved on, and he’s just lost all his life savings to a bitcoin scam. Burdened by societal pressures, Yijae Choi decides to take his own life. Insulted by his flippant attitude towards dying, Death comes to punish him with her game: he must experience death over and over again through 13 other lives. But if he can find a way to survive the imminent death coming for these lives, he gets to live out their lifetime. His life was a bust, but what abo",
     "language": "ko",
     "readStatus": "partial",
-    "readableChapters": 3,
+    "readableChapters": 4,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "deaths-game"
+    "slug": "deaths-game",
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-119363",
@@ -36274,10 +36280,11 @@ const MANGA_DATABASE = [
     "synopsis": "“My wish as champion is for you to descend the tower and be my wife.”   Climbing a deadly tower, Oscar seeks the power of its master, the Witch of the Azure Moon. He hopes her incredible magic can break a curse that will kill any woman he takes for a wife. When the prince sees how beautiful Tinasha is, though, he has a better idea—since she’s surely strong enough to survive his curse, she should just marry him instead! Tinasha isn’t keen on the idea, but agrees to live with Oscar in the royal ca",
     "language": "ja",
     "readStatus": "readable",
-    "readableChapters": 61,
+    "readableChapters": 62,
     "externalChapters": 0,
     "firstReadableCh": "1",
-    "slug": "unnamed-memory"
+    "slug": "unnamed-memory",
+    "syncedAt": "2026-12-18T04:52:14.396Z"
   },
   {
     "id": "mv-al-120184",
