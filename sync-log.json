@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T20:25:42.411Z",
+  "timestamp": "2026-12-19T00:33:51.548Z",
   "mode": "hot",
   "totalCatalogSize": 1030,
   "scopedEntries": 399,
@@ -9,8 +9,8 @@
   "pipelineStatus": "active",
   "distributionEngine": "AniList-GraphQL+MangaDex-Delta-v5",
   "titlesAdded": 0,
-  "chaptersUpdated": 0,
-  "readableUpdated": 9,
+  "chaptersUpdated": 2,
+  "readableUpdated": 2,
   "metadataUpdated": 8,
   "changedSlugs": [
     "one-piece",
@@ -21,14 +21,7 @@
     "love-thats-an-understatement",
     "secretly-strong-and-searching-for-my-daddy",
     "ano-koro-no-aoi-hoshi",
-    "the-moon-on-a-rainy-night",
-    "one-punch-man",
-    "after-school-lessons-for-unripe-apples",
-    "detective-conan",
-    "days-with-my-stepsister",
-    "chiikawa-nanka-chiisakute-kawaii-yatsu",
-    "the-ancient-magus-bride",
-    "x",
-    "yowamushi-pedal"
+    "nichijou",
+    "the-devil-butler"
   ]
 }
