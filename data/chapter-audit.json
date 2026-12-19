@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:29:23.918Z",
+  "updatedAt": "2026-12-19T12:29:52.498Z",
   "summary": {
     "open-access": 4,
     "readable": 612,
@@ -1094,7 +1094,7 @@
       "title": "One-Punch Man",
       "mangadexId": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3",
       "readStatus": "readable",
-      "readableChapters": 256,
+      "readableChapters": 255,
       "externalChapters": 0,
       "totalFeed": 1938,
       "firstReadableCh": "98"
@@ -7278,7 +7278,7 @@
       "title": "FOG LAND",
       "mangadexId": "f8f070bc-b35f-4ff5-ac83-0a060f406689",
       "readStatus": "readable",
-      "readableChapters": 43,
+      "readableChapters": 44,
       "externalChapters": 0,
       "totalFeed": 44,
       "firstReadableCh": "0"

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T08:29:23.918Z",
+  "timestamp": "2026-12-19T12:29:52.498Z",
   "mode": "hot",
   "totalCatalogSize": 1030,
   "scopedEntries": 399,
@@ -9,8 +9,8 @@
   "pipelineStatus": "active",
   "distributionEngine": "AniList-GraphQL+MangaDex-Delta-v5",
   "titlesAdded": 0,
-  "chaptersUpdated": 0,
-  "readableUpdated": 3,
+  "chaptersUpdated": 1,
+  "readableUpdated": 2,
   "metadataUpdated": 8,
   "changedSlugs": [
     "one-piece",
@@ -22,7 +22,6 @@
     "secretly-strong-and-searching-for-my-daddy",
     "ano-koro-no-aoi-hoshi",
     "one-punch-man",
-    "detective-conan",
-    "chiikawa-nanka-chiisakute-kawaii-yatsu"
+    "fog-land"
   ]
 }
