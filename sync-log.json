@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T12:29:52.498Z",
+  "timestamp": "2026-12-19T16:24:54.980Z",
   "mode": "hot",
   "totalCatalogSize": 1030,
   "scopedEntries": 399,
@@ -9,8 +9,8 @@
   "pipelineStatus": "active",
   "distributionEngine": "AniList-GraphQL+MangaDex-Delta-v5",
   "titlesAdded": 0,
-  "chaptersUpdated": 1,
-  "readableUpdated": 2,
+  "chaptersUpdated": 0,
+  "readableUpdated": 0,
   "metadataUpdated": 8,
   "changedSlugs": [
     "one-piece",
@@ -20,8 +20,6 @@
     "higurashi-no-naku-koro-ni-dai-1-wa-onikakushi-hen",
     "love-thats-an-understatement",
     "secretly-strong-and-searching-for-my-daddy",
-    "ano-koro-no-aoi-hoshi",
-    "one-punch-man",
-    "fog-land"
+    "ano-koro-no-aoi-hoshi"
   ]
 }
