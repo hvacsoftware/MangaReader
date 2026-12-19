@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T00:33:51.548Z",
+  "timestamp": "2026-12-19T04:29:18.442Z",
   "mode": "hot",
   "totalCatalogSize": 1030,
   "scopedEntries": 399,
@@ -9,7 +9,7 @@
   "pipelineStatus": "active",
   "distributionEngine": "AniList-GraphQL+MangaDex-Delta-v5",
   "titlesAdded": 0,
-  "chaptersUpdated": 2,
+  "chaptersUpdated": 0,
   "readableUpdated": 2,
   "metadataUpdated": 8,
   "changedSlugs": [
@@ -21,7 +21,7 @@
     "love-thats-an-understatement",
     "secretly-strong-and-searching-for-my-daddy",
     "ano-koro-no-aoi-hoshi",
-    "nichijou",
-    "the-devil-butler"
+    "fly-me-to-the-moon",
+    "yowamushi-pedal"
   ]
 }
